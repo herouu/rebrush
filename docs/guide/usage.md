@@ -14,7 +14,7 @@ Roughness supports tree-shaking. Components that are never imported will be igno
 
 ```vue
 <script lang="ts" setup>
-import { RButton } from 'roughness'
+import { RButton } from '@herouu/roughness'
 </script>
 
 <template>
@@ -25,7 +25,7 @@ import { RButton } from 'roughness'
 Stylesheets do not currently support importing on demand. You may need to import it where appropriate.
 
 ```js
-import 'roughness/dist/style.css'
+import '@herouu/roughness/dist/style.css'
 ```
 
 ## Install Globally
@@ -33,8 +33,8 @@ import 'roughness/dist/style.css'
 You can also install all components in the app, but doing so may result in unwanted components in the build.
 
 ```js
-import 'roughness/dist/style.css'
-import roughness from 'roughness'
+import '@herouu/roughness/dist/style.css'
+import Roughness from '@herouu/roughness'
 
-createApp(App).use(roughness)
+createApp(App).use(Roughness)
 ```

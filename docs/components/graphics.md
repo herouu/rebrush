@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { computedAsync, useNow } from '@vueuse/core'
 import { parse } from 'opentype.js/dist/opentype.mjs'
-import { RButton, RGraphics, RGraphicsConfig, RInput, RRate, RSpace, RTable, RTableColumn, useGraphicsConfig } from 'roughness'
+import { RButton, RGraphics, RGraphicsConfig, RInput, RRate, RSpace, RTable, RTableColumn, useGraphicsConfig } from '@herouu/roughness'
 import type { RoughSVG } from 'roughjs/bin/svg'
 import { defineComponent, h, ref } from 'vue'
 
@@ -83,8 +83,8 @@ In general, `RGraphics` components are only used inside the component library.
 
 ```vue
 <script lang="ts" setup>
+import { RGraphics } from '@herouu/roughness'
 import type { RoughSVG } from 'roughjs/bin/svg'
-import { RGraphics } from 'roughness'
 
 function draw(rc: RoughSVG, svg: SVGSVGElement) {
   const path = rc.path('M10 30a20 20 0 0 1 40 0 20 20 0 0 1 40 0q0 30-40 60-40-30-40-60z', {
@@ -116,10 +116,10 @@ You need to install [`opentype.js`](https://www.npmjs.com/package/opentype.js) y
 
 ```vue
 <script lang="ts" setup>
+import { RGraphics, RInput } from '@herouu/roughness'
 import { computedAsync } from '@vueuse/core'
 import { parse } from 'opentype.js/dist/opentype.mjs'
 import type { RoughSVG } from 'roughjs/bin/svg'
-import { RGraphics, RInput } from 'roughness'
 import { ref } from 'vue'
 
 const font = computedAsync(() => {
@@ -163,8 +163,8 @@ function drawGlyphs(rc: RoughSVG, svg: SVGSVGElement) {
 
 ```vue
 <script lang="ts" setup>
+import { RGraphics, RTable } from '@herouu/roughness'
 import type { RoughSVG } from 'roughjs/bin/svg'
-import { RGraphics, RTable } from 'roughness'
 
 function draw(rc: RoughSVG, svg: SVGSVGElement) {
   const rectangle = rc.rectangle(0, 0, svg.width.baseVal.value, svg.height.baseVal.value, {
@@ -211,7 +211,7 @@ function draw(rc: RoughSVG, svg: SVGSVGElement) {
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RGraphicsConfig, useGraphicsConfig } from 'roughness'
+import { RButton, RGraphicsConfig, useGraphicsConfig } from '@herouu/roughness'
 
 useGraphicsConfig({
   include: ['button', 'rate.shape'],

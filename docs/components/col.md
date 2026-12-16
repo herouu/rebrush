@@ -9,7 +9,7 @@ Column component for grid layout.
 
 ```vue
 <script lang="ts" setup>
-import { RCol, RRow } from '@herouucn/roughness'
+import { RCol, RRow } from '@herouu/roughness'
 </script>
 
 <template>
@@ -24,6 +24,13 @@ import { RCol, RRow } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/col/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/col/index.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

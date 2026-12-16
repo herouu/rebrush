@@ -9,7 +9,7 @@ Select one option from a segmented control.
 
 ```vue
 <script lang="ts" setup>
-import { RSegmented } from '@herouucn/roughness'
+import { RSegmented } from '@herouu/roughness'
 import { ref } from 'vue'
 
 const value = ref('a')
@@ -24,6 +24,13 @@ const value = ref('a')
 
 ## Usage
 
-<Markdown>
-<include src="../../src/segmented/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/segmented/index.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

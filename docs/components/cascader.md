@@ -9,7 +9,7 @@ Cascader selection for hierarchical data.
 
 ```vue
 <script lang="ts" setup>
-import { RCascader } from '@herouucn/roughness'
+import { RCascader } from '@herouu/roughness'
 </script>
 
 <template>
@@ -21,6 +21,13 @@ import { RCascader } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/cascader/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/cascader/index.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

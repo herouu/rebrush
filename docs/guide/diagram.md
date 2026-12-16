@@ -2,7 +2,7 @@
 import 'chartjs-plugin-roughness'
 import { BarElement, CategoryScale, Chart, LinearScale } from 'chart.js'
 import mermaid from 'mermaid'
-import { RInput, RPicture, RSpace, useColors } from 'roughness'
+import { RInput, RPicture, RSpace, useColors } from '@herouu/roughness'
 import { computed, ref, watchEffect } from 'vue'
 import { Bar } from 'vue-chartjs'
 
@@ -95,7 +95,7 @@ npm i mermaid
 
 ```js
 import mermaid from 'mermaid'
-import { useColors } from 'roughness'
+import { useColors } from '@herouu/roughness'
 
 const colors = useColors()
 
@@ -118,7 +118,7 @@ mermaid.initialize({
 ```vue
 <script lang="ts" setup>
 import mermaid from 'mermaid'
-import { RInput, RPicture, RSpace } from 'roughness'
+import { RInput, RPicture, RSpace } from '@herouu/roughness'
 import { ref, watchEffect } from 'vue'
 
 let container = ref<HTMLElement>()
@@ -215,7 +215,7 @@ Chart.defaults.font.family = '\'Xiaolai SC\', cursive'
 
 ```vue
 <script lang="ts" setup>
-import { useColors } from 'roughness'
+import { useColors } from '@herouu/roughness'
 import { computed } from 'vue'
 import { Bar } from 'vue-chartjs'
 

@@ -1,9 +1,9 @@
 <script lang="ts" setup>
 import '../common/style.scss'
-import { Options } from 'roughjs/bin/core'
+import type { Options } from 'roughjs/bin/core'
 import type { RoughSVG } from 'roughjs/bin/svg'
 import type { InputHTMLAttributes, TextareaHTMLAttributes } from 'vue'
-import { computed } from 'vue'
+import { computed, useAttrs } from 'vue'
 import { getLengthProperty, getLengthPropertyAsArray, useTransitionListener } from '../common/property'
 import { sentenceCase, useLocal } from '../common/utils'
 import { useFormItem } from '../form/utils'
@@ -12,86 +12,10 @@ import { getSVGSize } from '../graphics/utils'
 
 defineOptions({
   name: 'RInput',
+  inheritAttrs: false,
 })
 
-interface InputProps {
-  /** @ignore */
-  accept?: InputHTMLAttributes['accept'],
-  /** @ignore */
-  alt?: InputHTMLAttributes['alt'],
-  /** @ignore */
-  autocomplete?: InputHTMLAttributes['autocomplete'],
-  /** @ignore */
-  autofocus?: InputHTMLAttributes['autofocus'],
-  /** @ignore */
-  capture?: InputHTMLAttributes['capture'],
-  /** @ignore */
-  checked?: InputHTMLAttributes['checked'],
-  /** @ignore */
-  crossorigin?: InputHTMLAttributes['crossorigin'],
-  /** @ignore */
-  disabled?: InputHTMLAttributes['disabled'],
-  /** @ignore */
-  enterkeyhint?: InputHTMLAttributes['enterKeyHint'],
-  /** @ignore */
-  form?: InputHTMLAttributes['form'],
-  /** @ignore */
-  formaction?: InputHTMLAttributes['formaction'],
-  /** @ignore */
-  formenctype?: InputHTMLAttributes['formenctype'],
-  /** @ignore */
-  formmethod?: InputHTMLAttributes['formmethod'],
-  /** @ignore */
-  formnovalidate?: InputHTMLAttributes['formnovalidate'],
-  /** @ignore */
-  formtarget?: InputHTMLAttributes['formtarget'],
-  /** @ignore */
-  height?: InputHTMLAttributes['height'],
-  /** @ignore */
-  indeterminate?: InputHTMLAttributes['indeterminate'],
-  /** @ignore */
-  list?: InputHTMLAttributes['list'],
-  /** @ignore */
-  max?: InputHTMLAttributes['max'],
-  /** @ignore */
-  maxlength?: InputHTMLAttributes['maxlength'],
-  /** @ignore */
-  min?: InputHTMLAttributes['min'],
-  /** @ignore */
-  minlength?: InputHTMLAttributes['minlength'],
-  /** @ignore */
-  multiple?: InputHTMLAttributes['multiple'],
-  /** @ignore */
-  name?: InputHTMLAttributes['name'],
-  /** @ignore */
-  pattern?: InputHTMLAttributes['pattern'],
-  /** @ignore */
-  placeholder?: InputHTMLAttributes['placeholder'],
-  /** @ignore */
-  readonly?: InputHTMLAttributes['readonly'],
-  /** @ignore */
-  required?: InputHTMLAttributes['required'],
-  /** @ignore */
-  size?: InputHTMLAttributes['size'],
-  /** @ignore */
-  src?: InputHTMLAttributes['src'],
-  /** @ignore */
-  step?: InputHTMLAttributes['step'],
-  /** @ignore */
-  type?: InputHTMLAttributes['type'],
-  /** @ignore */
-  width?: InputHTMLAttributes['width'],
-}
-
-const {
-  lines = 1,
-  modelValue,
-  modelModifiers = {},
-  name: userName,
-  placeholder: userPlaceholder,
-  type,
-  ...props
-} = defineProps<{
+const props = defineProps<{
   /**
    * Line count of the input.
    * @default 1
@@ -104,25 +28,50 @@ const {
    * See [Handling `v-model` modifiers]{@link https://vuejs.org/guide/components/v-model.html#handling-v-model-modifiers}.
    */
   modelModifiers?: { number?: boolean },
-} & InputProps>()
+  /** Native name of the input. */
+  name?: string,
+  /** Placeholder of the input. */
+  placeholder?: string,
+  /** Native type of the input. */
+  type?: InputHTMLAttributes['type'],
+}>()
 
 const emit = defineEmits<{
   /** Callback function triggered when the value is changed. */
-  (event: 'update:modelValue', value: typeof modelValue): void,
+  (event: 'update:modelValue', value: string | number | undefined): void,
 }>()
 
-const { name } = useFormItem(() => userName)
+const attrs = useAttrs()
+
+const lines = computed(() => props.lines ?? 1)
+const modelModifiers = computed(() => props.modelModifiers ?? {})
+
+// Class and style belong to the root element, every other attribute is
+// forwarded to the native input/textarea.
+const rootAttrs = computed(() => ({
+  class: attrs.class,
+  style: attrs.style,
+}))
+
+const inputAttrs = computed(() => {
+  const rest: Record<string, unknown> = { ...attrs }
+  delete rest.class
+  delete rest.style
+  return rest
+})
+
+const { name } = useFormItem(() => props.name)
 
 const placeholder = computed(() => {
-  return userPlaceholder ?? (typeof name.value === 'string' ? sentenceCase(`enter-${name.value}`) : undefined)
+  return props.placeholder ?? (typeof name.value === 'string' ? sentenceCase(`enter-${name.value}`) : undefined)
 })
 
 const internalModelValue = useLocal({
   get: () => {
-    return typeof modelValue === 'number' ? String(modelValue) : modelValue
+    return typeof props.modelValue === 'number' ? String(props.modelValue) : props.modelValue
   },
   set: value => {
-    const currentValue = value !== undefined && modelModifiers.number
+    const currentValue = value !== undefined && modelModifiers.value.number
       ? Number(value)
       : value
     emit('update:modelValue', currentValue)
@@ -138,7 +87,7 @@ function draw(rc: RoughSVG, svg: SVGSVGElement, overridden: Options) {
   const strokeLineDash = getLengthPropertyAsArray(svg, '--R-input-border-dash')
     ?.map(value => value ?? 0) ?? undefined
   const epsilon = 2
-  if (lines > 1) {
+  if (lines.value > 1) {
     const lineHeight = getLengthProperty(svg, 'line-height') ?? 0
     for (let offset = lineHeight - epsilon; offset < height; offset += lineHeight) {
       const line = rc.line(epsilon, offset, width - epsilon, offset, {
@@ -174,6 +123,7 @@ function draw(rc: RoughSVG, svg: SVGSVGElement, overridden: Options) {
 
 <template>
   <label
+    v-bind="rootAttrs"
     :class="['r-input', { 'is-multiline': lines > 1 }]"
     :style="{ '--R-input-lines': lines > 1 ? lines : undefined }"
     @transitionrun="listener"
@@ -184,16 +134,16 @@ function draw(rc: RoughSVG, svg: SVGSVGElement, overridden: Options) {
       v-model="internalModelValue"
       :name="name"
       :placeholder="placeholder"
-      v-bind="(props as TextareaHTMLAttributes)"
+      v-bind="(inputAttrs as TextareaHTMLAttributes)"
       class="r-input__input"
     ></textarea>
     <input
       v-else
       v-model="internalModelValue"
-      :type="modelModifiers.number ? 'number' : type"
+      :type="modelModifiers.number ? 'number' : props.type"
       :name="name"
       :placeholder="placeholder"
-      v-bind="props"
+      v-bind="inputAttrs"
       class="r-input__input"
     >
   </label>

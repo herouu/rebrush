@@ -9,7 +9,7 @@ Display prompt information on hover or click.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RTooltip } from '@herouucn/roughness'
+import { RButton, RTooltip } from '@herouu/roughness'
 </script>
 
 <template>
@@ -27,8 +27,13 @@ import { RButton, RTooltip } from '@herouucn/roughness'
 
 ## Usage
 
-### Props
+<RUsage file="src/tooltip/index.vue">
 
-<Markdown>
-<include src="../../src/tooltip/index.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

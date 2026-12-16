@@ -9,7 +9,7 @@ Navigation menu for pages.
 
 ```vue
 <script lang="ts" setup>
-import { RMenu, RMenuItem, RMenuItemGroup, RSubMenu } from '@herouucn/roughness'
+import { RMenu, RMenuItem, RMenuItemGroup, RSubMenu } from '@herouu/roughness'
 </script>
 
 <template>
@@ -28,18 +28,46 @@ import { RMenu, RMenuItem, RMenuItemGroup, RSubMenu } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/menu/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/menu/index.vue">
 
-<Markdown>
-<include src="../../src/menu/menu-item.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
 
-<Markdown>
-<include src="../../src/menu/menu-item-group.vue" headingDepth="3"></include>
-</Markdown>
+  ### {{ title }}
 
-<Markdown>
-<include src="../../src/menu/sub-menu.vue" headingDepth="3"></include>
-</Markdown>
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/menu/menu-item.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/menu/menu-item-group.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/menu/sub-menu.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

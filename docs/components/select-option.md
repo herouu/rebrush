@@ -9,7 +9,7 @@ Option item for Select.
 
 ```vue
 <script lang="ts" setup>
-import { RSelect, RSelectOption } from '@herouucn/roughness'
+import { RSelect, RSelectOption } from '@herouu/roughness'
 </script>
 
 <template>
@@ -23,6 +23,13 @@ import { RSelect, RSelectOption } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/select/option.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/select/option.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

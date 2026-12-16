@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RBadge, RLink, RSpace } from 'roughness'
+import { RBadge, RLink, RSpace } from '@herouu/roughness'
 </script>
 
 # Badge
@@ -12,7 +12,7 @@ Brezhnev was dressed for burial in his Marshal's uniform along with his medals.
 
 ```vue
 <script lang="ts" setup>
-import { RBadge, RLink, RSpace } from 'roughness'
+import { RBadge, RLink, RSpace } from '@herouu/roughness'
 </script>
 
 <template>

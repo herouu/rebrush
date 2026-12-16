@@ -9,7 +9,7 @@ Collapse or expand content.
 
 ```vue
 <script lang="ts" setup>
-import { RCollapse, RCollapseItem } from '@herouucn/roughness'
+import { RCollapse, RCollapseItem } from '@herouu/roughness'
 import { ref } from 'vue'
 
 const active = ref('one')
@@ -27,10 +27,24 @@ const active = ref('one')
 
 ## Usage
 
-<Markdown>
-<include src="../../src/collapse/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/collapse/index.vue">
 
-<Markdown>
-<include src="../../src/collapse/collapse-item.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/collapse/collapse-item.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

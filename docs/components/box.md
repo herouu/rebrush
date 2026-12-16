@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RBox, RSpace } from 'roughness'
+import { RBox, RSpace } from '@herouu/roughness'
 
 const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-box-padding-inline)' }
 </script>
@@ -16,7 +16,7 @@ Beat the box up, like Mike in '97, I bite.
 
 ```vue
 <script lang="ts" setup>
-import { RBox, RSpace } from 'roughness'
+import { RBox, RSpace } from '@herouu/roughness'
 
 const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-box-padding-inline)' }
 </script>
@@ -52,7 +52,7 @@ const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-bo
 
 ```vue
 <script lang="ts" setup>
-import { RBox, RSpace } from 'roughness'
+import { RBox, RSpace } from '@herouu/roughness'
 
 const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-box-padding-inline)' }
 </script>
@@ -80,7 +80,7 @@ const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-bo
 
 ```vue
 <script lang="ts" setup>
-import { RBox, RSpace } from 'roughness'
+import { RBox, RSpace } from '@herouu/roughness'
 
 const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-box-padding-inline)' }
 </script>
@@ -110,7 +110,7 @@ const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-bo
 
 ```vue
 <script lang="ts" setup>
-import { RBox, RSpace } from 'roughness'
+import { RBox, RSpace } from '@herouu/roughness'
 
 const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-box-padding-inline)' }
 </script>
@@ -118,9 +118,9 @@ const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-bo
 <template>
   <RSpace align="center">
     <RBox :style="boxStyle">Paper/RBox>
-    <RBox :style="{ ...boxStyle, '--r-box-border-width': '2px' }">Cardboard</RBox>
-    <RBox :style="{ ...boxStyle, '--r-box-border-dash': '2' }">Crystal</RBox>
-  </RSpace>
+      <RBox :style="{ ...boxStyle, '--r-box-border-width': '2px' }">Cardboard</RBox>
+      <RBox :style="{ ...boxStyle, '--r-box-border-dash': '2' }">Crystal</RBox>
+    </rbox></RSpace>
 </template>
 ```
 

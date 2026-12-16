@@ -9,7 +9,7 @@ Display numerical values.
 
 ```vue
 <script lang="ts" setup>
-import { RStatistic } from '@herouucn/roughness'
+import { RStatistic } from '@herouu/roughness'
 </script>
 
 <template>
@@ -21,6 +21,13 @@ import { RStatistic } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/statistic/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/statistic/index.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

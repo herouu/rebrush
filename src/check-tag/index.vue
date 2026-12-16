@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import '../common/style.scss'
 import type { RValueOrKey } from '../common/key'
-import { SizeProps } from '../common/utils'
+import type { SizeProps } from '../common/utils'
 import { useLocal } from '../common/utils'
 
 defineOptions({

@@ -9,7 +9,7 @@ Group options inside Select.
 
 ```vue
 <script lang="ts" setup>
-import { RSelect, RSelectOption, RSelectOptionGroup } from '@herouucn/roughness'
+import { RSelect, RSelectOption, RSelectOptionGroup } from '@herouu/roughness'
 </script>
 
 <template>
@@ -25,6 +25,13 @@ import { RSelect, RSelectOption, RSelectOptionGroup } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/select/option-group.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/select/option-group.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

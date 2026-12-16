@@ -9,7 +9,7 @@ Fixes content to a specific area of the page.
 
 ```vue
 <script lang="ts" setup>
-import { RAffix, RButton } from '@herouucn/roughness'
+import { RAffix, RButton } from '@herouu/roughness'
 </script>
 
 <template>
@@ -23,8 +23,13 @@ import { RAffix, RButton } from '@herouucn/roughness'
 
 ## Usage
 
-### Props
+<RUsage file="src/affix/index.vue">
 
-<Markdown>
-<include src="../../src/affix/index.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

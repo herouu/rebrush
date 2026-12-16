@@ -9,7 +9,7 @@ Display a series of events.
 
 ```vue
 <script lang="ts" setup>
-import { RTimeline, RTimelineItem } from '@herouucn/roughness'
+import { RTimeline, RTimelineItem } from '@herouu/roughness'
 </script>
 
 <template>
@@ -24,10 +24,24 @@ import { RTimeline, RTimelineItem } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/timeline/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/timeline/index.vue">
 
-<Markdown>
-<include src="../../src/timeline/timeline-item.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/timeline/timeline-item.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

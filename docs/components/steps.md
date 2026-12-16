@@ -9,7 +9,7 @@ Guide users through a sequence of steps.
 
 ```vue
 <script lang="ts" setup>
-import { RStep, RSteps } from '@herouucn/roughness'
+import { RStep, RSteps } from '@herouu/roughness'
 </script>
 
 <template>
@@ -24,10 +24,24 @@ import { RStep, RSteps } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/steps/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/steps/index.vue">
 
-<Markdown>
-<include src="../../src/steps/step.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/steps/step.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

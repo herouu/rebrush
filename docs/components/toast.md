@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RButton, RToast, useToast } from 'roughness'
+import { RButton, RToast, useToast } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let open = ref(false)
@@ -29,7 +29,7 @@ It is not bread. It is toast.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RToast } from 'roughness'
+import { RButton, RToast } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let open = ref(false)
@@ -56,7 +56,7 @@ function toggle() {
 
 ```vue
 <script lang="ts" setup>
-import { RToastProvider } from 'roughness'
+import { RToastProvider } from '@herouu/roughness'
 </script>
 
 <template>
@@ -68,7 +68,7 @@ import { RToastProvider } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { useToast } from 'roughness'
+import { useToast } from '@herouu/roughness'
 
 const toast = useToast()
 

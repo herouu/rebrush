@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RColorPicker } from 'roughness'
+import { RColorPicker } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let color = ref('')
@@ -15,7 +15,7 @@ The orange, yellow and green seem one colour, which descends pretty uniformly fr
 
 ```vue
 <script lang="ts" setup>
-import { RColorPicker } from 'roughness'
+import { RColorPicker } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let color = ref('')

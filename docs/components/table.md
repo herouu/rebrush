@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RBox, RKey, RSpace, RTable, RTableColumn, RText } from 'roughness'
+import { RBox, RKey, RSpace, RTable, RTableColumn, RText } from '@herouu/roughness'
 
 const data = [
   { [RKey]: 1, z: 2, element: 'He' },
@@ -20,7 +20,7 @@ Tic, tac, toe.
 
 ```vue
 <script lang="ts" setup>
-import { RTable, RTableColumn, RText } from 'roughness'
+import { RTable, RTableColumn, RText } from '@herouu/roughness'
 </script>
 
 <template>
@@ -56,7 +56,7 @@ import { RTable, RTableColumn, RText } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RTable, RTableColumn } from 'roughness'
+import { RTable, RTableColumn } from '@herouu/roughness'
 </script>
 
 <template>
@@ -116,7 +116,7 @@ See [Responsive Graphics](/components/graphics#responsive).
 
 ```vue
 <script lang="ts" setup>
-import { RKey, RTable, RTableColumn, RText } from 'roughness'
+import { RKey, RTable, RTableColumn, RText } from '@herouu/roughness'
 
 const data = [
   { [RKey]: 1, z: 2, element: 'He' },
@@ -156,7 +156,7 @@ const data = [
 
 ```vue
 <script lang="ts" setup>
-import { RBox, RTable } from 'roughness'
+import { RBox, RTable } from '@herouu/roughness'
 </script>
 
 <template>

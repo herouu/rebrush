@@ -9,7 +9,7 @@ Tells you something important.
 
 ```vue
 <script lang="ts" setup>
-import { RAlert, RSpace } from '@herouucn/roughness'
+import { RAlert, RSpace } from '@herouu/roughness'
 </script>
 
 <template>
@@ -33,8 +33,13 @@ import { RAlert, RSpace } from '@herouucn/roughness'
 
 ## Usage
 
-### Props
+<RUsage file="src/alert/index.vue">
 
-<Markdown>
-<include src="../../src/alert/index.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

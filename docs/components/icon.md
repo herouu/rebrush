@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { kebabCase } from 'lodash-es'
 import { CaseSensitive, icons, Regex, Tv, WholeWord } from 'lucide'
-import { RIcon, RInput, RSpace } from 'roughness'
+import { RIcon, RInput, RSpace } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let name = ref('Pencil')
@@ -25,8 +25,8 @@ Roughness recommends using (and redraws) [Lucide Icons](https://lucide.dev/).
 
 ```vue
 <script lang="ts" setup>
+import { RIcon, RSpace } from '@herouu/roughness'
 import { CaseSensitive, Regex, WholeWord } from 'lucide'
-import { RIcon, RSpace } from 'roughness'
 </script>
 
 <template>

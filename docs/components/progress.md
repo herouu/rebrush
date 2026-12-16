@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import gsap from 'gsap'
-import { RProgress, RSlider, RSpace } from 'roughness'
+import { RProgress, RSlider, RSpace } from '@herouu/roughness'
 import { reactive, ref, watch } from 'vue'
 
 let value = ref(0)
@@ -23,7 +23,7 @@ Deadline tomorrow.
 
 ```vue
 <script lang="ts" setup>
-import { RProgress, RSpace } from 'roughness'
+import { RProgress, RSpace } from '@herouu/roughness'
 </script>
 
 <template>
@@ -65,8 +65,8 @@ You need to install [`gsap`](https://www.npmjs.com/package/gsap) yourself.
 
 ```vue
 <script lang="ts" setup>
+import { RProgress, RSlider, RSpace } from '@herouu/roughness'
 import gsap from 'gsap'
-import { RProgress, RSlider, RSpace } from 'roughness'
 import { reactive, ref, watch } from 'vue'
 
 let value = ref(0)

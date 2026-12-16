@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RButton, RPopover, RSpace } from 'roughness'
+import { RButton, RPopover, RSpace } from '@herouu/roughness'
 </script>
 
 # Popover
@@ -14,7 +14,7 @@ Should this text appear in a popover?
 
 ```vue
 <script lang="ts" setup>
-import { RPopover, RSpace } from 'roughness'
+import { RPopover, RSpace } from '@herouu/roughness'
 </script>
 
 <template>
@@ -50,7 +50,7 @@ import { RPopover, RSpace } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RPopover, RSpace } from 'roughness'
+import { RPopover, RSpace } from '@herouu/roughness'
 </script>
 
 <template>

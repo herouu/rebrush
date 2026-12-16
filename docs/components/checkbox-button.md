@@ -9,7 +9,7 @@ Checkbox styled as a button.
 
 ```vue
 <script lang="ts" setup>
-import { RCheckboxButton } from '@herouucn/roughness'
+import { RCheckboxButton } from '@herouu/roughness'
 </script>
 
 <template>
@@ -21,6 +21,13 @@ import { RCheckboxButton } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/checkbox/checkbox-button.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/checkbox/checkbox-button.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

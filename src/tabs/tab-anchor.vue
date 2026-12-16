@@ -1,8 +1,8 @@
 <script lang="ts" setup>
 import '../common/style.scss'
 import { startCase } from 'lodash-es'
-import { Options } from 'roughjs/bin/core'
-import { Point } from 'roughjs/bin/geometry'
+import type { Options } from 'roughjs/bin/core'
+import type { Point } from 'roughjs/bin/geometry'
 import type { RoughSVG } from 'roughjs/bin/svg'
 import { computed } from 'vue'
 import type { RValueOrKey } from '../common/key'

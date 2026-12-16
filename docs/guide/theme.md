@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RButton, RSpace, RSwitch, useDark } from 'roughness'
+import { RButton, RSpace, RSwitch, useDark } from '@herouu/roughness'
 import { ref } from 'vue'
 
 const dark = useDark()
@@ -535,7 +535,7 @@ When the document's root element (usually `html`) has a `class` of `dark`, compo
 We also provide `useDark` function to control dark mode through script:
 
 ```js
-import { useDark } from 'roughness'
+import { useDark } from '@herouu/roughness'
 
 const dark = useDark()
 
@@ -556,7 +556,7 @@ Sometimes you may want customize styles with the theme colors of Roughness compo
 For situations where CSS cannot be used, such as canvas, you can use `useColors` to get the colors in current common properties:
 
 ```js
-import { useColors } from 'roughness'
+import { useColors } from '@herouu/roughness'
 
 const colors = useColors()
 
@@ -567,7 +567,7 @@ context.stroke = colors.value.primaryColor
 Alternatively, you can directly use colors from light or dark theme:
 
 ```js
-import { darkColors, lightColors } from 'roughness'
+import { darkColors, lightColors } from '@herouu/roughness'
 
 const context = canvas.getContext('2d')
 context.stroke = mix(lightColors.primaryColor, darkColors.primaryColor, 0.5)

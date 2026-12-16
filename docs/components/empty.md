@@ -9,7 +9,7 @@ Placeholder for empty states.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, REmpty } from '@herouucn/roughness'
+import { RButton, REmpty } from '@herouu/roughness'
 </script>
 
 <template>
@@ -25,8 +25,13 @@ import { RButton, REmpty } from '@herouucn/roughness'
 
 ## Usage
 
-### Props
+<RUsage file="src/empty/index.vue">
 
-<Markdown>
-<include src="../../src/empty/index.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

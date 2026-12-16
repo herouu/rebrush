@@ -2,7 +2,7 @@
 import '../common/style.scss'
 import { computed } from 'vue'
 import type { RValueOrKey } from '../common/key'
-import { SizeProps } from '../common/utils'
+import type { SizeProps } from '../common/utils'
 import { useLocal } from '../common/utils'
 import RCheckTag from './index.vue'
 

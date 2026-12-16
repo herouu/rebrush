@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RCheckbox, RForm, RFormItem, RInput, RRate, RSelect, RSwitch, RText } from 'roughness'
+import { RCheckbox, RForm, RFormItem, RInput, RRate, RSelect, RSwitch, RText } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let label = ref<string>('Label')
@@ -17,7 +17,7 @@ Power takes many forms.
 
 ```vue
 <script lang="ts" setup>
-import { RCheckbox, RForm, RFormItem, RInput, RRate, RSelect, RSwitch, RText } from 'roughness'
+import { RCheckbox, RForm, RFormItem, RInput, RRate, RSelect, RSwitch, RText } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let labelInline = ref(false)

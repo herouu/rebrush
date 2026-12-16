@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RCheckbox, RSelect, RSpace } from 'roughness'
+import { RCheckbox, RSelect, RSpace } from '@herouu/roughness'
 </script>
 
 # Select
@@ -14,7 +14,7 @@ We never choose anything at all. Things happen. Or not.
 
 ```vue
 <script lang="ts" setup>
-import { RCheckbox, RSelect } from 'roughness'
+import { RCheckbox, RSelect } from '@herouu/roughness'
 </script>
 
 <template>
@@ -42,7 +42,7 @@ import { RCheckbox, RSelect } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RCheckbox, RSelect } from 'roughness'
+import { RCheckbox, RSelect } from '@herouu/roughness'
 </script>
 
 <template>
@@ -70,7 +70,7 @@ import { RCheckbox, RSelect } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RCheckbox, RSelect, RSpace } from 'roughness'
+import { RCheckbox, RSelect, RSpace } from '@herouu/roughness'
 </script>
 
 <template>
@@ -98,7 +98,7 @@ import { RCheckbox, RSelect, RSpace } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RCheckbox, RSelect } from 'roughness'
+import { RCheckbox, RSelect } from '@herouu/roughness'
 </script>
 
 <template>

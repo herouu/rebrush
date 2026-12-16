@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RSwitch } from 'roughness'
+import { RSwitch } from '@herouu/roughness'
 </script>
 
 # Switch
@@ -12,7 +12,7 @@ Everybody 1-2-Switch!
 
 ```vue
 <script lang="ts" setup>
-import { RSwitch } from 'roughness'
+import { RSwitch } from '@herouu/roughness'
 </script>
 
 <template>

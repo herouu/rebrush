@@ -9,7 +9,7 @@ Select time from a picker.
 
 ```vue
 <script lang="ts" setup>
-import { RTimePicker } from '@herouucn/roughness'
+import { RTimePicker } from '@herouu/roughness'
 </script>
 
 <template>
@@ -21,6 +21,13 @@ import { RTimePicker } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/time-picker/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/time-picker/index.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

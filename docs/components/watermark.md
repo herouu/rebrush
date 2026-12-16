@@ -9,7 +9,7 @@ Add a text or image watermark.
 
 ```vue
 <script lang="ts" setup>
-import { RWatermark } from '@herouucn/roughness'
+import { RWatermark } from '@herouu/roughness'
 </script>
 
 <template>
@@ -23,6 +23,13 @@ import { RWatermark } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/watermark/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/watermark/index.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

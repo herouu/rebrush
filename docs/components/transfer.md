@@ -9,7 +9,7 @@ Move items between two panels.
 
 ```vue
 <script lang="ts" setup>
-import { RTransfer } from '@herouucn/roughness'
+import { RTransfer } from '@herouu/roughness'
 </script>
 
 <template>
@@ -21,6 +21,13 @@ import { RTransfer } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/transfer/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/transfer/index.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

@@ -9,7 +9,7 @@ Divide resizable panels.
 
 ```vue
 <script lang="ts" setup>
-import { RSplitter, RSplitterPanel } from '@herouucn/roughness'
+import { RSplitter, RSplitterPanel } from '@herouu/roughness'
 </script>
 
 <template>
@@ -24,10 +24,24 @@ import { RSplitter, RSplitterPanel } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/splitter/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/splitter/index.vue">
 
-<Markdown>
-<include src="../../src/splitter/splitter-panel.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/splitter/splitter-panel.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

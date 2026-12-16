@@ -9,7 +9,7 @@ Radio styled as a button.
 
 ```vue
 <script lang="ts" setup>
-import { RRadioButton } from '@herouucn/roughness'
+import { RRadioButton } from '@herouu/roughness'
 </script>
 
 <template>
@@ -21,6 +21,13 @@ import { RRadioButton } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/radio/radio-button.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/radio/radio-button.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

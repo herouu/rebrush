@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import '../common/style.scss'
 import { startCase } from 'lodash-es'
-import { Options } from 'roughjs/bin/core'
+import type { Options } from 'roughjs/bin/core'
 import type { RoughSVG } from 'roughjs/bin/svg'
 import type { InputHTMLAttributes } from 'vue'
 import { computed, inject, ref, watchEffect } from 'vue'

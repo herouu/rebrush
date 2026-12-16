@@ -9,7 +9,7 @@ Guide users through a product.
 
 ```vue
 <script lang="ts" setup>
-import { RTour, RTourStep } from '@herouucn/roughness'
+import { RTour, RTourStep } from '@herouu/roughness'
 </script>
 
 <template>
@@ -23,10 +23,24 @@ import { RTour, RTourStep } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/tour/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/tour/index.vue">
 
-<Markdown>
-<include src="../../src/tour/tour-step.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/tour/tour-step.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

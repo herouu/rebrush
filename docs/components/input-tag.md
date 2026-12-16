@@ -9,7 +9,7 @@ Input tags for adding multiple values.
 
 ```vue
 <script lang="ts" setup>
-import { RInputTag } from '@herouucn/roughness'
+import { RInputTag } from '@herouu/roughness'
 import { ref } from 'vue'
 
 const tags = ref<string[]>([])
@@ -24,6 +24,13 @@ const tags = ref<string[]>([])
 
 ## Usage
 
-<Markdown>
-<include src="../../src/input-tag/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/input-tag/index.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

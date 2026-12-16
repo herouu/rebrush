@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RSlider } from 'roughness'
+import { RSlider } from '@herouu/roughness'
 import { ref, watchEffect } from 'vue'
 
 const value = ref(62)
@@ -15,7 +15,7 @@ Caution: Slippery
 
 ```vue
 <script lang="ts" setup>
-import { RSlider } from 'roughness'
+import { RSlider } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let value = ref(62)

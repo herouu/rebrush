@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import '../common/style.scss'
 import { useMouseInElement, useMousePressed } from '@vueuse/core'
-import { Options } from 'roughjs/bin/core'
+import type { Options } from 'roughjs/bin/core'
 import type { RoughSVG } from 'roughjs/bin/svg'
 import type { InputHTMLAttributes } from 'vue'
 import { computed, useTemplateRef, watchEffect } from 'vue'

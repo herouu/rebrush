@@ -9,7 +9,7 @@ Single selection among multiple options.
 
 ```vue
 <script lang="ts" setup>
-import { RRadio, RRadioGroup, RSpace } from '@herouucn/roughness'
+import { RRadio, RRadioGroup, RSpace } from '@herouu/roughness'
 import { ref } from 'vue'
 
 const picked = ref('apple')
@@ -30,14 +30,24 @@ const picked = ref('apple')
 
 ## Usage
 
-### Radio Props
+<RUsage file="src/radio/index.vue">
 
-<Markdown>
-<include src="../../src/radio/index.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
 
-### Radio Group Props
+  ### {{ title }}
 
-<Markdown>
-<include src="../../src/radio/radio-group.vue" headingDepth="3"></include>
-</Markdown>
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/radio/radio-group.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

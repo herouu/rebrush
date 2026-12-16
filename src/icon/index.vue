@@ -5,9 +5,10 @@ import type { RoughSVG } from 'roughjs/bin/svg'
 import { computed } from 'vue'
 import { getLengthProperty, useTransitionListener } from '../common/property'
 import RGraphics from '../graphics/index.vue'
-import { drawSVGNode, getFilledSizeOptions, GraphicsProps, SVGNode, useGraphicsSelectors } from '../graphics/utils'
+import type { GraphicsProps, SVGNode } from '../graphics/utils'
+import { drawSVGNode, getFilledSizeOptions, useGraphicsSelectors } from '../graphics/utils'
 import RText from '../text/index.vue'
-import { IconNode } from './utils'
+import type { IconNode } from './utils'
 
 defineOptions({
   name: 'RIcon',

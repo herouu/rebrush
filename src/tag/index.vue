@@ -2,7 +2,7 @@
 import '../common/style.scss'
 import { X } from 'lucide'
 import RBox from '../box/index.vue'
-import { ColorProps, SizeProps } from '../common/utils'
+import type { ColorProps, SizeProps } from '../common/utils'
 import RIcon from '../icon/index.vue'
 import RSpace from '../space/index.vue'
 

@@ -9,7 +9,7 @@ Mention input for selecting from suggestions.
 
 ```vue
 <script lang="ts" setup>
-import { RMention } from '@herouucn/roughness'
+import { RMention } from '@herouu/roughness'
 import { ref } from 'vue'
 
 const content = ref('')
@@ -24,6 +24,13 @@ const content = ref('')
 
 ## Usage
 
-<Markdown>
-<include src="../../src/mention/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/mention/index.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

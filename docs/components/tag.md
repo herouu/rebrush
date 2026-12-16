@@ -9,7 +9,7 @@ Small label for marking and categorization.
 
 ```vue
 <script lang="ts" setup>
-import { RSpace, RTag } from '@herouucn/roughness'
+import { RSpace, RTag } from '@herouu/roughness'
 </script>
 
 <template>
@@ -35,8 +35,13 @@ import { RSpace, RTag } from '@herouucn/roughness'
 
 ## Usage
 
-### Props
+<RUsage file="src/tag/index.vue">
 
-<Markdown>
-<include src="../../src/tag/index.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

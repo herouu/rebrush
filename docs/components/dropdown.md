@@ -9,7 +9,7 @@ Display a dropdown menu.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RDropdown, RDropdownItem, RDropdownMenu } from '@herouucn/roughness'
+import { RButton, RDropdown, RDropdownItem, RDropdownMenu } from '@herouu/roughness'
 </script>
 
 <template>
@@ -30,14 +30,35 @@ import { RButton, RDropdown, RDropdownItem, RDropdownMenu } from '@herouucn/roug
 
 ## Usage
 
-<Markdown>
-<include src="../../src/dropdown/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/dropdown/index.vue">
 
-<Markdown>
-<include src="../../src/dropdown/dropdown-menu.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
 
-<Markdown>
-<include src="../../src/dropdown/dropdown-item.vue" headingDepth="3"></include>
-</Markdown>
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/dropdown/dropdown-menu.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/dropdown/dropdown-item.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

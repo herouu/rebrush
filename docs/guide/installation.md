@@ -3,25 +3,25 @@
 ## NPM
 
 ```shell
-npm i roughness
+npm i @herouu/roughness
 ```
 
 ## Using from CDN
 
-You can use roughness directly from a CDN via HTML tags:
+You can use Roughness directly from a CDN via HTML tags:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/roughness/dist/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@herouu/roughness/dist/style.css">
 
 <script type="importmap">
 {
   "imports": {
-    "roughness": "https://cdn.jsdelivr.net/npm/roughness",
-    "vue": "https://cdn.jsdelivr.net/npm/vue"
+    "@herouu/roughness": "https://cdn.jsdelivr.net/npm/@herouu/roughness/+esm",
+    "vue": "https://cdn.jsdelivr.net/npm/vue/+esm"
   }
 }
 </script>
 <script type="module">
-import * as roughness from 'roughness'
+import * as Roughness from '@herouu/roughness'
 </script>
 ```

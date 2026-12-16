@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RKeyboard } from 'roughness'
+import { RKeyboard } from '@herouu/roughness'
 </script>
 
 # Keyboard
@@ -14,7 +14,7 @@ Keyboard not found, Press F1 to continue.
 
 ```vue
 <script lang="ts" setup>
-import { RKeyboard } from 'roughness'
+import { RKeyboard } from '@herouu/roughness'
 </script>
 
 <template>
@@ -32,7 +32,7 @@ import { RKeyboard } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RKeyboard } from 'roughness'
+import { RKeyboard } from '@herouu/roughness'
 </script>
 
 <template>

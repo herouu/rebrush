@@ -9,7 +9,7 @@ Header for page titles and navigation.
 
 ```vue
 <script lang="ts" setup>
-import { RPageHeader } from '@herouucn/roughness'
+import { RPageHeader } from '@herouu/roughness'
 </script>
 
 <template>
@@ -21,6 +21,13 @@ import { RPageHeader } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/page-header/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/page-header/index.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

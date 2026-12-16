@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RLink, RScope } from 'roughness'
+import { RLink, RScope } from '@herouu/roughness'
 
 function performTimeConsumingOperation() {
   return 1
@@ -16,7 +16,7 @@ function performTimeConsumingOperation() {
 
 ```vue
 <script lang="ts" setup>
-import { RLink, RScope } from 'roughness'
+import { RLink, RScope } from '@herouu/roughness'
 
 function performTimeConsumingOperation() {
   // ...

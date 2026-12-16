@@ -1,9 +1,9 @@
 <p align="center">
-<a href="https://github.com/CyanSalt/roughness">
+<a href="https://github.com/herouu/roughness">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CyanSalt/roughness/main/docs/roughness-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CyanSalt/roughness/main/docs/roughness.svg">
-    <img alt="Roughness" src="https://raw.githubusercontent.com/CyanSalt/roughness/main/docs/roughness.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/herouu/roughness/main/docs/roughness-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/herouu/roughness/main/docs/roughness.svg">
+    <img alt="Roughness" src="https://raw.githubusercontent.com/herouu/roughness/main/docs/roughness.svg">
   </picture>
 </a>
 <br>
@@ -11,8 +11,8 @@ A Vue component library with hand-drawn appearance.
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/roughness">
-    <img src="https://img.shields.io/npm/v/roughness.svg">
+  <a href="https://www.npmjs.com/package/@herouu/roughness">
+    <img src="https://img.shields.io/npm/v/@herouu/roughness.svg">
   </a>
 </p>
 
@@ -23,7 +23,7 @@ A Vue component library with hand-drawn appearance.
 ## Installation
 
 ```shell
-npm i roughness
+npm i @herouu/roughness
 ```
 
 Or from a CDN like [jsdelivr](https://www.jsdelivr.com/) via HTML.

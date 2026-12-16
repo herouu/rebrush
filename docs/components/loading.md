@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RLoading, RText } from 'roughness'
+import { RLoading, RText } from '@herouu/roughness'
 </script>
 
 # Loading
@@ -12,7 +12,7 @@ Just a moment...
 
 ```vue
 <script lang="ts" setup>
-import { RLoading, RText } from 'roughness'
+import { RLoading, RText } from '@herouu/roughness'
 </script>
 
 <template>

@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RButton, RConfirm, useConfirm, useToast } from 'roughness'
+import { RButton, RConfirm, useConfirm, useToast } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let open = ref(false)
@@ -34,7 +34,7 @@ The nuke will be launched after 10s. Are you sure?
 
 ```vue
 <script lang="ts" setup>
-import { RButton } from 'roughness'
+import { RButton } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let open = ref(false)
@@ -61,7 +61,7 @@ function show() {
 
 ```vue
 <script lang="ts" setup>
-import { RConfirmProvider } from 'roughness'
+import { RConfirmProvider } from '@herouu/roughness'
 </script>
 
 <template>
@@ -73,7 +73,7 @@ import { RConfirmProvider } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { useConfirm, useToast } from 'roughness'
+import { useConfirm, useToast } from '@herouu/roughness'
 
 const confirm = useConfirm()
 const toast = useToast()
@@ -143,7 +143,7 @@ async function ask() {
 ### Composables
 
 ```ts
-import type { ComponentProps, ComponentRenderable } from 'roughness'
+import type { ComponentProps, ComponentRenderable } from '@herouu/roughness'
 
 export declare function useConfirm(): (
   renderable: ComponentRenderable<typeof RConfirm>,

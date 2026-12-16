@@ -9,7 +9,7 @@ Display and preview images.
 
 ```vue
 <script lang="ts" setup>
-import { RImage } from '@herouucn/roughness'
+import { RImage } from '@herouu/roughness'
 </script>
 
 <template>
@@ -21,10 +21,24 @@ import { RImage } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/image/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/image/index.vue">
 
-<Markdown>
-<include src="../../src/image/image-viewer.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/image/image-viewer.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

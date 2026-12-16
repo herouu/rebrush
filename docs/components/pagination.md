@@ -9,7 +9,7 @@ Divide data into pages.
 
 ```vue
 <script lang="ts" setup>
-import { RPagination } from '@herouucn/roughness'
+import { RPagination } from '@herouu/roughness'
 </script>
 
 <template>
@@ -21,6 +21,13 @@ import { RPagination } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/pagination/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/pagination/index.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { Heart } from 'lucide'
-import { RRate } from 'roughness'
+import { RRate } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let rate = ref(3)
@@ -18,7 +18,7 @@ Only God can judge me.
 
 ```vue
 <script lang="ts" setup>
-import { RRate } from 'roughness'
+import { RRate } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let rate = ref(3)
@@ -39,8 +39,8 @@ let rate = ref(3)
 
 ```vue
 <script lang="ts" setup>
+import { RRate } from '@herouu/roughness'
 import { Heart } from 'lucide'
-import { RRate } from 'roughness'
 </script>
 
 <template>

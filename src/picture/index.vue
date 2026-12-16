@@ -1,12 +1,12 @@
 <script lang="ts" setup>
 import '../common/style.scss'
 import { useMutationObserver } from '@vueuse/core'
-import { Options } from 'roughjs/bin/core'
+import type { Options } from 'roughjs/bin/core'
 import type { RoughSVG } from 'roughjs/bin/svg'
 import { computed, ref, useTemplateRef, watch } from 'vue'
 import RGraphics from '../graphics/index.vue'
-import type { SVGAttrs } from '../graphics/utils'
-import { drawSVGNode, parseSVGNode, SVGNode } from '../graphics/utils'
+import type { SVGAttrs, SVGNode } from '../graphics/utils'
+import { drawSVGNode, parseSVGNode } from '../graphics/utils'
 
 defineOptions({
   name: 'RPicture',

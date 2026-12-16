@@ -9,7 +9,7 @@ A button to quickly return to the top.
 
 ```vue
 <script lang="ts" setup>
-import { RBacktop } from '@herouucn/roughness'
+import { RBacktop } from '@herouu/roughness'
 </script>
 
 <template>
@@ -23,8 +23,13 @@ Scroll down the page to see it (when used in a scrollable context).
 
 ## Usage
 
-### Props
+<RUsage file="src/backtop/index.vue">
 
-<Markdown>
-<include src="../../src/backtop/index.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

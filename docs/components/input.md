@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RInput, RSpace } from 'roughness'
+import { RInput, RSpace } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let number = ref(5)
@@ -19,7 +19,7 @@ It was never the leader of Russia.
 
 ```vue
 <script lang="ts" setup>
-import { RInput } from 'roughness'
+import { RInput } from '@herouu/roughness'
 </script>
 
 <template>
@@ -37,7 +37,7 @@ import { RInput } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RInput } from 'roughness'
+import { RInput } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let poem = ref('Because I could not stop for Death,\nHe kindly stopped for me;\nThe carriage held but just ourselves\nAnd Immortality. ')
@@ -58,7 +58,7 @@ let poem = ref('Because I could not stop for Death,\nHe kindly stopped for me;\n
 
 ```vue
 <script lang="ts" setup>
-import { RInput } from 'roughness'
+import { RInput } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let number = ref(5)
@@ -83,7 +83,7 @@ let number = ref(5)
 
 ```vue
 <script lang="ts" setup>
-import { RInput, RSpace } from 'roughness'
+import { RInput, RSpace } from '@herouu/roughness'
 
 </script>
 
@@ -108,7 +108,7 @@ import { RInput, RSpace } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RInput, RSpace } from 'roughness'
+import { RInput, RSpace } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let email = ref('java.lang.NullPointerException')

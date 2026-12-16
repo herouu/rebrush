@@ -9,7 +9,7 @@ Display hierarchical data.
 
 ```vue
 <script lang="ts" setup>
-import { RTree } from '@herouucn/roughness'
+import { RTree } from '@herouu/roughness'
 </script>
 
 <template>
@@ -21,6 +21,13 @@ import { RTree } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/tree/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/tree/index.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

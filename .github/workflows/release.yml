@@ -2,6 +2,17 @@ name: Release
 
 on:
   workflow_dispatch:
+    inputs:
+      pre_release:
+        description: '测试发布标识（如 next / beta / rc），留空则正式发布'
+        required: false
+        default: ''
+        type: string
+
+# Prevent two releases from running at the same time
+concurrency:
+  group: release
+  cancel-in-progress: false
 
 jobs:
   release:
@@ -9,6 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      # Required for npm trusted publishing (OIDC)
       id-token: write
     steps:
       - name: Checkout
@@ -27,16 +39,33 @@ jobs:
           version: 11
 
       - name: Install Node.js
-        uses: actions/setup-node@v6
+        # v7 no longer injects a dummy NODE_AUTH_TOKEN, which would make npm
+        # skip the OIDC token exchange. No registry-url: it would write an
+        # .npmrc auth line that interferes with trusted publishing.
+        uses: actions/setup-node@v7
         with:
           node-version-file: .node-version
-          registry-url: https://registry.npmjs.org
           package-manager-cache: false
+
+      - name: Ensure npm supports trusted publishing
+        # Trusted publishing requires npm >= 11.5.1
+        run: |
+          npm install --global npm@^11.5.1
+          npm --version
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
       - name: Release
-        run: pnpm release
+        # No NPM_TOKEN / NODE_AUTH_TOKEN: npm authenticates via GitHub OIDC.
+        # With a pre-release identifier this publishes e.g. 0.3.0-next.0 under
+        # the matching dist-tag, which is handy for testing the pipeline.
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PRE_RELEASE: ${{ inputs.pre_release }}
+        run: |
+          if [ -n "$PRE_RELEASE" ]; then
+            pnpm run release -- --preRelease="$PRE_RELEASE" --npm.tag="$PRE_RELEASE"
+          else
+            pnpm run release
+          fi

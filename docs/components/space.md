@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RButton, RSpace, RText } from 'roughness'
+import { RButton, RSpace, RText } from '@herouu/roughness'
 </script>
 
 # Space
@@ -14,7 +14,7 @@ We need to keep our distance.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RSpace } from 'roughness'
+import { RButton, RSpace } from '@herouu/roughness'
 </script>
 
 <template>
@@ -40,7 +40,7 @@ import { RButton, RSpace } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RSpace } from 'roughness'
+import { RButton, RSpace } from '@herouu/roughness'
 </script>
 
 <template>
@@ -74,7 +74,7 @@ import { RButton, RSpace } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RSpace } from 'roughness'
+import { RButton, RSpace } from '@herouu/roughness'
 </script>
 
 <template>
@@ -100,7 +100,7 @@ import { RButton, RSpace } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RSpace, RText } from 'roughness'
+import { RSpace, RText } from '@herouu/roughness'
 </script>
 
 <template>

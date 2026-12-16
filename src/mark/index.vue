@@ -2,7 +2,7 @@
 import { useResizeObserver } from '@vueuse/core'
 import { shallowRef, useTemplateRef, watchEffect } from 'vue'
 import { useTriggerable } from '../common/utils'
-import { RoughAnnotation } from './utils'
+import type { RoughAnnotation } from './utils'
 
 defineOptions({
   name: 'RMark',

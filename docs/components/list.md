@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RList, RListItem, RSpace, RText } from 'roughness'
+import { RList, RListItem, RSpace, RText } from '@herouu/roughness'
 </script>
 
 # List
@@ -14,7 +14,7 @@ I always make a list before I go to the grocery store. Sometimes, I even remembe
 
 ```vue
 <script lang="ts" setup>
-import { RList, RListItem } from 'roughness'
+import { RList, RListItem } from '@herouu/roughness'
 </script>
 
 <template>
@@ -44,7 +44,7 @@ import { RList, RListItem } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RList, RListItem } from 'roughness'
+import { RList, RListItem } from '@herouu/roughness'
 </script>
 
 <template>

@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import '../common/style.scss'
 import { useSlots } from 'vue'
-import { ListItemProps } from '../common/list'
+import type { ListItemProps } from '../common/list'
 import { useListItem } from '../common/list'
 import { panelsInjection } from './utils'
 

@@ -1,10 +1,10 @@
 <script lang="ts" setup>
 import '../common/style.scss'
-import { Options } from 'roughjs/bin/core'
+import type { Options } from 'roughjs/bin/core'
 import type { RoughSVG } from 'roughjs/bin/svg'
 import { computed, useSlots } from 'vue'
 import { useTransitionListener } from '../common/property'
-import { ColorProps } from '../common/utils'
+import type { ColorProps } from '../common/utils'
 import { useDrawBox } from '../composables'
 import RGraphics from '../graphics/index.vue'
 import type { GraphicsProps } from '../graphics/utils'

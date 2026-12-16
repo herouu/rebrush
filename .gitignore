@@ -5,6 +5,9 @@ cache
 .*cache
 .temp
 
+# Packed tarballs
+*.tgz
+
 # Log files
 npm-debug.log*
 yarn-debug.log*

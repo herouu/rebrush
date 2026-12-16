@@ -9,7 +9,7 @@ Displays the current page location within a hierarchy.
 
 ```vue
 <script lang="ts" setup>
-import { RBreadcrumb, RBreadcrumbItem } from '@herouucn/roughness'
+import { RBreadcrumb, RBreadcrumbItem } from '@herouu/roughness'
 </script>
 
 <template>
@@ -31,14 +31,24 @@ import { RBreadcrumb, RBreadcrumbItem } from '@herouucn/roughness'
 
 ## Usage
 
-### Breadcrumb Props
+<RUsage file="src/breadcrumb/index.vue">
 
-<Markdown>
-<include src="../../src/breadcrumb/index.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
 
-### Breadcrumb Item Props
+  ### {{ title }}
 
-<Markdown>
-<include src="../../src/breadcrumb/breadcrumb-item.vue" headingDepth="3"></include>
-</Markdown>
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/breadcrumb/breadcrumb-item.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

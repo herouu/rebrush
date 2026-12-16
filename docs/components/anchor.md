@@ -9,7 +9,7 @@ Hyperlinks to scroll on one page.
 
 ```vue
 <script lang="ts" setup>
-import { RAnchor, RAnchorLink } from '@herouucn/roughness'
+import { RAnchor, RAnchorLink } from '@herouu/roughness'
 </script>
 
 <template>
@@ -24,10 +24,24 @@ import { RAnchor, RAnchorLink } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/anchor/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/anchor/index.vue">
 
-<Markdown>
-<include src="../../src/anchor/anchor-link.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/anchor/anchor-link.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

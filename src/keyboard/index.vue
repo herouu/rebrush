@@ -1,9 +1,9 @@
 <script lang="ts" setup>
 import '../common/style.scss'
-import { Options } from 'roughjs/bin/core'
-import { RoughSVG } from 'roughjs/bin/svg'
+import type { Options } from 'roughjs/bin/core'
+import type { RoughSVG } from 'roughjs/bin/svg'
 import { getLengthProperty, useTransitionListener } from '../common/property'
-import { ColorProps, SizeProps } from '../common/utils'
+import type { ColorProps, SizeProps } from '../common/utils'
 import RGraphics from '../graphics/index.vue'
 import { getFilledSizeOptions, getSVGSize } from '../graphics/utils'
 

@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RButton, RSpace } from 'roughness'
+import { RButton, RSpace } from '@herouu/roughness'
 </script>
 
 # Button
@@ -14,7 +14,7 @@ My first name is Belly.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RSpace } from 'roughness'
+import { RButton, RSpace } from '@herouu/roughness'
 </script>
 
 <template>
@@ -42,7 +42,7 @@ See also [Box](/components/box#example).
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RSpace } from 'roughness'
+import { RButton, RSpace } from '@herouu/roughness'
 </script>
 
 <template>
@@ -68,7 +68,7 @@ import { RButton, RSpace } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RSpace } from 'roughness'
+import { RButton, RSpace } from '@herouu/roughness'
 </script>
 
 <template>
@@ -92,7 +92,7 @@ import { RButton, RSpace } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RSpace } from 'roughness'
+import { RButton, RSpace } from '@herouu/roughness'
 </script>
 
 <template>

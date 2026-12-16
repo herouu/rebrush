@@ -9,7 +9,7 @@ Selectable tags.
 
 ```vue
 <script lang="ts" setup>
-import { RCheckTag } from '@herouucn/roughness'
+import { RCheckTag } from '@herouu/roughness'
 import { ref } from 'vue'
 
 const checked = ref(false)
@@ -24,10 +24,24 @@ const checked = ref(false)
 
 ## Usage
 
-<Markdown>
-<include src="../../src/check-tag/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/check-tag/index.vue">
 
-<Markdown>
-<include src="../../src/check-tag/check-tag-group.vue" headingDepth="3"></include>
-</Markdown>
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+
+
+<RUsage file="src/check-tag/check-tag-group.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

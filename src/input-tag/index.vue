@@ -3,7 +3,7 @@ import '../common/style.scss'
 import { X } from 'lucide'
 import { computed, ref } from 'vue'
 import RBox from '../box/index.vue'
-import { SizeProps } from '../common/utils'
+import type { SizeProps } from '../common/utils'
 import RIcon from '../icon/index.vue'
 import RTag from '../tag/index.vue'
 

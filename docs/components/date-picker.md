@@ -9,7 +9,7 @@ Select a date from a calendar popup.
 
 ```vue
 <script lang="ts" setup>
-import { RDatePicker } from '@herouucn/roughness'
+import { RDatePicker } from '@herouu/roughness'
 </script>
 
 <template>
@@ -21,6 +21,13 @@ import { RDatePicker } from '@herouucn/roughness'
 
 ## Usage
 
-<Markdown>
-<include src="../../src/date-picker/index.vue" headingDepth="3"></include>
-</Markdown>
+<RUsage file="src/date-picker/index.vue">
+
+  <template #title="{ title }">
+
+  ### {{ title }}
+
+  </template>
+
+</RUsage>
+

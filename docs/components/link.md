@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RLink, RSpace } from 'roughness'
+import { RLink, RSpace } from '@herouu/roughness'
 </script>
 
 # Link
@@ -14,7 +14,7 @@ The blood moon rises once again. Please be careful, Link...
 
 ```vue
 <script lang="ts" setup>
-import { RLink, RSpace } from 'roughness'
+import { RLink, RSpace } from '@herouu/roughness'
 </script>
 
 <template>
@@ -40,7 +40,7 @@ See [Text](/components/text).
 
 ```vue
 <script lang="ts" setup>
-import { RLink, RSpace } from 'roughness'
+import { RLink, RSpace } from '@herouu/roughness'
 </script>
 
 <template>
@@ -64,7 +64,7 @@ import { RLink, RSpace } from 'roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RLink, RSpace } from 'roughness'
+import { RLink, RSpace } from '@herouu/roughness'
 </script>
 
 <template>

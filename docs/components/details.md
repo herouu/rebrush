@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RButton, RDetails, RSpace, RText } from 'roughness'
+import { RButton, RDetails, RSpace, RText } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let open = ref(true)
@@ -19,7 +19,7 @@ The devil is in the details.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RDetails, RSpace } from 'roughness'
+import { RButton, RDetails, RSpace } from '@herouu/roughness'
 import { ref } from 'vue'
 
 let open = ref(true)

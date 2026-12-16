@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import '../common/style.scss'
-import { SizeProps } from '../common/utils'
+import type { SizeProps } from '../common/utils'
 
 defineOptions({
   name: 'RDescriptions',

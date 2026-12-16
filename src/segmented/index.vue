@@ -2,7 +2,7 @@
 import '../common/style.scss'
 import { computed } from 'vue'
 import RBox from '../box/index.vue'
-import { SizeProps } from '../common/utils'
+import type { SizeProps } from '../common/utils'
 import { useLocal } from '../common/utils'
 import type { SegmentedOption } from './utils'
 
