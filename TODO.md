@@ -2,18 +2,18 @@
 
 ## Element Plus component parity
 
-Rebrush currently covers 70 of the 80 Element Plus components: 68 direct equivalents, plus `RToast`/`RConfirm` as replacements for Message/Message Box. The following Element Plus components are not implemented yet:
+Rebrush now covers all 80 Element Plus components: 70 previous equivalents, plus the following components and directives added for full parity:
 
-- [ ] Scrollbar (`el-scrollbar`)
-- [ ] Typography (`el-text` title/paragraph presets; `RText`/`RLink` only cover inline text)
-- [ ] Color Picker Panel (`el-color-picker-panel`)
-- [ ] Date Picker Panel (`el-date-picker-panel`)
-- [ ] Input OTP (`el-input-otp`)
-- [ ] Time Select (`el-time-select`)
-- [ ] Virtualized Select (`el-select-v2`)
-- [ ] Virtualized Table (`el-table-v2`)
-- [ ] Virtualized Tree (`el-tree-v2`)
-- [ ] Infinite Scroll (`v-infinite-scroll`)
-- [ ] Countdown (`el-statistic` countdown slot, documented under Statistic in Element Plus 2.14)
+- [x] Scrollbar (`RScrollbar`)
+- [x] Typography (`RText` supports `type`, `truncated`, and `line-clamp`; see also the Typography guide)
+- [x] Color Picker Panel (`RColorPickerPanel`)
+- [x] Date Picker Panel (`RDatePickerPanel`)
+- [x] Input OTP (`RInputOtp`)
+- [x] Time Select (`RTimeSelect`)
+- [x] Virtualized Select (`RSelectV2`)
+- [x] Virtualized Table (`RTableV2`)
+- [x] Virtualized Tree (`RTreeV2`)
+- [x] Infinite Scroll (`vInfiniteScroll`)
+- [x] Countdown (`RCountdown`)
 
 Element Plus Border and Color token pages are covered by the theme guide instead of standalone components.

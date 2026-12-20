@@ -31,3 +31,5 @@ import { RStatistic } from '@herouu/rebrush'
 
 </RUsage>
 
+For countdown values, see [Countdown](/components/countdown).
+
