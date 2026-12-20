@@ -9,7 +9,7 @@ Input with suggestion dropdown.
 
 ```vue
 <script lang="ts" setup>
-import { RAutocomplete } from '@herouu/roughness'
+import { RAutocomplete } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 const keyword = ref('')

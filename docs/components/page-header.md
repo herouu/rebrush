@@ -9,7 +9,7 @@ Header for page titles and navigation.
 
 ```vue
 <script lang="ts" setup>
-import { RPageHeader } from '@herouu/roughness'
+import { RPageHeader } from '@herouu/rebrush'
 </script>
 
 <template>

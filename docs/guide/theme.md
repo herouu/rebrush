@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RButton, RCard, RCheckbox, RInput, RSelect, RSpace, RSwitch, RTag, RThemeProvider, useDark, useTheme } from '@herouu/roughness'
+import { RButton, RCard, RCheckbox, RInput, RSelect, RSpace, RSwitch, RTag, RThemeProvider, useDark, useTheme } from '@herouu/rebrush'
 
 const dark = useDark()
 const { theme: preset, setTheme } = useTheme()
@@ -17,11 +17,11 @@ const presets = [
 
 # Theme
 
-Roughness has a built-in set of colors and supports dark and light themes. It also provides a theme system with several preset visual styles and supports user-defined themes.
+Rebrush has a built-in set of colors and supports dark and light themes. It also provides a theme system with several preset visual styles and supports user-defined themes.
 
 ## Preset Themes
 
-Roughness ships with several built-in themes:
+Rebrush ships with several built-in themes:
 
 - `default`: the original One Light / One Dark color scheme.
 - `paper`: a ruled notebook paper look with warm cream colors.
@@ -105,7 +105,7 @@ It is recommended to use [Annotation Mono](https://qwerasd205.github.io/Annotati
 
 You can use [小赖字体 / 小賴字體 / シャオライ / Xiaolai Font](https://github.com/lxgw/kose-font) for CJK (Chinese, Japanese and Korean) characters.
 
-For important elements such as titles, you can use [Cabin Sketch](https://fonts.google.com/specimen/Cabin+Sketch).
+For important elements such as titles, you can use a hand-drawn display font such as [Kalam](https://fonts.google.com/specimen/Kalam) or [Caveat](https://fonts.google.com/specimen/Caveat).
 
 ::: warning
 
@@ -134,7 +134,7 @@ Always add `cursive` or `monospace` or other fallback font at the end of the lis
 A theme combines three layers: color and typography CSS variables, Rough.js graphics options, and optional page surface styles. Use `defineTheme` to create a theme and `registerTheme` (or `useTheme().registerTheme`) to register it:
 
 ```js
-import { defineTheme, useTheme } from '@herouu/roughness'
+import { defineTheme, useTheme } from '@herouu/rebrush'
 
 const myTheme = defineTheme({
   name: 'my-theme',
@@ -193,7 +193,7 @@ To apply a theme to only part of the page, wrap content with `<RThemeProvider>`:
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RThemeProvider } from '@herouu/roughness'
+import { RButton, RThemeProvider } from '@herouu/rebrush'
 </script>
 
 <template>
@@ -303,7 +303,7 @@ All elements with `r-*` classes support the following style variables:
 
 </RStylesTable>
 
-These are only valid for Roughness elements. If you want it to take effect for the entire page, you can define the following styles:
+These are only valid for Rebrush elements. If you want it to take effect for the entire page, you can define the following styles:
 
 ```css
 body {
@@ -563,7 +563,7 @@ The following properties (of colors) change with dark/light theme changes: {#col
 
   </template>
 
-  Color of foreground content such as text and borders. This is only valid for Roughness components. If you want it to take effect for the entire page, you can define the following styles:
+  Color of foreground content such as text and borders. This is only valid for Rebrush components. If you want it to take effect for the entire page, you can define the following styles:
 
   ```css
   body {
@@ -581,7 +581,7 @@ The following properties (of colors) change with dark/light theme changes: {#col
 
   </template>
 
-  Color of background content such as backdrop and text stroke. This is only valid for Roughness components. If you want it to take effect for the entire page, you can define the following styles:
+  Color of background content such as backdrop and text stroke. This is only valid for Rebrush components. If you want it to take effect for the entire page, you can define the following styles:
 
   ```css
   body {
@@ -696,7 +696,7 @@ When the document's root element (usually `html`) has a `class` of `dark`, compo
 We also provide `useDark` function to control dark mode through script:
 
 ```js
-import { useDark } from '@herouu/roughness'
+import { useDark } from '@herouu/rebrush'
 
 const dark = useDark()
 
@@ -706,7 +706,7 @@ dark.value = !dark.value
 
 ## Theming Custom Components
 
-Sometimes you may want customize styles with the theme colors of Roughness components. You can use the Roughness common style properties via CSS `var()`:
+Sometimes you may want customize styles with the theme colors of Rebrush components. You can use the Rebrush common style properties via CSS `var()`:
 
 ```css
 .my-element {
@@ -717,7 +717,7 @@ Sometimes you may want customize styles with the theme colors of Roughness compo
 For situations where CSS cannot be used, such as canvas, you can use `useColors` to get the colors in current common properties:
 
 ```js
-import { useColors } from '@herouu/roughness'
+import { useColors } from '@herouu/rebrush'
 
 const colors = useColors()
 
@@ -728,7 +728,7 @@ context.stroke = colors.value.primaryColor
 Alternatively, you can directly use colors from light or dark theme:
 
 ```js
-import { darkColors, lightColors } from '@herouu/roughness'
+import { darkColors, lightColors } from '@herouu/rebrush'
 
 const context = canvas.getContext('2d')
 context.stroke = mix(lightColors.primaryColor, darkColors.primaryColor, 0.5)

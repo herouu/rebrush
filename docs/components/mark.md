@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { annotate } from 'rough-notation'
-import { RInput, RMark, RSpace } from '@herouu/roughness'
+import { RInput, RMark, RSpace } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 const pence = ref(915)
@@ -22,7 +22,7 @@ You need to install [`rough-notation`](https://www.npmjs.com/package/rough-notat
 
 ```vue
 <script lang="ts" setup>
-import { RInput, RMark, RSpace } from '@herouu/roughness'
+import { RInput, RMark, RSpace } from '@herouu/rebrush'
 import { annotate } from 'rough-notation'
 import { ref } from 'vue'
 

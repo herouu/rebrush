@@ -14,7 +14,7 @@ const {
 } = defineProps<{
   /**
    * Row key or data.
-   * {@link https://roughness.vercel.app/guide/specs#list-rendering}
+   * {@link https://rebrush.vercel.app/guide/specs#list-rendering}
    * @private
    */
   row: RValueOrKey,

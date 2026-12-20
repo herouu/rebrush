@@ -52,7 +52,7 @@ const {
   label?: string,
   /**
    * Item key or data when checked in the CheckboxGroup.
-   * See [List Rendering]{@link https://roughness.vercel.app/guide/specs#list-rendering}.
+   * See [List Rendering]{@link https://rebrush.vercel.app/guide/specs#list-rendering}.
    */
   value?: RValueOrKey,
 } & InputProps>()
@@ -249,7 +249,7 @@ function draw(rc: RoughSVG, svg: SVGSVGElement, overridden: Options) {
     text-decoration-line: line-through;
   }
 }
-@layer roughness__base {
+@layer rebrush__base {
   .r-checkbox__input {
     @include reset.input-checkbox;
   }

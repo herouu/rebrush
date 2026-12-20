@@ -17,7 +17,7 @@ const {
 } = defineProps<{
   /**
    * Tab item key or data.
-   * See [List Rendering]{@link https://roughness.vercel.app/guide/specs#list-rendering}.
+   * See [List Rendering]{@link https://rebrush.vercel.app/guide/specs#list-rendering}.
    */
   value: RValueOrKey,
 } & ListItemProps>()

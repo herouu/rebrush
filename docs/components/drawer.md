@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RButton, RDrawer } from '@herouu/roughness'
+import { RButton, RDrawer } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 let open = ref(false)
@@ -27,7 +27,7 @@ There is a time machine hidden in the drawer.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RDrawer } from '@herouu/roughness'
+import { RButton, RDrawer } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 let open = ref(false)
@@ -84,7 +84,7 @@ function show() {
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RDrawer } from '@herouu/roughness'
+import { RButton, RDrawer } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 let bottomOpen = ref(false)

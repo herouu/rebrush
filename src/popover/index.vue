@@ -354,7 +354,7 @@ useGraphicsConfig({
   position: relative;
   display: inline-block;
 }
-@layer roughness__base {
+@layer rebrush__base {
   .r-popover__anchor {
     @include reset.button;
   }

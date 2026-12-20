@@ -216,7 +216,7 @@ function draw(rc: RoughSVG, svg: SVGSVGElement, overridden: Options) {
     inline-size: auto;
   }
 }
-@layer roughness__base {
+@layer rebrush__base {
   .r-input__input {
     @include reset.input;
   }

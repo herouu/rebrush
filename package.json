@@ -1,12 +1,13 @@
 {
-  "name": "@herouu/roughness",
+  "name": "@herouu/rebrush",
   "version": "0.0.1",
-  "description": "A Vue component library with hand-drawn appearance",
+  "description": "A Vue 3 component library with switchable themes, from hand-drawn sketches to polished interfaces",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
-    "dist"
+    "dist",
+    "THIRD_PARTY_NOTICES.md"
   ],
   "publishConfig": {
     "access": "public"
@@ -30,19 +31,19 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/herouu/roughness.git"
+    "url": "git+https://github.com/herouu/rebrush.git"
   },
   "keywords": [
     "component",
     "rough",
     "vue"
   ],
-  "author": "CyanSalt",
-  "license": "ISC",
+  "author": "Rebrush contributors",
+  "license": "MIT",
   "bugs": {
-    "url": "https://github.com/herouu/roughness/issues"
+    "url": "https://github.com/herouu/rebrush/issues"
   },
-  "homepage": "https://github.com/herouu/roughness#readme",
+  "homepage": "https://github.com/herouu/rebrush#readme",
   "devEngines": {
     "runtime": {
       "name": "node",

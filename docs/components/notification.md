@@ -9,7 +9,7 @@ Show global notification messages.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RNotificationProvider, useNotification } from '@herouu/roughness'
+import { RButton, RNotificationProvider, useNotification } from '@herouu/rebrush'
 
 const notify = useNotification()
 

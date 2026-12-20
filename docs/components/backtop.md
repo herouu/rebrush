@@ -9,7 +9,7 @@ A button to quickly return to the top.
 
 ```vue
 <script lang="ts" setup>
-import { RBacktop } from '@herouu/roughness'
+import { RBacktop } from '@herouu/rebrush'
 </script>
 
 <template>

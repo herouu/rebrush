@@ -9,7 +9,7 @@ Row component for grid layout.
 
 ```vue
 <script lang="ts" setup>
-import { RCol, RRow } from '@herouu/roughness'
+import { RCol, RRow } from '@herouu/rebrush'
 </script>
 
 <template>

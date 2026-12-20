@@ -9,7 +9,7 @@ Display content in a rotating carousel.
 
 ```vue
 <script lang="ts" setup>
-import { RCarousel, RCarouselItem } from '@herouu/roughness'
+import { RCarousel, RCarouselItem } from '@herouu/rebrush'
 </script>
 
 <template>

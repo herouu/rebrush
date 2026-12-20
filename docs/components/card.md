@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RCard, RSpace } from '@herouu/roughness'
+import { RCard, RSpace } from '@herouu/rebrush'
 </script>
 
 # Card
@@ -14,7 +14,7 @@ Sawatdee Card!
 
 ```vue
 <script lang="ts" setup>
-import { RCard } from '@herouu/roughness'
+import { RCard } from '@herouu/rebrush'
 </script>
 
 <template>
@@ -44,7 +44,7 @@ import { RCard } from '@herouu/roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RCard, RSpace } from '@herouu/roughness'
+import { RCard, RSpace } from '@herouu/rebrush'
 </script>
 
 <template>

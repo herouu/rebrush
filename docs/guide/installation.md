@@ -3,25 +3,25 @@
 ## NPM
 
 ```shell
-npm i @herouu/roughness
+npm i @herouu/rebrush
 ```
 
 ## Using from CDN
 
-You can use Roughness directly from a CDN via HTML tags:
+You can use Rebrush directly from a CDN via HTML tags:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@herouu/roughness/dist/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@herouu/rebrush/dist/style.css">
 
 <script type="importmap">
 {
   "imports": {
-    "@herouu/roughness": "https://cdn.jsdelivr.net/npm/@herouu/roughness/+esm",
+    "@herouu/rebrush": "https://cdn.jsdelivr.net/npm/@herouu/rebrush/+esm",
     "vue": "https://cdn.jsdelivr.net/npm/vue/+esm"
   }
 }
 </script>
 <script type="module">
-import * as Roughness from '@herouu/roughness'
+import * as Rebrush from '@herouu/rebrush'
 </script>
 ```

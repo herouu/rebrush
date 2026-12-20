@@ -9,7 +9,7 @@ Display a dropdown menu.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RDropdown, RDropdownItem, RDropdownMenu } from '@herouu/roughness'
+import { RButton, RDropdown, RDropdownItem, RDropdownMenu } from '@herouu/rebrush'
 </script>
 
 <template>

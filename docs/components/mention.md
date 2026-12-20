@@ -9,7 +9,7 @@ Mention input for selecting from suggestions.
 
 ```vue
 <script lang="ts" setup>
-import { RMention } from '@herouu/roughness'
+import { RMention } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 const content = ref('')

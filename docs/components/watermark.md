@@ -9,11 +9,11 @@ Add a text or image watermark.
 
 ```vue
 <script lang="ts" setup>
-import { RWatermark } from '@herouu/roughness'
+import { RWatermark } from '@herouu/rebrush'
 </script>
 
 <template>
-  <RWatermark content="Roughness">
+  <RWatermark content="Rebrush">
     <div style="height: 160px">Content</div>
   </RWatermark>
 </template>

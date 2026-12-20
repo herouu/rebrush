@@ -9,7 +9,7 @@ Small label for marking and categorization.
 
 ```vue
 <script lang="ts" setup>
-import { RSpace, RTag } from '@herouu/roughness'
+import { RSpace, RTag } from '@herouu/rebrush'
 </script>
 
 <template>

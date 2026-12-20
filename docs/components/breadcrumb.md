@@ -9,7 +9,7 @@ Displays the current page location within a hierarchy.
 
 ```vue
 <script lang="ts" setup>
-import { RBreadcrumb, RBreadcrumbItem } from '@herouu/roughness'
+import { RBreadcrumb, RBreadcrumbItem } from '@herouu/rebrush'
 </script>
 
 <template>

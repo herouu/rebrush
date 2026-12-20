@@ -37,7 +37,7 @@ defineSlots<{
   initial-value: 0px;
 }
 
-@layer roughness__base {
+@layer rebrush__base {
   a.r-link {
     @include reset.a;
   }

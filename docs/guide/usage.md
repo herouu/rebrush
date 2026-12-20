@@ -1,6 +1,6 @@
 # Usage
 
-Roughness supports Vue 3.
+Rebrush supports Vue 3.
 
 ::: tip
 
@@ -10,11 +10,11 @@ The examples here assume you are using a bundler such as [Vite](https://vitejs.d
 
 ## Import On Demand
 
-Roughness supports tree-shaking. Components that are never imported will be ignored by the bundler.
+Rebrush supports tree-shaking. Components that are never imported will be ignored by the bundler.
 
 ```vue
 <script lang="ts" setup>
-import { RButton } from '@herouu/roughness'
+import { RButton } from '@herouu/rebrush'
 </script>
 
 <template>
@@ -25,7 +25,7 @@ import { RButton } from '@herouu/roughness'
 Stylesheets do not currently support importing on demand. You may need to import it where appropriate.
 
 ```js
-import '@herouu/roughness/dist/style.css'
+import '@herouu/rebrush/dist/style.css'
 ```
 
 ## Install Globally
@@ -33,8 +33,8 @@ import '@herouu/roughness/dist/style.css'
 You can also install all components in the app, but doing so may result in unwanted components in the build.
 
 ```js
-import '@herouu/roughness/dist/style.css'
-import Roughness from '@herouu/roughness'
+import '@herouu/rebrush/dist/style.css'
+import Rebrush from '@herouu/rebrush'
 
-createApp(App).use(Roughness)
+createApp(App).use(Rebrush)
 ```

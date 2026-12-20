@@ -9,7 +9,7 @@ Display dates in a calendar grid.
 
 ```vue
 <script lang="ts" setup>
-import { RCalendar } from '@herouu/roughness'
+import { RCalendar } from '@herouu/rebrush'
 </script>
 
 <template>

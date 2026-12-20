@@ -9,7 +9,7 @@ Guide users through a sequence of steps.
 
 ```vue
 <script lang="ts" setup>
-import { RStep, RSteps } from '@herouu/roughness'
+import { RStep, RSteps } from '@herouu/rebrush'
 </script>
 
 <template>

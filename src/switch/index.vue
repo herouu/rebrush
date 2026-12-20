@@ -205,7 +205,7 @@ function draw(rc: RoughSVG, svg: SVGSVGElement, overridden: Options) {
     text-decoration-line: line-through;
   }
 }
-@layer roughness__base {
+@layer rebrush__base {
   .r-switch__input {
     @include reset.input-checkbox;
   }

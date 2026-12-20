@@ -40,5 +40,5 @@ provide(disabledInjection, toRef(() => disabled))
 
 <style lang="scss">
 @use '../common/_reset';
-@layer roughness__base { .r-radio-group { @include reset.fieldset; } }
+@layer rebrush__base { .r-radio-group { @include reset.fieldset; } }
 </style>

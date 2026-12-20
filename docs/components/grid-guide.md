@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RGridGuide } from '@herouu/roughness'
+import { RGridGuide } from '@herouu/rebrush'
 </script>
 
 # Grid Guide
@@ -12,7 +12,7 @@ Guide lines are always straight.
 
 ```vue
 <script lang="ts" setup>
-import { RGridGuide } from '@herouu/roughness'
+import { RGridGuide } from '@herouu/rebrush'
 </script>
 
 <template>

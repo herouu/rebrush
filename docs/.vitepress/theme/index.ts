@@ -1,6 +1,7 @@
 import DefaultTheme from 'vitepress/theme'
 import { h } from 'vue'
-import { RConfirmProvider, RGridGuide, RToastProvider, useTheme } from '../../../src'
+import { RConfirmProvider, RToastProvider, useTheme } from '../../../src'
+import HomeShowcase from '../components/HomeShowcase.vue'
 import REvent from '../components/REvent.vue'
 import REventsTable from '../components/REventsTable.vue'
 import RProp from '../components/RProp.vue'
@@ -11,7 +12,7 @@ import RStyle from '../components/RStyle.vue'
 import RStylesTable from '../components/RStylesTable.vue'
 import RUsage from '../components/RUsage.vue'
 import '../../../src/common/style.scss'
-import { markdownPlugin } from '../markdown/roughness-runtime'
+import { markdownPlugin } from '../markdown/rebrush-runtime'
 
 import './style.scss'
 
@@ -21,7 +22,7 @@ export default {
     return h(RConfirmProvider, () => [
       h(RToastProvider, () => [
         h(DefaultTheme.Layout, null, {
-          'layout-bottom': () => h(RGridGuide),
+          'home-features-after': () => h(HomeShowcase),
         }),
       ]),
     ])

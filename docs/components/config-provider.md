@@ -9,7 +9,7 @@ Provide global configuration to components.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RConfigProvider } from '@herouu/roughness'
+import { RButton, RConfigProvider } from '@herouu/rebrush'
 </script>
 
 <template>

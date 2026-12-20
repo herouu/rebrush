@@ -9,7 +9,7 @@ Placeholder for loading content.
 
 ```vue
 <script lang="ts" setup>
-import { RSkeleton, RSkeletonItem } from '@herouu/roughness'
+import { RSkeleton, RSkeletonItem } from '@herouu/rebrush'
 </script>
 
 <template>

@@ -2,7 +2,7 @@
 import 'chartjs-plugin-roughness'
 import { BarElement, CategoryScale, Chart, LinearScale } from 'chart.js'
 import mermaid from 'mermaid'
-import { RInput, RPicture, RSpace, useColors } from '@herouu/roughness'
+import { RInput, RPicture, RSpace, useColors } from '@herouu/rebrush'
 import { computed, ref, watchEffect } from 'vue'
 import { Bar } from 'vue-chartjs'
 
@@ -83,7 +83,7 @@ const chartOptions = computed(() => ({
 
 # Diagram
 
-Roughness does not provide any diagram component. We recommend you to use [Mermaid](https://mermaid.js.org/) for static diagrams, and to use [`vue-chartjs`](https://vue-chartjs.org/), [`chart.js`](https://www.chartjs.org/) and [`chartjs-plugin-roughness`](https://www.npmjs.com/package/chartjs-plugin-roughness) when driven by a numerical data set. You can integrate both of them with roughness easily.
+Rebrush does not provide any diagram component. We recommend you to use [Mermaid](https://mermaid.js.org/) for static diagrams, and to use [`vue-chartjs`](https://vue-chartjs.org/), [`chart.js`](https://www.chartjs.org/) and [`chartjs-plugin-roughness`](https://www.npmjs.com/package/chartjs-plugin-roughness) when driven by a numerical data set. You can integrate both of them with Rebrush easily.
 
 ## Mermaid
 
@@ -95,7 +95,7 @@ npm i mermaid
 
 ```js
 import mermaid from 'mermaid'
-import { useColors } from '@herouu/roughness'
+import { useColors } from '@herouu/rebrush'
 
 const colors = useColors()
 
@@ -118,7 +118,7 @@ mermaid.initialize({
 ```vue
 <script lang="ts" setup>
 import mermaid from 'mermaid'
-import { RInput, RPicture, RSpace } from '@herouu/roughness'
+import { RInput, RPicture, RSpace } from '@herouu/rebrush'
 import { ref, watchEffect } from 'vue'
 
 let container = ref<HTMLElement>()
@@ -215,7 +215,7 @@ Chart.defaults.font.family = '\'Xiaolai SC\', cursive'
 
 ```vue
 <script lang="ts" setup>
-import { useColors } from '@herouu/roughness'
+import { useColors } from '@herouu/rebrush'
 import { computed } from 'vue'
 import { Bar } from 'vue-chartjs'
 

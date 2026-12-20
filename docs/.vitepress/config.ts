@@ -1,14 +1,14 @@
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vitepress'
 import pkg from '../../package.json'
-import markdownItRoughness from './markdown/roughness'
+import markdownItRebrush from './markdown/rebrush'
 
 export default defineConfig({
-  title: 'Roughness',
+  title: 'Rebrush',
   description: pkg.description,
   head: [
-    ['link', { rel: 'icon', href: '/r.svg' }],
-    ['link', { rel: 'icon', href: '/r-dark.svg', media: '(prefers-color-scheme: dark)' }],
+    ['link', { rel: 'icon', href: '/rebrush-icon.svg' }],
+    ['link', { rel: 'icon', href: '/rebrush-icon-dark.svg', media: '(prefers-color-scheme: dark)' }],
     ['link', { rel: 'stylesheet', href: 'https://cdn.jsdelivr.net/npm/@chinese-fonts/xiaolai/dist/Xiaolai/result.css' }],
   ],
   markdown: {
@@ -17,7 +17,7 @@ export default defineConfig({
       dark: 'github-dark',
     },
     config: md => {
-      md.use(markdownItRoughness)
+      md.use(markdownItRebrush)
     },
   },
   themeConfig: {
@@ -160,11 +160,11 @@ export default defineConfig({
       },
     ],
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/herouu/roughness' },
+      { icon: 'github', link: 'https://github.com/herouu/rebrush' },
     ],
     footer: {
-      message: 'Released under the ISC License.',
-      copyright: 'Copyright © 2017-present CyanSalt',
+      message: 'Released under the MIT License.',
+      copyright: 'Copyright © 2026 Rebrush contributors',
     },
     search: {
       provider: 'local',
@@ -182,13 +182,13 @@ export default defineConfig({
     resolve: {
       alias: [
         {
-          find: '@herouu/roughness',
+          find: '@herouu/rebrush',
           replacement: fileURLToPath(
             new URL('../../src', import.meta.url),
           ),
         },
         {
-          find: 'roughness',
+          find: 'rebrush',
           replacement: fileURLToPath(
             new URL('../../src', import.meta.url),
           ),

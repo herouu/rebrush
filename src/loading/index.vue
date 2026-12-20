@@ -37,7 +37,7 @@ defineOptions({
     opacity: 0.2;
   }
 }
-@layer roughness__base {
+@layer rebrush__base {
   :has(> .r-loading) {
     position: relative;
   }

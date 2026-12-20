@@ -9,7 +9,7 @@ Placeholder for empty states.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, REmpty } from '@herouu/roughness'
+import { RButton, REmpty } from '@herouu/rebrush'
 </script>
 
 <template>

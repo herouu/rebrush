@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RAvatar, RInput, RSpace } from '@herouu/roughness'
+import { RAvatar, RInput, RSpace } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 const name = ref('Cameron')
@@ -15,7 +15,7 @@ I C U.
 
 ```vue
 <script lang="ts" setup>
-import { RAvatar, RInput, RSpace } from '@herouu/roughness'
+import { RAvatar, RInput, RSpace } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 const name = ref('Cameron')

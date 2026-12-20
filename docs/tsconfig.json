@@ -5,7 +5,7 @@
   },
   "include": [
     ".vitepress/components",
-    ".vitepress/markdown/roughness-runtime.ts",
+    ".vitepress/markdown/rebrush-runtime.ts",
     ".vitepress/theme",
     ".vitepress/env.d.ts"
   ],

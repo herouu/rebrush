@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RButton, RDialog } from '@herouu/roughness'
+import { RButton, RDialog } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 let open = ref(false)
@@ -19,7 +19,7 @@ Uno stile tutto cose e tutto pensiero, scevro di ogni pretensione e di ogni mani
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RDialog } from '@herouu/roughness'
+import { RButton, RDialog } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 let open = ref(false)

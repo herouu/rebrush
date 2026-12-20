@@ -2,26 +2,31 @@
 layout: home
 
 hero:
-  name: Roughness
-  text: A Vue component library with hand-drawn appearance
-  tagline: Based on Rough.js
+  name: Rebrush
+  text: Multi-theme Vue 3 component library
+  tagline: Hand-drawn, paper, anime, metal, cel-shaded and enterprise admin styles — one library, endless looks.
   actions:
     - theme: brand
       text: Get Started
       link: /guide/installation
     - theme: alt
+      text: Explore Themes
+      link: /guide/theme
+    - theme: alt
       text: View on GitHub
-      link: https://github.com/CyanSalt/roughness
+      link: https://github.com/herouu/rebrush
   image:
-    light: /r.svg
-    dark: /r-dark.svg
-    alt: Roughness
+    light: /rebrush-mark.svg
+    dark: /rebrush-mark-dark.svg
+    alt: Rebrush
 
 features:
-  - title: Hand-drawn Style
-    details: I'm tired of the same web color blocks.
-  - title: Lots of Components
-    details: It's not just a toy.
-  - title: Uses TypeScript
-    details: All components are written in TypeScript. Who doesn't like type hints?
+  - title: Multi-theme System
+    details: Seven built-in themes, from sketch paper and hand-drawn strokes to metal, cel-shaded and enterprise admin UI — plus design tokens for building your own.
+  - title: Rich Components
+    details: Production-ready Vue 3 components covering layout, forms, data display, navigation and feedback.
+  - title: Hand-drawn & Crisp
+    details: Expressive sketch strokes for playful interfaces, with clean themes that swap the drawing layer for crisp modern surfaces.
+  - title: TypeScript Ready
+    details: Typed props, events and composables with full type declarations out of the box.
 ---

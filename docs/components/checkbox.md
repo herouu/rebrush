@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RCheckbox, RCheckboxGroup, RSpace, RText } from '@herouu/roughness'
+import { RCheckbox, RCheckboxGroup, RSpace, RText } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 const checked = ref(true)
@@ -19,7 +19,7 @@ Check-ch-check-check-check-ch-check it out. What-wha-what-what-what's it all abo
 
 ```vue
 <script lang="ts" setup>
-import { RCheckbox } from '@herouu/roughness'
+import { RCheckbox } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 const checked = ref(true)
@@ -46,7 +46,7 @@ const checked = ref(true)
 
 ```vue
 <script lang="ts" setup>
-import { RCheckbox, RCheckboxGroup } from '@herouu/roughness'
+import { RCheckbox, RCheckboxGroup } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 const values = ref<string[]>([])
@@ -83,7 +83,7 @@ const values = ref<string[]>([])
 
 ```vue
 <script lang="ts" setup>
-import { RCheckbox, RCheckboxGroup } from '@herouu/roughness'
+import { RCheckbox, RCheckboxGroup } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 const value = ref<string | undefined>()
@@ -120,7 +120,7 @@ const value = ref<string | undefined>()
 
 ```vue
 <script lang="ts" setup>
-import { RCheckbox, RSpace } from '@herouu/roughness'
+import { RCheckbox, RSpace } from '@herouu/rebrush'
 
 </script>
 
@@ -153,7 +153,7 @@ import { RCheckbox, RSpace } from '@herouu/roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RCheckbox, RCheckboxGroup } from '@herouu/roughness'
+import { RCheckbox, RCheckboxGroup } from '@herouu/rebrush'
 </script>
 
 <template>

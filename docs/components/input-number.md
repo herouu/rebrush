@@ -9,7 +9,7 @@ Input numerical values with a customizable range.
 
 ```vue
 <script lang="ts" setup>
-import { RInputNumber } from '@herouu/roughness'
+import { RInputNumber } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 const value = ref(1)

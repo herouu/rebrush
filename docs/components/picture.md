@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RGraphicsConfig, RPicture } from '@herouu/roughness'
+import { RGraphicsConfig, RPicture } from '@herouu/rebrush'
 </script>
 
 # Picture
@@ -12,7 +12,7 @@ A smoke hangs straight on the desert vast, a sun sits round on the endless strea
 
 ```vue
 <script lang="ts" setup>
-import { RGraphicsConfig, RPicture } from '@herouu/roughness'
+import { RGraphicsConfig, RPicture } from '@herouu/rebrush'
 </script>
 
 <template>

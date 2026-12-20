@@ -9,7 +9,7 @@ Tells you something important.
 
 ```vue
 <script lang="ts" setup>
-import { RAlert, RSpace } from '@herouu/roughness'
+import { RAlert, RSpace } from '@herouu/rebrush'
 </script>
 
 <template>

@@ -9,7 +9,7 @@ Divide data into pages.
 
 ```vue
 <script lang="ts" setup>
-import { RPagination } from '@herouu/roughness'
+import { RPagination } from '@herouu/rebrush'
 </script>
 
 <template>

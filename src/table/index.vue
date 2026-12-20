@@ -36,7 +36,7 @@ const {
   header?: boolean,
   /**
    * Row keys or data.
-   * See [List Rendering]{@link https://roughness.vercel.app/guide/specs#list-rendering}.
+   * See [List Rendering]{@link https://rebrush.vercel.app/guide/specs#list-rendering}.
    */
   rows?: RValueOrKey[],
 }>()
@@ -240,7 +240,7 @@ function draw(rc: RoughSVG, svg: SVGSVGElement, overridden: Options) {
   initial-value: currentColor;
 }
 
-@layer roughness__base {
+@layer rebrush__base {
   .r-table {
     @include reset.table;
   }

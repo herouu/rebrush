@@ -9,7 +9,7 @@ Radio styled as a button.
 
 ```vue
 <script lang="ts" setup>
-import { RRadioButton } from '@herouu/roughness'
+import { RRadioButton } from '@herouu/rebrush'
 </script>
 
 <template>

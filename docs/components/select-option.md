@@ -9,7 +9,7 @@ Option item for Select.
 
 ```vue
 <script lang="ts" setup>
-import { RSelect, RSelectOption } from '@herouu/roughness'
+import { RSelect, RSelectOption } from '@herouu/rebrush'
 </script>
 
 <template>

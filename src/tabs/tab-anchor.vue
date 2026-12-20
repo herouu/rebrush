@@ -174,7 +174,7 @@ function draw(rc: RoughSVG, svg: SVGSVGElement, overridden: Options) {
     --R-tab-anchor-color: var(--r-tab-anchor-color, var(--r-common-primary-color));
   }
 }
-@layer roughness__base {
+@layer rebrush__base {
   .r-tab-anchor__button {
     @include reset.button;
   }

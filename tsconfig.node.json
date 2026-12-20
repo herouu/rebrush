@@ -12,7 +12,7 @@
     "*.config.js",
     "*.config.ts",
     "docs/.vitepress/loaders",
-    "docs/.vitepress/markdown/roughness.ts",
+    "docs/.vitepress/markdown/rebrush.ts",
     "docs/.vitepress/parsers",
     "docs/.vitepress/config.ts"
   ]

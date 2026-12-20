@@ -9,7 +9,7 @@ Provide a theme to a part of the page.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RSpace, RThemeProvider } from '@herouu/roughness'
+import { RButton, RSpace, RThemeProvider } from '@herouu/rebrush'
 </script>
 
 <template>

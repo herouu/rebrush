@@ -9,7 +9,7 @@ Used to give feedback on the result of an operation.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RResult } from '@herouu/roughness'
+import { RButton, RResult } from '@herouu/rebrush'
 </script>
 
 <template>

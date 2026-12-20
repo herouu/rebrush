@@ -170,7 +170,7 @@ useGraphicsConfig({
 <style lang="scss">
 @use '../common/_reset';
 
-@layer roughness__base {
+@layer rebrush__base {
   .r-dialog {
     @include reset.dialog;
   }

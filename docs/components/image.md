@@ -9,7 +9,7 @@ Display and preview images.
 
 ```vue
 <script lang="ts" setup>
-import { RImage } from '@herouu/roughness'
+import { RImage } from '@herouu/rebrush'
 </script>
 
 <template>

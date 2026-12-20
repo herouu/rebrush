@@ -243,7 +243,7 @@ watchEffect(() => {
     cursor: not-allowed;
   }
 }
-@layer roughness__base {
+@layer rebrush__base {
   .r-slider__input {
     @include reset.input-range;
   }

@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RSpace, RText, RUpload } from '@herouu/roughness'
+import { RSpace, RText, RUpload } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 let file = ref<File>()
@@ -24,7 +24,7 @@ Upload your days, download your life.
 
 ```vue
 <script lang="ts" setup>
-import { RSpace, RText, RUpload } from '@herouu/roughness'
+import { RSpace, RText, RUpload } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 let file = ref<File>()

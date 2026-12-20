@@ -9,7 +9,7 @@ Select one option from a segmented control.
 
 ```vue
 <script lang="ts" setup>
-import { RSegmented } from '@herouu/roughness'
+import { RSegmented } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 const value = ref('a')

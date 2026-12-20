@@ -326,7 +326,7 @@ provide(labelsInjection, labels)
     @include partials.loading-spinner();
   }
 }
-@layer roughness__base {
+@layer rebrush__base {
   .r-select__input {
     @include reset.input;
   }

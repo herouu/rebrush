@@ -63,7 +63,7 @@ provide(disabledInjection, toRef(() => disabled))
 <style lang="scss">
 @use '../common/_reset';
 
-@layer roughness__base {
+@layer rebrush__base {
   .r-checkbox-group {
     @include reset.fieldset;
   }

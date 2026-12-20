@@ -97,7 +97,7 @@ const disabled = computed(() => {
   initial-value: none;
 }
 
-@layer roughness__base {
+@layer rebrush__base {
   .r-button {
     @include reset.button;
   }

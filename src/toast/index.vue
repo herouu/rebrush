@@ -120,7 +120,7 @@ useGraphicsConfig({
   initial-value: currentColor;
 }
 
-@layer roughness__base {
+@layer rebrush__base {
   .r-toast {
     @include reset.popover;
   }

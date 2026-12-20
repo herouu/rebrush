@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RSpace, RText } from '@herouu/roughness'
+import { RSpace, RText } from '@herouu/rebrush'
 </script>
 
 # Text
@@ -14,7 +14,7 @@ The secret of being boring is to say everything.
 
 ```vue
 <script lang="ts" setup>
-import { RSpace, RText } from '@herouu/roughness'
+import { RSpace, RText } from '@herouu/rebrush'
 </script>
 
 <template>
@@ -48,7 +48,7 @@ import { RSpace, RText } from '@herouu/roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RSpace, RText } from '@herouu/roughness'
+import { RSpace, RText } from '@herouu/rebrush'
 </script>
 
 <template>
@@ -74,7 +74,7 @@ import { RSpace, RText } from '@herouu/roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RSpace, RText } from '@herouu/roughness'
+import { RSpace, RText } from '@herouu/rebrush'
 </script>
 
 <template>

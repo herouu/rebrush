@@ -9,7 +9,7 @@ Select a value from tree data.
 
 ```vue
 <script lang="ts" setup>
-import { RTreeSelect } from '@herouu/roughness'
+import { RTreeSelect } from '@herouu/rebrush'
 </script>
 
 <template>

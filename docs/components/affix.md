@@ -9,7 +9,7 @@ Fixes content to a specific area of the page.
 
 ```vue
 <script lang="ts" setup>
-import { RAffix, RButton } from '@herouu/roughness'
+import { RAffix, RButton } from '@herouu/rebrush'
 </script>
 
 <template>

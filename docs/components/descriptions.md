@@ -9,7 +9,7 @@ Display multiple fields in a list.
 
 ```vue
 <script lang="ts" setup>
-import { RDescriptions, RDescriptionsItem } from '@herouu/roughness'
+import { RDescriptions, RDescriptionsItem } from '@herouu/rebrush'
 </script>
 
 <template>

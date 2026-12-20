@@ -9,7 +9,7 @@ Quick page layout containers (Container/Header/Aside/Main/Footer).
 
 ```vue
 <script lang="ts" setup>
-import { RAside, RContainer, RFooter, RHeader, RMain } from '@herouu/roughness'
+import { RAside, RContainer, RFooter, RHeader, RMain } from '@herouu/rebrush'
 </script>
 
 <template>

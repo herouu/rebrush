@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { computedAsync, useNow } from '@vueuse/core'
 import { parse } from 'opentype.js/dist/opentype.mjs'
-import { RButton, RGraphics, RGraphicsConfig, RInput, RRate, RSpace, RTable, RTableColumn, useGraphicsConfig } from '@herouu/roughness'
+import { RButton, RGraphics, RGraphicsConfig, RInput, RRate, RSpace, RTable, RTableColumn, useGraphicsConfig } from '@herouu/rebrush'
 import type { RoughSVG } from 'roughjs/bin/svg'
 import { defineComponent, h, ref } from 'vue'
 
@@ -83,7 +83,7 @@ In general, `RGraphics` components are only used inside the component library.
 
 ```vue
 <script lang="ts" setup>
-import { RGraphics } from '@herouu/roughness'
+import { RGraphics } from '@herouu/rebrush'
 import type { RoughSVG } from 'roughjs/bin/svg'
 
 function draw(rc: RoughSVG, svg: SVGSVGElement) {
@@ -116,7 +116,7 @@ You need to install [`opentype.js`](https://www.npmjs.com/package/opentype.js) y
 
 ```vue
 <script lang="ts" setup>
-import { RGraphics, RInput } from '@herouu/roughness'
+import { RGraphics, RInput } from '@herouu/rebrush'
 import { computedAsync } from '@vueuse/core'
 import { parse } from 'opentype.js/dist/opentype.mjs'
 import type { RoughSVG } from 'roughjs/bin/svg'
@@ -163,7 +163,7 @@ function drawGlyphs(rc: RoughSVG, svg: SVGSVGElement) {
 
 ```vue
 <script lang="ts" setup>
-import { RGraphics, RTable } from '@herouu/roughness'
+import { RGraphics, RTable } from '@herouu/rebrush'
 import type { RoughSVG } from 'roughjs/bin/svg'
 
 function draw(rc: RoughSVG, svg: SVGSVGElement) {
@@ -211,7 +211,7 @@ function draw(rc: RoughSVG, svg: SVGSVGElement) {
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RGraphicsConfig, useGraphicsConfig } from '@herouu/roughness'
+import { RButton, RGraphicsConfig, useGraphicsConfig } from '@herouu/rebrush'
 
 useGraphicsConfig({
   include: ['button', 'rate.shape'],

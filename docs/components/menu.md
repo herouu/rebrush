@@ -9,7 +9,7 @@ Navigation menu for pages.
 
 ```vue
 <script lang="ts" setup>
-import { RMenu, RMenuItem, RMenuItemGroup, RSubMenu } from '@herouu/roughness'
+import { RMenu, RMenuItem, RMenuItemGroup, RSubMenu } from '@herouu/rebrush'
 </script>
 
 <template>

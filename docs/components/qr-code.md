@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import qrcode from 'qrcode'
-import { RInput, RQRCode, RSpace } from '@herouu/roughness'
+import { RInput, RQRCode, RSpace } from '@herouu/rebrush'
 import { computed, ref } from 'vue'
 
 const text = ref('Disquisitiones Arithmeticae')
@@ -28,7 +28,7 @@ You need to install [`qrcode`](https://www.npmjs.com/package/qrcode) yourself.
 
 ```vue
 <script lang="ts" setup>
-import { RInput, RQRCode, RSpace } from '@herouu/roughness'
+import { RInput, RQRCode, RSpace } from '@herouu/rebrush'
 import qrcode from 'qrcode'
 import { computed, ref } from 'vue'
 

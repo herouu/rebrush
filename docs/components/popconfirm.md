@@ -9,7 +9,7 @@ A simple confirmation popup.
 
 ```vue
 <script lang="ts" setup>
-import { RButton, RPopconfirm } from '@herouu/roughness'
+import { RButton, RPopconfirm } from '@herouu/rebrush'
 </script>
 
 <template>

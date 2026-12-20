@@ -2,7 +2,7 @@
 
 ## Element Plus component parity
 
-Roughness currently covers 70 of the 80 Element Plus components: 68 direct equivalents, plus `RToast`/`RConfirm` as replacements for Message/Message Box. The following Element Plus components are not implemented yet:
+Rebrush currently covers 70 of the 80 Element Plus components: 68 direct equivalents, plus `RToast`/`RConfirm` as replacements for Message/Message Box. The following Element Plus components are not implemented yet:
 
 - [ ] Scrollbar (`el-scrollbar`)
 - [ ] Typography (`el-text` title/paragraph presets; `RText`/`RLink` only cover inline text)

@@ -9,7 +9,7 @@ Select date and time from a picker.
 
 ```vue
 <script lang="ts" setup>
-import { RDateTimePicker } from '@herouu/roughness'
+import { RDateTimePicker } from '@herouu/rebrush'
 </script>
 
 <template>

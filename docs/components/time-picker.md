@@ -9,7 +9,7 @@ Select time from a picker.
 
 ```vue
 <script lang="ts" setup>
-import { RTimePicker } from '@herouu/roughness'
+import { RTimePicker } from '@herouu/rebrush'
 </script>
 
 <template>

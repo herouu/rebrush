@@ -9,7 +9,7 @@ Selectable tags.
 
 ```vue
 <script lang="ts" setup>
-import { RCheckTag } from '@herouu/roughness'
+import { RCheckTag } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 const checked = ref(false)

@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RDivider, RText } from '@herouu/roughness'
+import { RDivider, RText } from '@herouu/rebrush'
 </script>
 
 # Divider
@@ -14,7 +14,7 @@ The LORD caused the sea to go back by a strong east wind all the night, and made
 
 ```vue
 <script lang="ts" setup>
-import { RDivider } from '@herouu/roughness'
+import { RDivider } from '@herouu/rebrush'
 </script>
 
 <template>
@@ -32,7 +32,7 @@ import { RDivider } from '@herouu/roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RDivider, RText } from '@herouu/roughness'
+import { RDivider, RText } from '@herouu/rebrush'
 </script>
 
 <template>

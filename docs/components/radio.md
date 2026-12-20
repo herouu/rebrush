@@ -9,7 +9,7 @@ Single selection among multiple options.
 
 ```vue
 <script lang="ts" setup>
-import { RRadio, RRadioGroup, RSpace } from '@herouu/roughness'
+import { RRadio, RRadioGroup, RSpace } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 const picked = ref('apple')

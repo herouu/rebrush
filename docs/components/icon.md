@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { kebabCase } from 'lodash-es'
 import { CaseSensitive, icons, Regex, Tv, WholeWord } from 'lucide'
-import { RIcon, RInput, RSpace } from '@herouu/roughness'
+import { RIcon, RInput, RSpace } from '@herouu/rebrush'
 import { ref } from 'vue'
 
 let name = ref('Pencil')
@@ -13,7 +13,7 @@ No Picture, No Truth.
 
 ::: tip
 
-Roughness recommends using (and redraws) [Lucide Icons](https://lucide.dev/).
+Rebrush recommends using (and redraws) [Lucide Icons](https://lucide.dev/).
 
 :::
 
@@ -25,7 +25,7 @@ Roughness recommends using (and redraws) [Lucide Icons](https://lucide.dev/).
 
 ```vue
 <script lang="ts" setup>
-import { RIcon, RSpace } from '@herouu/roughness'
+import { RIcon, RSpace } from '@herouu/rebrush'
 import { CaseSensitive, Regex, WholeWord } from 'lucide'
 </script>
 

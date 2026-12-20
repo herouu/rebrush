@@ -848,7 +848,7 @@ export const themeRegistry = reactive(new Map<string, ThemeDefinition>([
 
 export const activeThemeName = ref('default')
 
-const themeStorageKey = 'roughness-theme'
+const themeStorageKey = 'rebrush-theme'
 const appliedDocumentVars = new Set<string>()
 const appliedDocumentSurface = new Set<string>()
 const appliedBodySurface = new Set<string>()

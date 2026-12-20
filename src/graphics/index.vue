@@ -118,7 +118,7 @@ watchEffect(() => {
     inline-size: 100%;
   }
 }
-@layer roughness__base {
+@layer rebrush__base {
   :has(> .r-graphics.is-responsive) {
     position: relative;
     z-index: 0;

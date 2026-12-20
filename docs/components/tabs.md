@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RTabItem, RTabs } from '@herouu/roughness'
+import { RTabItem, RTabs } from '@herouu/rebrush'
 </script>
 
 # Tabs
@@ -14,7 +14,7 @@ My brain has too many tabs open.
 
 ```vue
 <script lang="ts" setup>
-import { RTabItem, RTabs } from '@herouu/roughness'
+import { RTabItem, RTabs } from '@herouu/rebrush'
 </script>
 
 <template>
@@ -40,7 +40,7 @@ import { RTabItem, RTabs } from '@herouu/roughness'
 
 ```vue
 <script lang="ts" setup>
-import { RTabItem, RTabs } from '@herouu/roughness'
+import { RTabItem, RTabs } from '@herouu/rebrush'
 </script>
 
 <template>

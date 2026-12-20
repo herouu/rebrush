@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { RBox, RSpace } from '@herouu/roughness'
+import { RBox, RSpace } from '@herouu/rebrush'
 
 const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-box-padding-inline)' }
 </script>
@@ -16,7 +16,7 @@ Beat the box up, like Mike in '97, I bite.
 
 ```vue
 <script lang="ts" setup>
-import { RBox, RSpace } from '@herouu/roughness'
+import { RBox, RSpace } from '@herouu/rebrush'
 
 const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-box-padding-inline)' }
 </script>
@@ -24,7 +24,7 @@ const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-bo
 <template>
   <RSpace align="center">
     <RBox :style="boxStyle">Schrödinger's cat</RBox>
-    <RBox color="primary" :style="boxStyle">Roughness</RBox>
+    <RBox color="primary" :style="boxStyle">Rebrush</RBox>
     <RBox color="info" :style="boxStyle">Entropy</RBox>
     <RBox color="success" :style="boxStyle">Fallout Shelter</RBox>
     <RBox color="warning" :style="boxStyle">Black box</RBox>
@@ -38,7 +38,7 @@ const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-bo
 
 <RSpace align="center">
   <RBox :style="boxStyle">Schrödinger's cat</RBox>
-  <RBox color="primary" :style="boxStyle">Roughness</RBox>
+  <RBox color="primary" :style="boxStyle">Rebrush</RBox>
   <RBox color="info" :style="boxStyle">Entropy</RBox>
   <RBox color="success" :style="boxStyle">Fallout Shelter</RBox>
   <RBox color="warning" :style="boxStyle">Black box</RBox>
@@ -52,7 +52,7 @@ const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-bo
 
 ```vue
 <script lang="ts" setup>
-import { RBox, RSpace } from '@herouu/roughness'
+import { RBox, RSpace } from '@herouu/rebrush'
 
 const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-box-padding-inline)' }
 </script>
@@ -80,7 +80,7 @@ const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-bo
 
 ```vue
 <script lang="ts" setup>
-import { RBox, RSpace } from '@herouu/roughness'
+import { RBox, RSpace } from '@herouu/rebrush'
 
 const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-box-padding-inline)' }
 </script>
@@ -110,7 +110,7 @@ const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-bo
 
 ```vue
 <script lang="ts" setup>
-import { RBox, RSpace } from '@herouu/roughness'
+import { RBox, RSpace } from '@herouu/rebrush'
 
 const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-box-padding-inline)' }
 </script>
