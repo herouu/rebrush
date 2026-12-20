@@ -64,6 +64,7 @@ export default defineConfig({
             text: 'Configuration',
             items: [
               { text: 'Config Provider', link: '/components/config-provider' },
+              { text: 'Theme Provider', link: '/components/theme-provider' },
             ],
           },
           {

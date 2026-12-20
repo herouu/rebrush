@@ -1,13 +1,75 @@
 <script lang="ts" setup>
-import { RButton, RSpace, RSwitch, useDark } from '@herouu/roughness'
-import { ref } from 'vue'
+import { RButton, RCard, RCheckbox, RInput, RSelect, RSpace, RSwitch, RTag, RThemeProvider, useDark, useTheme } from '@herouu/roughness'
 
 const dark = useDark()
+const { theme: preset, setTheme } = useTheme()
+
+const presets = [
+  { name: 'default', label: 'Default' },
+  { name: 'paper', label: 'Paper' },
+  { name: 'ghibli', label: 'Ghibli' },
+  { name: 'pencil', label: 'Pencil' },
+  { name: 'metal', label: 'Metal' },
+  { name: 'cel', label: 'Cel' },
+  { name: 'admin', label: 'Admin' },
+]
 </script>
 
 # Theme
 
-Roughness has a built-in set of colors and supports dark and light themes.
+Roughness has a built-in set of colors and supports dark and light themes. It also provides a theme system with several preset visual styles and supports user-defined themes.
+
+## Preset Themes
+
+Roughness ships with several built-in themes:
+
+- `default`: the original One Light / One Dark color scheme.
+- `paper`: a ruled notebook paper look with warm cream colors.
+- `ghibli`: a warm, soft palette inspired by animated countryside scenery.
+- `pencil`: a graphite sketch look with stronger hand-drawn jitter and grid paper texture.
+- `metal`: a polished industrial-metal interface with cool steel surfaces, brushed highlights and crisp controls.
+- `cel`: a clean cel-shaded anime interface with bold ink outlines, flat vivid colors and hard-edged shadows.
+- `admin`: a formal enterprise admin interface inspired by Ant Design with clean surfaces, crisp borders and blue accents.
+
+<RSpace vertical>
+  <RSpace>
+    <RButton
+      v-for="item in presets"
+      :key="item.name"
+      :color="preset === item.name ? 'primary' : undefined"
+      :filled="preset === item.name"
+      @click="setTheme(item.name)"
+    >
+      {{ item.label }}
+    </RButton>
+  </RSpace>
+  <RThemeProvider :theme="preset" style="padding: 16px">
+    <RSpace vertical>
+      <RSpace>
+        <RButton filled>Normal</RButton>
+        <RButton filled color="primary">Primary</RButton>
+        <RButton filled color="success">Success</RButton>
+        <RButton filled color="warning">Warning</RButton>
+        <RButton filled color="error">Error</RButton>
+      </RSpace>
+      <RSpace>
+        <RButton>Outlined</RButton>
+        <RButton round>Round</RButton>
+        <RButton color="primary">Colored</RButton>
+      </RSpace>
+      <RSpace align="center">
+        <RInput placeholder="Input control" />
+        <RCard style="padding: 12px">Card surface</RCard>
+        <RSwitch>Switch control</RSwitch>
+      </RSpace>
+      <RSpace align="center">
+        <RSelect placeholder="Select control" style="inline-size: 160px" />
+        <RCheckbox checked>Checkbox</RCheckbox>
+        <RTag color="primary">Tag</RTag>
+      </RSpace>
+    </RSpace>
+  </RThemeProvider>
+</RSpace>
 
 ## Colors
 
@@ -66,6 +128,105 @@ Due to the character set, CJK fonts are usually very large. Please learn about [
 Always add `cursive` or `monospace` or other fallback font at the end of the list, which could be useful for non-Latin (such as CJK) environments, for example browser translation.
 
 :::
+
+## User-Defined Themes
+
+A theme combines three layers: color and typography CSS variables, Rough.js graphics options, and optional page surface styles. Use `defineTheme` to create a theme and `registerTheme` (or `useTheme().registerTheme`) to register it:
+
+```js
+import { defineTheme, useTheme } from '@herouu/roughness'
+
+const myTheme = defineTheme({
+  name: 'my-theme',
+  label: 'My Theme',
+  light: {
+    textColor: '#3d3a33',
+    backgroundColor: '#f4ecd8',
+    primaryColor: '#4f8fbf',
+  },
+  dark: {
+    textColor: '#efe6d4',
+    backgroundColor: '#2e2a24',
+    primaryColor: '#7eb6dc',
+  },
+  fonts: {
+    sans: `'LXGW WenKai', 'Klee One', cursive`,
+  },
+  cssVars: {
+    '--r-common-stroke-width': '2px',
+  },
+  graphics: {
+    roughness: 0.9,
+    bowing: 0.6,
+    fillStyle: 'zigzag',
+  },
+  componentGraphics: [
+    {
+      include: 'button',
+      options: {
+        fillStyle: 'solid',
+      },
+    },
+  ],
+  surface: {
+    light: {
+      backgroundColor: '#f4ecd8',
+    },
+  },
+})
+
+const { setTheme, registerTheme } = useTheme()
+registerTheme(myTheme)
+setTheme('my-theme')
+```
+
+`useTheme()` manages the active global theme and persists the selection in `localStorage`. It returns:
+
+- `themes`: all registered themes.
+- `theme`: a writable ref of the active theme name.
+- `definition`: the resolved active theme definition.
+- `isDark`: the dark mode state, following the document `dark` class.
+- `setTheme(name)`: switch the active theme.
+- `registerTheme(theme)`: register a custom theme.
+
+To apply a theme to only part of the page, wrap content with `<RThemeProvider>`:
+
+```vue
+<script lang="ts" setup>
+import { RButton, RThemeProvider } from '@herouu/roughness'
+</script>
+
+<template>
+  <RThemeProvider theme="ghibli" :dark="false">
+    <RButton color="primary" filled>Scoped theme</RButton>
+  </RThemeProvider>
+</template>
+```
+
+The active global theme is also reflected by `useColors()`, so canvas or script usage can read the current palette.
+
+Shape and decoration are described by `tokens`, which are applied to every component in the theme. Each token has a light and a dark value; any token you leave out uses a neutral value, so a theme never inherits decorations from another theme:
+
+```js
+defineTheme({
+  name: 'flat',
+  tokens: {
+    light: {
+      cardSurface: '#ffffff',
+      border: '#d9d9d9',
+      borderWidth: '1px',
+      radius: '6px',
+      shadow: '0 1px 2px rgba(0, 0, 0, 0.05)',
+    },
+    dark: {
+      cardSurface: '#1f1f1f',
+      border: '#424242',
+    },
+  },
+})
+```
+
+Colors, fonts, and CSS variables can still be overridden manually with CSS as described below. Use `<RGraphicsConfig>` or `useGraphicsConfig` to override Rough.js options for a specific scope.
 
 ## Customizing Theme
 

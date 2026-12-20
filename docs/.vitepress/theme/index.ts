@@ -1,6 +1,6 @@
 import DefaultTheme from 'vitepress/theme'
 import { h } from 'vue'
-import { RConfirmProvider, RGridGuide, RToastProvider } from '../../../src'
+import { RConfirmProvider, RGridGuide, RToastProvider, useTheme } from '../../../src'
 import REvent from '../components/REvent.vue'
 import REventsTable from '../components/REventsTable.vue'
 import RProp from '../components/RProp.vue'
@@ -27,6 +27,7 @@ export default {
     ])
   },
   enhanceApp({ app }) {
+    useTheme()
     app.use(markdownPlugin)
     app.component('RUsage', RUsage)
     app.component('RProp', RProp)

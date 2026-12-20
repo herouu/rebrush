@@ -3,8 +3,30 @@ export { RListRenderer, useList, useListItem } from './common/list'
 export type { RValue, RValueOrKey } from './common/key'
 export { keyOf, RKey } from './common/key'
 export type { ComponentProps, ComponentRenderable, ComponentSlots } from './common/renderable'
-export type { Colors } from './common/theme'
-export { darkColors, lightColors, useColors, useDark } from './common/theme'
+export type { Colors, ThemeDefinition, ThemeFonts, ThemeSurface, ThemeTokens } from './common/theme'
+export {
+  activeThemeName,
+  adminTheme,
+  celTheme,
+  darkColors,
+  defaultTheme,
+  defineTheme,
+  getThemeGraphicsConfigs,
+  ghibliTheme,
+  lightColors,
+  metalTheme,
+  paperTheme,
+  pencilTheme,
+  registerTheme,
+  resolveTheme,
+  resolveThemeColors,
+  resolveThemeSurface,
+  resolveThemeVars,
+  themeRegistry,
+  useColors,
+  useDark,
+  useTheme,
+} from './common/theme'
 export { useLocal } from './common/utils'
 export type { DrawBoxProps } from './box/utils'
 export { useDrawBox } from './box/utils'

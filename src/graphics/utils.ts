@@ -3,7 +3,7 @@ import type { Options } from 'roughjs/bin/core'
 import type { Point } from 'roughjs/bin/geometry'
 import type { RoughSVG } from 'roughjs/bin/svg'
 import type { InjectionKey, MaybeRefOrGetter, Ref, SVGAttributes } from 'vue'
-import { computed, inject, provide, ref, toRef, toValue } from 'vue'
+import { computed, inject, provide, ref, shallowRef, toValue } from 'vue'
 
 export interface GraphicsConfig {
   /**
@@ -26,15 +26,24 @@ function matchesAny(source: string | string[], filter: string | RegExp | (string
   return typeof filter === 'string' ? filter === source : filter.test(source)
 }
 
-export const configInjection: InjectionKey<Ref<GraphicsConfig[]>> = Symbol('RGraphics#config')
+export const configInjection: InjectionKey<Readonly<Ref<GraphicsConfig[]>>> = Symbol('RGraphics#config')
+
+const themeGraphicsConfig = shallowRef<GraphicsConfig[]>([])
+
+/** Set the default graphics configuration provided by the active theme. */
+export function setThemeGraphicsConfig(config: GraphicsConfig[]) {
+  themeGraphicsConfig.value = config
+}
 
 export function useGraphicsConfig(refOrGetter: MaybeRefOrGetter<GraphicsConfig | GraphicsConfig[]>) {
   const injected = inject(configInjection, ref([]))
-  const config = toValue(refOrGetter)
-  provide(configInjection, toRef(() => [
-    ...injected.value,
-    ...(Array.isArray(config) ? config : [config]),
-  ]))
+  provide(configInjection, computed(() => {
+    const config = toValue(refOrGetter)
+    return [
+      ...injected.value,
+      ...(Array.isArray(config) ? config : [config]),
+    ]
+  }))
 }
 
 export function useGraphicsSelectors(
@@ -58,7 +67,7 @@ export function useGraphicsElementOptions(
   return computed<Options>(() => {
     const keys = toValue(selector) ?? []
     let mergedOptions: Options = {}
-    for (const item of config.value) {
+    for (const item of [...config.value, ...themeGraphicsConfig.value]) {
       if (!item.include || matchesAny(keys, item.include)) {
         mergedOptions = { ...item.options, ...mergedOptions }
       }
