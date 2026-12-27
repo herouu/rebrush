@@ -6,19 +6,19 @@ import { ref } from 'vue'
 const pence = ref(915)
 </script>
 
-# Mark
+# 标记
 
-Do you know how much a loaf of bread costs now?
+使用 rough-notation 标记内容。
 
-## Example
+## 示例
 
 ::: info
 
-You need to install [`rough-notation`](https://www.npmjs.com/package/rough-notation) yourself.
+你需要自行安装 [`rough-notation`](https://www.npmjs.com/package/rough-notation)。
 
 :::
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -44,7 +44,7 @@ const pence = ref(915)
   <p>The shirt cost, 9... <RMark :annotate="annotate">{{ pence }} pence</RMark>?</p>
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/mark/index.vue">
 

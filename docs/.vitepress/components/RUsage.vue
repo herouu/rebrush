@@ -15,6 +15,7 @@ import RSlot from './RSlot.vue'
 import RSlotsTable from './RSlotsTable.vue'
 import RStyle from './RStyle.vue'
 import RStylesTable from './RStylesTable.vue'
+import { useDocsI18n } from './i18n'
 
 defineOptions({
   name: 'RUsage',
@@ -44,6 +45,16 @@ defineSlots<{
   styles?: (props: {}) => any,
 }>()
 
+const { isZh, t } = useDocsI18n()
+
+const zhTitles: Record<string, string> = {
+  Props: '属性',
+  Events: '事件',
+  Slots: '插槽',
+  Styles: '样式变量',
+  'Graphics Selectors': '图形选择器',
+}
+
 const result = computed(() => {
   return data.find(item => item.file === file)?.result
 })
@@ -53,9 +64,10 @@ const isPrimary = computed(() => {
 })
 
 function title(text: string) {
-  if (isPrimary.value) return text
+  const localized = isZh.value ? zhTitles[text] ?? text : text
+  if (isPrimary.value) return localized
   const name = result.value?.options?.name
-  return name ? `${name.replace(/^R(?=[A-Z])/, '')} ${text}` : text
+  return name ? `${name.replace(/^R(?=[A-Z])/, '')} ${localized}` : localized
 }
 
 function type(tags: Spec[] | undefined) {
@@ -150,7 +162,7 @@ function paragraph(text: string | undefined) {
             <MarkdownBlock inline :source="inlineCode(type(prop.tags) ?? prop.type)" />
           </template>
           <template #default-value>
-            <RText v-if="prop.required" color="error">Required</RText>
+            <RText v-if="prop.required" color="error">{{ t('必填', 'Required') }}</RText>
             <MarkdownBlock v-else-if="prop.defaultValue" inline :source="inlineCode(prop.defaultValue)" />
             <RScope v-else v-slot="{ defaults }" :defaults="defaultValue(prop.tags)" :tags="prop.tags">
               <MarkdownBlock v-if="defaults" inline :source="defaults" />

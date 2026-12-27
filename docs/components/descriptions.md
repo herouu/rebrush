@@ -1,11 +1,11 @@
-# Descriptions
+# 描述列表
 
-Display multiple fields in a list.
+以列表形式展示多个字段。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -22,7 +22,7 @@ import { RDescriptions, RDescriptionsItem } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/descriptions/index.vue">
 

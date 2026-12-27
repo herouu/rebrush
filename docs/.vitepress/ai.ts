@@ -1,9 +1,10 @@
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import pkg from '../../package.json'
+import { componentCatalog } from './catalog'
 import type { EmitLike, PropLike, Result } from './parsers/vue'
 import { parse } from './parsers/vue'
-import pkg from '../../package.json'
 
 const ROOT = fileURLToPath(new URL('../../', import.meta.url))
 export const DOCS_BASE = (process.env.REBRUSH_DOCS_URL ?? 'https://herouu.dpdns.org/rebrush').replace(/\/$/, '')
@@ -183,24 +184,17 @@ async function resolveSource(relativePath: string) {
 }
 
 async function loadDocFiles() {
-  const docsDir = path.join(ROOT, 'docs/components')
+  const docsDir = path.join(ROOT, 'docs/en/components')
   const entries = await fs.readdir(docsDir, { withFileTypes: true })
   const files = entries
     .filter(entry => entry.isFile() && entry.name.endsWith('.md'))
     .map(entry => entry.name)
     .sort()
-  const configSource = await fs.readFile(path.join(ROOT, 'docs/.vitepress/config.ts'), 'utf8')
   const categoryBySlug = new Map<string, string>()
-  let currentCategory: string | undefined
-  for (const line of configSource.split(/\r?\n/)) {
-    const group = line.match(/^\s+text: '([^']+)',\s*$/)
-    if (group) currentCategory = group[1]
-    const link = line.match(/link: '\/components\/([^']+)'/)
-    if (link && currentCategory) {
-      categoryBySlug.set(link[1], currentCategory)
+  for (const group of componentCatalog) {
+    for (const item of group.items) {
+      categoryBySlug.set(item.slug, group.en)
     }
-    const guideLink = line.match(/link: '\/guide\//)
-    if (guideLink) currentCategory = undefined
   }
   const docs = new Map<string, DocInfo>()
   for (const file of files) {
@@ -240,7 +234,7 @@ async function loadDocFiles() {
 
 async function loadSourceToDoc() {
   const map = new Map<string, string>()
-  const docsDir = path.join(ROOT, 'docs/components')
+  const docsDir = path.join(ROOT, 'docs/en/components')
   const entries = await fs.readdir(docsDir, { withFileTypes: true })
   for (const entry of entries) {
     if (!entry.isFile() || !entry.name.endsWith('.md')) continue
@@ -263,7 +257,9 @@ async function loadComponents(docs: Map<string, DocInfo>) {
     let docSlug = sourceToDoc.get(source.relative)
     if (!docSlug) {
       const firstSegment = source.relative.split('/')[1]
-      if (docs.has(firstSegment)) docSlug = firstSegment
+      if (docs.has(firstSegment)) {
+        docSlug = firstSegment
+      }
     }
     const doc = docSlug ? docs.get(docSlug) : undefined
     let result: Result | undefined
@@ -273,7 +269,9 @@ async function loadComponents(docs: Map<string, DocInfo>) {
         const code = await fs.readFile(source.absolute, 'utf8')
         const template = code.match(/<template>([\s\S]*?)<\/template>/)?.[1]?.trimStart()
         const rootTag = template?.match(/^<([A-Z]\w*)/)?.[1]
-        if (rootTag && rootTag !== name) rootComponent = rootTag
+        if (rootTag && rootTag !== name) {
+          rootComponent = rootTag
+        }
         result = await parse(code, source.absolute)
       } catch {
         result = undefined
@@ -306,7 +304,7 @@ async function loadComponents(docs: Map<string, DocInfo>) {
     components.push({
       name,
       source: source.relative,
-      docs: doc ? `${DOCS_BASE}/components/${doc.slug}` : undefined,
+      docs: doc ? `${DOCS_BASE}/en/components/${doc.slug}` : undefined,
       category: doc?.category,
       description: doc?.description || undefined,
       rootComponent,
@@ -335,7 +333,9 @@ async function loadComposables() {
   for (const match of source.matchAll(/^export(?! type)[^{]*\{([\s\S]*?)\}\s+from/gm)) {
     for (const rawName of match[1].split(',')) {
       const name = rawName.trim().split(/\s+as\s+/).pop()?.trim()
-      if (name) names.add(name)
+      if (name) {
+        names.add(name)
+      }
     }
   }
   for (const match of source.matchAll(/^export function (\w+)/gm)) {
@@ -374,15 +374,29 @@ function renderSlotTable(slots: AiSlot[]) {
 
 function renderComponentFullText(component: AiComponent) {
   const lines: string[] = [`## ${component.name}`]
-  if (component.description) lines.push('', component.description)
+  if (component.description) {
+    lines.push('', component.description)
+  }
   lines.push('', `- Import: \`import { ${component.name} } from '@herouu/rebrush'\``)
   lines.push(`- Source: \`${component.source}\``)
-  if (component.docs) lines.push(`- Docs: ${component.docs}`)
-  if (component.category) lines.push(`- Category: ${component.category}`)
-  if (component.rootComponent) lines.push(`- Renders root \`${component.rootComponent}\` (its props are forwarded to the root component)`)
-  if (component.props.length) lines.push('', '### Props', '', renderPropTable(component.props))
-  if (component.events.length) lines.push('', '### Events', '', renderEventTable(component.events))
-  if (component.slots.length) lines.push('', '### Slots', '', renderSlotTable(component.slots))
+  if (component.docs) {
+    lines.push(`- Docs: ${component.docs}`)
+  }
+  if (component.category) {
+    lines.push(`- Category: ${component.category}`)
+  }
+  if (component.rootComponent) {
+    lines.push(`- Renders root \`${component.rootComponent}\` (its props are forwarded to the root component)`)
+  }
+  if (component.props.length) {
+    lines.push('', '### Props', '', renderPropTable(component.props))
+  }
+  if (component.events.length) {
+    lines.push('', '### Events', '', renderEventTable(component.events))
+  }
+  if (component.slots.length) {
+    lines.push('', '### Slots', '', renderSlotTable(component.slots))
+  }
   if (component.cssVars.length) {
     lines.push('', '### CSS Variables', '')
     for (const cssVar of component.cssVars) {
@@ -407,7 +421,9 @@ function categoryOrder(components: AiComponent[]) {
   const groups = new Map<string, AiComponent[]>()
   for (const component of components) {
     const category = component.category ?? 'Other'
-    if (!groups.has(category)) groups.set(category, [])
+    if (!groups.has(category)) {
+      groups.set(category, [])
+    }
     groups.get(category)?.push(component)
   }
   return [...groups.entries()].sort(([left], [right]) => {
@@ -445,16 +461,16 @@ function renderLlms(manifest: AiManifest) {
     `- [LLM index (this file)](${DOCS_BASE}/llms.txt)`,
     `- [Full API reference](${DOCS_BASE}/llms-full.txt)`,
     `- [Component manifest JSON](${DOCS_BASE}/components.json)`,
-    `- [AI guide](${DOCS_BASE}/guide/ai)`,
+    `- [AI guide](${DOCS_BASE}/en/guide/ai)`,
     '',
     '## Guide',
     '',
-    `- [Installation](${DOCS_BASE}/guide/installation)`,
-    `- [Usage](${DOCS_BASE}/guide/usage)`,
-    `- [Theme](${DOCS_BASE}/guide/theme)`,
-    `- [Specs](${DOCS_BASE}/guide/specs)`,
-    `- [Diagram](${DOCS_BASE}/guide/diagram)`,
-    `- [AI Friendly](${DOCS_BASE}/guide/ai)`,
+    `- [Installation](${DOCS_BASE}/en/guide/installation)`,
+    `- [Usage](${DOCS_BASE}/en/guide/usage)`,
+    `- [AI Friendly](${DOCS_BASE}/en/guide/ai)`,
+    `- [Theme](${DOCS_BASE}/en/guide/theme)`,
+    `- [Specs](${DOCS_BASE}/en/guide/specs)`,
+    `- [Diagram](${DOCS_BASE}/en/guide/diagram)`,
     '',
     '## Components',
     '',
@@ -463,7 +479,7 @@ function renderLlms(manifest: AiManifest) {
     lines.push(`### ${category}`, '')
     for (const component of components) {
       const description = component.description ? `: ${component.description}` : ''
-      lines.push(`- [${component.name}](${DOCS_BASE}/components/${component.docs?.split('/').pop() ?? ''})${description}`)
+      lines.push(`- [${component.name}](${DOCS_BASE}/en/components/${component.docs?.split('/').pop() ?? ''})${description}`)
     }
     lines.push('')
   }
@@ -518,6 +534,9 @@ function renderLlmsFull(manifest: AiManifest) {
     '```',
     '',
     '## Conventions',
+    '',
+    'Chinese documentation (default): https://herouu.dpdns.org/rebrush/',
+    'English documentation: https://herouu.dpdns.org/rebrush/en/',
     '',
     '- Component exports use the `R` prefix.',
     '- `v-model` uses `modelValue` / `update:modelValue`; pass `model-value` in templates or `v-model` in Vue.',

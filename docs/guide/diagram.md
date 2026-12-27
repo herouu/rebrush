@@ -81,9 +81,9 @@ const chartOptions = computed(() => ({
 }))
 </script>
 
-# Diagram
+# 图表
 
-Rebrush does not provide any diagram component. We recommend you to use [Mermaid](https://mermaid.js.org/) for static diagrams, and to use [`vue-chartjs`](https://vue-chartjs.org/), [`chart.js`](https://www.chartjs.org/) and [`chartjs-plugin-roughness`](https://www.npmjs.com/package/chartjs-plugin-roughness) when driven by a numerical data set. You can integrate both of them with Rebrush easily.
+Rebrush 本身不提供图表组件。静态图表推荐使用 [Mermaid](https://mermaid.js.org/)；由数值数据驱动的图表推荐组合使用 [`vue-chartjs`](https://vue-chartjs.org/)、[`chart.js`](https://www.chartjs.org/) 和 [`chartjs-plugin-roughness`](https://www.npmjs.com/package/chartjs-plugin-roughness)。它们都可以很方便地与 Rebrush 集成。
 
 ## Mermaid
 
@@ -91,7 +91,7 @@ Rebrush does not provide any diagram component. We recommend you to use [Mermaid
 npm i mermaid
 ```
 
-### Usage
+### 用法
 
 ```js
 import mermaid from 'mermaid'
@@ -111,9 +111,9 @@ mermaid.initialize({
 })
 ```
 
-### Example
+### 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -197,7 +197,7 @@ watchEffect(async () => {
 npm i vue-chartjs chart.js chartjs-plugin-roughness
 ```
 
-### Usage
+### 用法
 
 ```js
 import 'chartjs-plugin-roughness'
@@ -209,9 +209,9 @@ Chart.register(BarElement, CategoryScale, LinearScale)
 Chart.defaults.font.family = '\'Xiaolai SC\', cursive'
 ```
 
-### Example
+### 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>

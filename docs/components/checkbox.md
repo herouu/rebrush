@@ -7,15 +7,15 @@ const values = ref<string[]>([])
 const value = ref<string | undefined>()
 </script>
 
-# Checkbox
+# 复选框
 
-Check-ch-check-check-check-ch-check it out. What-wha-what-what-what's it all about.
+复选框组件，支持多选与分组。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -40,9 +40,9 @@ const checked = ref(true)
   <RText>Oh {{ checked ? 'yes!' : 'no...' }}</RText>
 </RSpace>
 
-### Group
+### 分组
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -77,9 +77,9 @@ const values = ref<string[]>([])
   <RText>{{ values.length ? values.join(', ') : 'Nobody' }} {{ values.length > 1 ? 'are' : 'is' }} going hiking.</RText>
 </RSpace>
 
-### Radio
+### 单选
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -114,9 +114,9 @@ const value = ref<string | undefined>()
   <RText>{{ value ?? 'Nobody' }} is going hiking.</RText>
 </RSpace>
 
-### State
+### 状态
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -147,9 +147,9 @@ import { RCheckbox, RSpace } from '@herouu/rebrush'
   </RCheckboxGroup>
 </RSpace>
 
-### Tree
+### 树形
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -203,7 +203,7 @@ import { RCheckbox, RCheckboxGroup } from '@herouu/rebrush'
   </RCheckboxGroup>
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/checkbox/index.vue">
 
@@ -217,7 +217,7 @@ import { RCheckbox, RCheckboxGroup } from '@herouu/rebrush'
 
   <RProp name="...">
 
-  See [Space Props](/components/space#props).
+  参见 [Space Props](/components/space#props)。
 
   Unlike Space, the default value of Checkbox's `tag` is `label`.
 
@@ -229,7 +229,7 @@ import { RCheckbox, RCheckboxGroup } from '@herouu/rebrush'
 
   <RStyle name="...">
 
-  See [Space Styles](/components/space#styles).
+  参见 [Space Styles](/components/space#styles)。
 
   </RStyle>
 
@@ -249,7 +249,7 @@ import { RCheckbox, RCheckboxGroup } from '@herouu/rebrush'
 
   <RProp name="...">
 
-  See [Space Props](/components/space#props).
+  参见 [Space Props](/components/space#props)。
 
   </RProp>
 
@@ -259,7 +259,7 @@ import { RCheckbox, RCheckboxGroup } from '@herouu/rebrush'
 
   <RStyle name="...">
 
-  See [Space Styles](/components/space#styles).
+  参见 [Space Styles](/components/space#styles)。
 
   </RStyle>
 

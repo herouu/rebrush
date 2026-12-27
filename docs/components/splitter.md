@@ -1,11 +1,11 @@
-# Splitter
+# 分隔面板
 
-Divide resizable panels.
+划分可调整大小的面板。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -22,7 +22,7 @@ import { RSplitter, RSplitterPanel } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/splitter/index.vue">
 

@@ -1,11 +1,11 @@
-# Layout Container
+# 布局容器
 
-Quick page layout containers (Container/Header/Aside/Main/Footer).
+快速的页面布局容器，包含 Container、Header、Aside、Main、Footer。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -26,6 +26,6 @@ import { RAside, RContainer, RFooter, RHeader, RMain } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 Use `RContainer` with `RHeader`, `RAside`, `RMain`, `RFooter`.

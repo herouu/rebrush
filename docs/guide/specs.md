@@ -4,19 +4,19 @@ import { keyOf, RDetails, RKey, RTabItem, RTabs } from '@herouu/rebrush'
 const data = [{ [RKey]: 'darwin', name: 'macOS' }, { [RKey]: 'win32', name: 'Windows' }]
 </script>
 
-# Specs
+# 规范
 
-Most components of Rebrush follow similar specifications. Understanding these specifications will help you get started development quickly.
+Rebrush 的大多数组件都遵循相似的规范，理解这些规范可以帮助你更快上手开发。
 
-## List Rendering
+## 列表渲染
 
-For list item components (including `RCarouselItem`, `RCheckbox`, `RTabItem` and the `rows` of `RTable`), the value of the unique key prop for each rendered item can be in any of the following forms:
+对于列表项组件（包括 `RCarouselItem`、`RCheckbox`、`RTabItem` 以及 `RTable` 的 `rows`），每个渲染项的唯一 key 值可以采用以下任意形式：
 
 - `string | number`, which is the key of the rendered item. This means that keeping keys consistent can lead to better performance in list sorting, deletion, etc.
      - Recommended to use all lowercase letters and hyphens and underscores as keys.
 
     <RDetails>
-      <template #summary>Show Code</template>
+      <template #summary>查看代码</template>
 
     ```vue
     <script lang="ts" setup>
@@ -42,7 +42,7 @@ For list item components (including `RCarouselItem`, `RCheckbox`, `RTabItem` and
     - You can use the utility function `keyOf` to map an `RValue` to key that can be used for list rendering.
 
     <RDetails>
-      <template #summary>Show Code</template>
+      <template #summary>查看代码</template>
 
     ```vue
     <script lang="ts" setup>
@@ -74,22 +74,22 @@ For list item components (including `RCarouselItem`, `RCheckbox`, `RTabItem` and
 
 :::
 
-You can also use a similar mechanism in custom components using `useList` and `useListItem`. To keep the rendering order, just declare and pass `rIndex` of `ListItemProps` inside child components.
+你也可以在自定义组件中使用类似机制，调用 `useList` 和 `useListItem`。为了保持渲染顺序，只需在子组件中声明并传递 `ListItemProps` 的 `rIndex`。
 
-## Controlled and Uncontrolled Components
+## 受控与非受控组件
 
-In Rebrush, all components that support `v-model` also support not binding the properties and events, which means:
+在 Rebrush 中，所有支持 `v-model` 的组件也支持不绑定相关属性和事件，这意味着：
 
 - You can completely not bind the property and event, and the value will be controlled internally. At this time, the component can still maintain the value correctly, for example, when it is used in form submission;
 - You can just bind the property (which could be static), then the value will be used as the **default value** of the one inside the component. The property inside the component will be updated when the bound value is updated;
 - You can just bind the event. It will be triggered normally when the property inside the component is updated;
 - You can bind both the property and the event through `v-model` at the same time, and the property inside the component will be synchronized with the bound value.
 
-You can also use a similar mechanism in custom components using `useLocal`.
+你也可以在自定义组件中使用 `useLocal` 实现类似机制。
 
-## Renderable
+## 可渲染内容
 
-In addition to creating components through render functions and templates, some components also support the Composition API, such as `useConfirm` and `useToast`. They both return a function and take two parameters:
+除了通过渲染函数和模板创建组件外，部分组件还支持组合式 API，例如 `useConfirm` 和 `useToast`。它们都返回一个函数，并接受两个参数：
 
 ```ts
 import type { ComponentProps, ComponentRenderable } from '@herouu/rebrush'
@@ -105,7 +105,7 @@ export declare function useToast(): (
 ) => void
 ```
 
-The `props` will be passed as props of the component, and `renderable` is used to control the slots. The `renderable` can be any of the following types:
+`props` 会作为组件的 props 传入，`renderable` 用于控制插槽内容，`renderable` 可以是以下任意类型：
 
 - `undefined | null`: means the slot will be left empty;
 

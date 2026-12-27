@@ -1,11 +1,11 @@
-# Date Picker
+# 日期选择器
 
-Select a date from a calendar popup.
+从日历弹窗中选择日期。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -19,7 +19,7 @@ import { RDatePicker } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/date-picker/index.vue">
 

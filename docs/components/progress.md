@@ -11,15 +11,15 @@ watch(value, n => {
 })
 </script>
 
-# Progress
+# 进度条
 
-Deadline tomorrow.
+进度条组件。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -53,15 +53,15 @@ import { RProgress, RSpace } from '@herouu/rebrush'
   <RProgress />
 </RSpace>
 
-### Animation
+### 动画
 
 ::: info
 
-You need to install [`gsap`](https://www.npmjs.com/package/gsap) yourself.
+你需要自行安装 [`gsap`](https://www.npmjs.com/package/gsap)。
 
 :::
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -92,7 +92,7 @@ watch(value, n => {
   <RSlider v-model="value" />
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/progress/index.vue">
 

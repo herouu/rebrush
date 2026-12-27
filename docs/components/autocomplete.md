@@ -1,11 +1,11 @@
-# Autocomplete
+# 自动补全
 
-Input with suggestion dropdown.
+带建议下拉列表的输入框。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -22,7 +22,7 @@ const keyword = ref('')
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/autocomplete/index.vue">
 

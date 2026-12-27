@@ -1,11 +1,11 @@
-# Tree
+# 树形控件
 
-Display hierarchical data.
+展示层级数据。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -19,7 +19,7 @@ import { RTree } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/tree/index.vue">
 

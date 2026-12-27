@@ -2,15 +2,15 @@
 import { RButton, RPopover, RSpace } from '@herouu/rebrush'
 </script>
 
-# Popover
+# 气泡卡片
 
-Should this text appear in a popover?
+气泡卡片组件。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -44,9 +44,9 @@ import { RPopover, RSpace } from '@herouu/rebrush'
   </RPopover>
 </RSpace>
 
-### Dropdown
+### 下拉菜单
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -80,7 +80,7 @@ import { RPopover, RSpace } from '@herouu/rebrush'
   </RSpace>
 </RPopover>
 
-## Usage
+## 用法
 
 <RUsage file="src/popover/index.vue">
 
@@ -94,7 +94,7 @@ import { RPopover, RSpace } from '@herouu/rebrush'
 
   <RProp name="...">
 
-  See [Card Props](/components/card#props).
+  参见 [Card Props](/components/card#props)。
 
   </RProp>
 
@@ -104,7 +104,7 @@ import { RPopover, RSpace } from '@herouu/rebrush'
 
   <RSlot name="...">
 
-  See [Card Slots](/components/card#slots).
+  参见 [Card Slots](/components/card#slots)。
 
   </RSlot>
 

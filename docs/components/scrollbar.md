@@ -2,14 +2,14 @@
 import { RScrollbar } from '@herouu/rebrush'
 </script>
 
-# Scrollbar
+# 滚动条
 
-Used to replace the browser's native scrollbar.
+用于替代浏览器原生滚动条。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -41,7 +41,7 @@ import { RScrollbar } from '@herouu/rebrush'
   </div>
 </RScrollbar>
 
-## Usage
+## 用法
 
 <RUsage file="src/scrollbar/index.vue">
 

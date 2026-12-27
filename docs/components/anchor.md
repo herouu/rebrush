@@ -1,11 +1,11 @@
-# Anchor
+# 锚点
 
-Hyperlinks to scroll on one page.
+在当前页面内创建超链接导航。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -22,7 +22,7 @@ import { RAnchor, RAnchorLink } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/anchor/index.vue">
 

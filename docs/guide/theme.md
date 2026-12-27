@@ -15,13 +15,13 @@ const presets = [
 ]
 </script>
 
-# Theme
+# 主题
 
-Rebrush has a built-in set of colors and supports dark and light themes. It also provides a theme system with several preset visual styles and supports user-defined themes.
+Rebrush 内置了一套颜色体系，并支持亮色与暗色模式。同时还提供包含多套预设视觉风格的主题系统，并支持用户自定义主题。
 
-## Preset Themes
+## 预设主题
 
-Rebrush ships with several built-in themes:
+Rebrush 内置了以下主题：
 
 - `default`: the original One Light / One Dark color scheme.
 - `paper`: a ruled notebook paper look with warm cream colors.
@@ -71,9 +71,9 @@ Rebrush ships with several built-in themes:
   </RThemeProvider>
 </RSpace>
 
-## Colors
+## 颜色
 
-In dark and light mode, in addition to the foreground and background colors, the theme colors are also different. The built-in color themes use [One Light](https://github.com/atom/atom/tree/master/packages/one-light-syntax) and [One Dark](https://github.com/atom/atom/tree/master/packages/one-dark-syntax) color schemes.
+在亮色和暗色模式下，除了前景色和背景色不同，主题色也会有所区别。内置配色采用 [One Light](https://github.com/atom/atom/tree/master/packages/one-light-syntax) 与 [One Dark](https://github.com/atom/atom/tree/master/packages/one-dark-syntax) 配色方案。
 
 <RSpace vertical>
   <RSpace>
@@ -90,9 +90,9 @@ In dark and light mode, in addition to the foreground and background colors, the
   </RSpace>
 </RSpace>
 
-## Fonts
+## 字体
 
-You can load one or more fonts of your choice by any means and specify the font name(s) with the custom property.
+你可以通过任意方式加载一个或多个字体，并通过自定义属性指定字体名称。
 
 ```css
 :root {
@@ -101,15 +101,15 @@ You can load one or more fonts of your choice by any means and specify the font 
 }
 ```
 
-It is recommended to use [Annotation Mono](https://qwerasd205.github.io/AnnotationMono/) as a monospaced font.
+等宽字体推荐使用 [Annotation Mono](https://qwerasd205.github.io/AnnotationMono/)。
 
-You can use [小赖字体 / 小賴字體 / シャオライ / Xiaolai Font](https://github.com/lxgw/kose-font) for CJK (Chinese, Japanese and Korean) characters.
+CJK（中文、日文、韩文）字符可以使用 [小赖字体 / 小賴字體 / シャオライ / Xiaolai Font](https://github.com/lxgw/kose-font)。
 
-For important elements such as titles, you can use a hand-drawn display font such as [Kalam](https://fonts.google.com/specimen/Kalam) or [Caveat](https://fonts.google.com/specimen/Caveat).
+对于标题等重要元素，可以使用 [Kalam](https://fonts.google.com/specimen/Kalam) 或 [Caveat](https://fonts.google.com/specimen/Caveat) 等手写展示字体。
 
 ::: warning
 
-Due to the character set, CJK fonts are usually very large. Please learn about [中文网字计划](https://chinese-font.netlify.app/zh-cn/).
+由于字符集较大，CJK 字体通常体积很大，建议了解 [中文网字计划](https://chinese-font.netlify.app/zh-cn/)。
 
 :::
 
@@ -125,13 +125,13 @@ Due to the character set, CJK fonts are usually very large. Please learn about [
 
 ::: tip
 
-Always add `cursive` or `monospace` or other fallback font at the end of the list, which could be useful for non-Latin (such as CJK) environments, for example browser translation.
+建议始终在字体列表末尾添加 `cursive`、`monospace` 或其他回退字体，这在非拉丁字符（例如 CJK）环境下很有用，例如浏览器翻译场景。
 
 :::
 
-## User-Defined Themes
+## 自定义主题
 
-A theme combines three layers: color and typography CSS variables, Rough.js graphics options, and optional page surface styles. Use `defineTheme` to create a theme and `registerTheme` (or `useTheme().registerTheme`) to register it:
+一个主题由三层组成：颜色与排版 CSS 变量、Rough.js 图形选项，以及可选的页面表层样式。使用 `defineTheme` 创建主题，并用 `registerTheme`（或 `useTheme().registerTheme`）注册：
 
 ```js
 import { defineTheme, useTheme } from '@herouu/rebrush'
@@ -189,7 +189,7 @@ setTheme('my-theme')
 - `setTheme(name)`: switch the active theme.
 - `registerTheme(theme)`: register a custom theme.
 
-To apply a theme to only part of the page, wrap content with `<RThemeProvider>`:
+如果只想在页面局部应用主题，可以使用 `<RThemeProvider>` 包裹内容：
 
 ```vue
 <script lang="ts" setup>
@@ -203,9 +203,9 @@ import { RButton, RThemeProvider } from '@herouu/rebrush'
 </template>
 ```
 
-The active global theme is also reflected by `useColors()`, so canvas or script usage can read the current palette.
+当前全局主题也会通过 `useColors()` 反映出来，因此 canvas 或脚本逻辑可以读取当前调色板。
 
-Shape and decoration are described by `tokens`, which are applied to every component in the theme. Each token has a light and a dark value; any token you leave out uses a neutral value, so a theme never inherits decorations from another theme:
+形状与装饰由 `tokens` 描述，并应用于主题中的所有组件。每个 token 都包含亮色和暗色值；未填写的 token 会使用中性默认值，因此主题之间不会互相继承装饰样式：
 
 ```js
 defineTheme({
@@ -226,13 +226,13 @@ defineTheme({
 })
 ```
 
-Colors, fonts, and CSS variables can still be overridden manually with CSS as described below. Use `<RGraphicsConfig>` or `useGraphicsConfig` to override Rough.js options for a specific scope.
+颜色、字体和 CSS 变量仍然可以通过下文介绍的 CSS 方式手动覆盖。使用 `<RGraphicsConfig>` 或 `useGraphicsConfig` 可以为特定作用域覆盖 Rough.js 选项。
 
-## Customizing Theme
+## 自定义主题样式
 
-Most components support specific CSS custom properties. You can find them in the documentation related to components, such as [Button Styles](/components/button#styles).
+大多数组件支持特定的 CSS 自定义属性，可以在对应组件文档中查看，例如 [Button Styles](/components/button#styles)。
 
-Generally, components use CSS properties with names in the format `--R-*` internally, but you should avoid modifying these properties; instead, these properties can be controlled through properties with the same name in lowercase:
+通常组件内部使用 `--R-*` 格式的 CSS 属性，你应避免直接修改这些内部属性，而是通过同名的小写属性进行控制：
 
 ```css
 /* Render thicker borders for all buttons */
@@ -241,9 +241,9 @@ Generally, components use CSS properties with names in the format `--R-*` intern
 }
 ```
 
-### Styles
+### 样式
 
-All elements with `r-*` classes support the following style variables:
+所有带有 `r-*` 类名的元素都支持以下样式变量：
 
 <RStylesTable>
 
@@ -261,7 +261,7 @@ All elements with `r-*` classes support the following style variables:
 
   </template>
 
-  Font family of the element.
+  元素的字体族。
 
   </RStyle>
 
@@ -279,7 +279,7 @@ All elements with `r-*` classes support the following style variables:
 
   </template>
 
-  Font size of the element.
+  元素的字体大小。
 
   </RStyle>
 
@@ -297,13 +297,13 @@ All elements with `r-*` classes support the following style variables:
 
   </template>
 
-  Line height of the element.
+  元素的行高。
 
   </RStyle>
 
 </RStylesTable>
 
-These are only valid for Rebrush elements. If you want it to take effect for the entire page, you can define the following styles:
+这些变量仅对 Rebrush 元素有效；如果希望作用于整个页面，可以定义以下样式：
 
 ```css
 body {
@@ -313,7 +313,7 @@ body {
 }
 ```
 
-The following properties (of colors) are effective for the **text content**:
+以下颜色属性对**文本内容**生效：
 
 <RStylesTable>
 
@@ -331,15 +331,15 @@ The following properties (of colors) are effective for the **text content**:
 
   </template>
 
-  Color of the element. Usually it will be changed by the `type` property of components.
+  元素颜色，通常会被组件的 `type` 属性改变。
 
-  See also [Color Styles](#color-styles).
+  另见 [颜色样式](#color-styles)。
 
   </RStyle>
 
 </RStylesTable>
 
-Common style properties are declared under the root node. Changing them will affect all components.
+通用样式属性声明在根节点下，修改后会影响所有组件。
 
 <RStylesTable>
 
@@ -357,7 +357,7 @@ Common style properties are declared under the root node. Changing them will aff
 
   </template>
 
-  Font family of components.
+  组件字体族。
 
   </RStyle>
 
@@ -375,7 +375,7 @@ Common style properties are declared under the root node. Changing them will aff
 
   </template>
 
-  Font size of components.
+  组件字体大小。
 
   </RStyle>
 
@@ -393,9 +393,9 @@ Common style properties are declared under the root node. Changing them will aff
 
   </template>
 
-  Font size of components with `size="small"`.
+  `size="small"` 组件的字体大小。
 
-  Some browsers (such as Chrome on PC devices) have a minimum font size (`12px`) by default. In these environments, the font size cannot be lowered below that value.
+  部分浏览器（例如 PC 端 Chrome）默认存在最小字号限制（`12px`），此时字体大小无法小于该值。
 
   </RStyle>
 
@@ -413,7 +413,7 @@ Common style properties are declared under the root node. Changing them will aff
 
   </template>
 
-  Font size of components with `size="large"`.
+  `size="large"` 组件的字体大小。
 
   </RStyle>
 
@@ -431,7 +431,7 @@ Common style properties are declared under the root node. Changing them will aff
 
   </template>
 
-  Line height of components.
+  组件行高。
 
   </RStyle>
 
@@ -449,7 +449,7 @@ Common style properties are declared under the root node. Changing them will aff
 
   </template>
 
-  Line width of stroked components.
+  描边组件的线宽。
 
   </RStyle>
 
@@ -467,7 +467,7 @@ Common style properties are declared under the root node. Changing them will aff
 
   </template>
 
-  Line width of stroked components when active.
+  描边组件激活时的线宽。
 
   </RStyle>
 
@@ -485,7 +485,7 @@ Common style properties are declared under the root node. Changing them will aff
 
   </template>
 
-  Line width of stroked components when displayed as text.
+  描边组件作为文本显示时的线宽。
 
   </RStyle>
 
@@ -503,7 +503,7 @@ Common style properties are declared under the root node. Changing them will aff
 
   </template>
 
-  Vertical padding of components with rectangular boxes. Such as Button, or cells of Table.
+  矩形盒组件的垂直内边距，例如 Button 或 Table 单元格。
 
   </RStyle>
 
@@ -521,7 +521,7 @@ Common style properties are declared under the root node. Changing them will aff
 
   </template>
 
-  Horizontal padding of components with rectangular boxes. Such as Button, or cells of Table.
+  矩形盒组件的水平内边距，例如 Button 或 Table 单元格。
 
   </RStyle>
 
@@ -539,13 +539,13 @@ Common style properties are declared under the root node. Changing them will aff
 
   </template>
 
-  Z-order of components at the top of the page. Such as Propover, or dropdown of Select.
+  页面顶层组件的层级顺序，例如 Popover 或 Select 下拉菜单。
 
   </RStyle>
 
 </RStylesTable>
 
-The following properties (of colors) change with dark/light theme changes: {#color-styles}
+以下颜色属性会随亮色/暗色主题变化： {#color-styles}
 
 <RStylesTable>
 
@@ -563,7 +563,7 @@ The following properties (of colors) change with dark/light theme changes: {#col
 
   </template>
 
-  Color of foreground content such as text and borders. This is only valid for Rebrush components. If you want it to take effect for the entire page, you can define the following styles:
+  文本、边框等前景内容的颜色。仅对 Rebrush 组件有效；如需作用于整个页面，可以定义以下样式：
 
   ```css
   body {
@@ -581,7 +581,7 @@ The following properties (of colors) change with dark/light theme changes: {#col
 
   </template>
 
-  Color of background content such as backdrop and text stroke. This is only valid for Rebrush components. If you want it to take effect for the entire page, you can define the following styles:
+  背景、文字描边等背景内容的颜色。仅对 Rebrush 组件有效；如需作用于整个页面，可以定义以下样式：
 
   ```css
   body {
@@ -599,7 +599,7 @@ The following properties (of colors) change with dark/light theme changes: {#col
 
   </template>
 
-  Color of the placeholder of form components, such as `RInput` or `RSelect`.
+  表单组件占位符颜色，例如 `RInput` 或 `RSelect`。
 
   </RStyle>
 
@@ -611,7 +611,7 @@ The following properties (of colors) change with dark/light theme changes: {#col
 
   </template>
 
-  Color of the key content on the page. Components with `color="primary"` use this color.
+  页面重点内容颜色，`color="primary"` 的组件使用该颜色。
 
   </RStyle>
 
@@ -623,7 +623,7 @@ The following properties (of colors) change with dark/light theme changes: {#col
 
   </template>
 
-  Color of auxiliary information on the page. Components with `color="info"` use this color.
+  页面辅助信息颜色，`color="info"` 的组件使用该颜色。
 
   </RStyle>
 
@@ -635,7 +635,7 @@ The following properties (of colors) change with dark/light theme changes: {#col
 
   </template>
 
-  Color of success message. Components with `color="success"` use this color.
+  成功消息颜色，`color="success"` 的组件使用该颜色。
 
   </RStyle>
 
@@ -647,7 +647,7 @@ The following properties (of colors) change with dark/light theme changes: {#col
 
   </template>
 
-  Color of warning message. Components with `color="warning"` use this color.
+  警告消息颜色，`color="warning"` 的组件使用该颜色。
 
   </RStyle>
 
@@ -659,7 +659,7 @@ The following properties (of colors) change with dark/light theme changes: {#col
 
   </template>
 
-  Color of error message. Components with `color="error"` use this color.
+  错误消息颜色，`color="error"` 的组件使用该颜色。
 
   </RStyle>
 
@@ -671,7 +671,7 @@ The following properties (of colors) change with dark/light theme changes: {#col
 
   </template>
 
-  Color of comment message. Components with `color="comment"` use this color.
+  注释/次要消息颜色，`color="comment"` 的组件使用该颜色。
 
   </RStyle>
 
@@ -683,17 +683,17 @@ The following properties (of colors) change with dark/light theme changes: {#col
 
   </template>
 
-  Stroke style of text when the backdrop is in fill mode.
+  背景处于填充模式时的文字描边样式。
 
   </RStyle>
 
 </RStylesTable>
 
-## Dark Mode
+## 暗色模式
 
-When the document's root element (usually `html`) has a `class` of `dark`, components will automatically switch to dark mode.
+当文档根元素（通常是 `html`）带有 `dark` 类名时，组件会自动切换到暗色模式。
 
-We also provide `useDark` function to control dark mode through script:
+我们还提供了 `useDark` 函数，可通过脚本控制暗色模式：
 
 ```js
 import { useDark } from '@herouu/rebrush'
@@ -704,9 +704,9 @@ const dark = useDark()
 dark.value = !dark.value
 ```
 
-## Theming Custom Components
+## 为自定义组件应用主题
 
-Sometimes you may want customize styles with the theme colors of Rebrush components. You can use the Rebrush common style properties via CSS `var()`:
+有时你可能希望使用 Rebrush 组件的主题色自定义样式，可以通过 CSS `var()` 使用 Rebrush 通用样式属性：
 
 ```css
 .my-element {
@@ -714,7 +714,7 @@ Sometimes you may want customize styles with the theme colors of Rebrush compone
 }
 ```
 
-For situations where CSS cannot be used, such as canvas, you can use `useColors` to get the colors in current common properties:
+在 canvas 等无法使用 CSS 的场景中，可以使用 `useColors` 获取当前通用属性中的颜色：
 
 ```js
 import { useColors } from '@herouu/rebrush'
@@ -725,7 +725,7 @@ const context = canvas.getContext('2d')
 context.stroke = colors.value.primaryColor
 ```
 
-Alternatively, you can directly use colors from light or dark theme:
+或者直接使用亮色或暗色主题中的颜色：
 
 ```js
 import { darkColors, lightColors } from '@herouu/rebrush'

@@ -1,11 +1,11 @@
-# Page Header
+# 页头
 
-Header for page titles and navigation.
+用于页面标题与导航的页头。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -19,7 +19,7 @@ import { RPageHeader } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/page-header/index.vue">
 

@@ -30,6 +30,8 @@ Or from a CDN like [jsdelivr](https://www.jsdelivr.com/) via HTML.
 
 You can find the documentation [on the website](https://herouu.dpdns.org/rebrush).
 
+The docs site is available in Chinese by default at [https://herouu.dpdns.org/rebrush/](https://herouu.dpdns.org/rebrush/) and in English at [https://herouu.dpdns.org/rebrush/en/](https://herouu.dpdns.org/rebrush/en/).
+
 The docs site is deployed as a sub-path at `/rebrush/` by default. Set `REBRUSH_BASE=/` to build for a root domain.
 
 ### Deploy docs as an independent Cloudflare Worker

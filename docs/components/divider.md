@@ -2,15 +2,15 @@
 import { RDivider, RText } from '@herouu/rebrush'
 </script>
 
-# Divider
+# 分割线
 
-The LORD caused the sea to go back by a strong east wind all the night, and made the sea dry land, and the waters were divided.
+用于分隔内容区域。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -26,9 +26,9 @@ import { RDivider } from '@herouu/rebrush'
 
 <RDivider />
 
-### Vertical
+### 垂直
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -44,7 +44,7 @@ import { RDivider, RText } from '@herouu/rebrush'
 
 <RText>Cowherd<RDivider vertical />Weaver Girl</RText>
 
-## Usage
+## 用法
 
 <RUsage file="src/divider/index.vue">
 

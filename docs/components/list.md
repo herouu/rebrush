@@ -2,15 +2,15 @@
 import { RList, RListItem, RSpace, RText } from '@herouu/rebrush'
 </script>
 
-# List
+# 列表
 
-I always make a list before I go to the grocery store. Sometimes, I even remember to bring it with me.
+列表组件。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -38,9 +38,9 @@ import { RList, RListItem } from '@herouu/rebrush'
   </RListItem>
 </RList>
 
-### List Style
+### 列表样式
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -82,7 +82,7 @@ import { RList, RListItem } from '@herouu/rebrush'
   </RList>
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/list/index.vue">
 
@@ -96,7 +96,7 @@ import { RList, RListItem } from '@herouu/rebrush'
 
   <RProp name="...">
 
-  See [Space Props](/components/space#props).
+  参见 [Space Props](/components/space#props)。
 
   Unlike Space, the default value of List's `tag` is `ul` or `ol`.
 
@@ -108,7 +108,7 @@ import { RList, RListItem } from '@herouu/rebrush'
 
   <RStyle name="...">
 
-  See [Space Styles](/components/space#styles).
+  参见 [Space Styles](/components/space#styles)。
 
   </RStyle>
 

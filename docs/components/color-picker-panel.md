@@ -6,14 +6,14 @@ const color = ref('#409eff')
 const predefineColors = ['#ff4500', '#ff8c00', '#ffd700', '#90ee90', '#00ced1', '#1e90ff', '#c71585']
 </script>
 
-# Color Picker Panel
+# 颜色选择面板
 
-`ColorPickerPanel` is the core panel of the color picker. It can be used standalone when an always-visible color picker is needed.
+颜色选择器的核心面板，可独立用于常驻取色场景。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -43,7 +43,7 @@ const predefineColors = ['#ff4500', '#ff8c00', '#ffd700', '#90ee90', '#00ced1', 
 
 <p>Current value: {{ color }}</p>
 
-## Usage
+## 用法
 
 <RUsage file="src/color-picker-panel/index.vue">
 

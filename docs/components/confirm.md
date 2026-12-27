@@ -22,15 +22,15 @@ async function ask() {
 }
 </script>
 
-# Confirm
+# 确认框
 
-The nuke will be launched after 10s. Are you sure?
+用于确认操作的模态框。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -55,9 +55,9 @@ function show() {
 <RButton @click="show">Show</RButton>
 <RConfirm v-model:open="open">Are you sure you want to cancel?</RConfirm>
 
-### Composition
+### 组合
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -98,7 +98,7 @@ async function ask() {
 
 <RButton @click="ask">Ask</RButton>
 
-## Usage
+## 用法
 
 <RUsage file="src/confirm/index.vue" props>
 
@@ -112,7 +112,7 @@ async function ask() {
 
   <RProp name="...">
 
-  See [Dialog Props](/components/dialog#props).
+  参见 [Dialog Props](/components/dialog#props)。
 
   </RProp>
 
@@ -122,7 +122,7 @@ async function ask() {
 
   <REvent name="...">
 
-  See [Dialog Events](/components/dialog#events).
+  参见 [Dialog Events](/components/dialog#events)。
 
   </REvent>
 
@@ -140,7 +140,7 @@ async function ask() {
 
 </RUsage>
 
-### Composables
+### 组合式函数
 
 ```ts
 import type { ComponentProps, ComponentRenderable } from '@herouu/rebrush'

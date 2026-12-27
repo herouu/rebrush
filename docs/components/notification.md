@@ -1,11 +1,11 @@
-# Notification
+# 通知
 
-Show global notification messages.
+显示全局通知消息。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -27,7 +27,7 @@ function onClick() {
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/notification/index.vue">
 

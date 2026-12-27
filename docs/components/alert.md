@@ -1,11 +1,11 @@
-# Alert
+# 警告提示
 
-Tells you something important.
+用于显示重要提示信息。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -31,7 +31,7 @@ import { RAlert, RSpace } from '@herouu/rebrush'
   <RAlert title="Error" color="error">Something went wrong.</RAlert>
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/alert/index.vue">
 

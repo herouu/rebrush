@@ -2,13 +2,13 @@
 import { RBadge, RLink, RSpace } from '@herouu/rebrush'
 </script>
 
-# Badge
+# 徽标
 
-Brezhnev was dressed for burial in his Marshal's uniform along with his medals.
+在元素旁显示徽标或消息数量。
 
-## Example
+## 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -40,7 +40,7 @@ import { RBadge, RLink, RSpace } from '@herouu/rebrush'
   </RBadge>
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/badge/index.vue">
 

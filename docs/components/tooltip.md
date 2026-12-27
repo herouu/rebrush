@@ -1,11 +1,11 @@
-# Tooltip
+# 文字提示
 
-Display prompt information on hover or click.
+在悬停或点击时显示提示信息。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -25,7 +25,7 @@ import { RButton, RTooltip } from '@herouu/rebrush'
   <RButton>Hover me</RButton>
 </RTooltip>
 
-## Usage
+## 用法
 
 <RUsage file="src/tooltip/index.vue">
 

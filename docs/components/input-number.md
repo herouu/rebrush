@@ -1,11 +1,11 @@
-# Input Number
+# 数字输入框
 
-Input numerical values with a customizable range.
+带可自定义范围的数字输入框。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -22,7 +22,7 @@ const value = ref(1)
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/input-number/index.vue">
 

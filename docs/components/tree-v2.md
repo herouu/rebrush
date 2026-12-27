@@ -29,14 +29,14 @@ const data = [
 ]
 </script>
 
-# Virtualized Tree
+# 虚拟化树
 
-A tree component that virtualizes nodes for large hierarchical datasets.
+支持虚拟滚动的树，适合大规模层级数据。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -93,7 +93,7 @@ const data = [
 
 <p>Checked keys: {{ checked.join(', ') }}</p>
 
-## Usage
+## 用法
 
 <RUsage file="src/tree-v2/index.vue">
 

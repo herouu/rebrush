@@ -4,15 +4,15 @@ import { RBox, RSpace } from '@herouu/rebrush'
 const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-box-padding-inline)' }
 </script>
 
-# Box
+# 盒子
 
-Beat the box up, like Mike in '97, I bite.
+带手绘边框的基础容器组件。
 
-## Example
+## 示例
 
-### Colors
+### 颜色
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -46,9 +46,9 @@ const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-bo
   <RBox color="comment" :style="boxStyle">It's empty</RBox>
 </RSpace>
 
-### Size
+### 尺寸
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -74,9 +74,9 @@ const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-bo
   <RBox size="large" :style="boxStyle">Venti</RBox>
 </RSpace>
 
-### Variants
+### 变体
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -104,9 +104,9 @@ const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-bo
   <RBox filled round color="warning" size="small" :style="boxStyle">$</RBox>
 </RSpace>
 
-### Styles
+### 样式
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -132,7 +132,7 @@ const boxStyle = { padding: 'var(--r-common-box-padding-block) var(--r-common-bo
   <RBox :style="{ ...boxStyle, '--r-box-border-dash': '8px' }">Crystal</RBox>
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/box/index.vue">
 

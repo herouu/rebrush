@@ -13,7 +13,7 @@ import { lintMarkdownVueCode } from './utils/markdown'
 describe('markdown', { timeout: Infinity }, async () => {
 
   const dirname = path.dirname(fileURLToPath(import.meta.url))
-  const markdownFiles = await fastglob(['../components/*.md'], {
+  const markdownFiles = await fastglob(['../components/*.md', '../en/components/*.md'], {
     absolute: true,
     cwd: dirname,
   })

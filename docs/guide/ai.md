@@ -1,10 +1,10 @@
-# AI Friendly
+# AI 友好
 
-Rebrush is designed to be easy for AI coding assistants and browser agents to understand, generate and operate.
+Rebrush 专为便于 AI 编程助手和浏览器智能体理解、生成和操作而设计。
 
-## Machine-readable resources
+## 机器可读资源
 
-The documentation site publishes the following resources for LLMs and agents:
+文档站为 LLM 和智能体提供以下资源：
 
 | Resource | URL | Description |
 | --- | --- | --- |
@@ -13,15 +13,15 @@ The documentation site publishes the following resources for LLMs and agents:
 | Component manifest | `/components.json` (alias `/ai.json`) | JSON catalog generated from source files with structured component metadata. |
 | AI guide | `/guide/ai` | This page. |
 
-All machine-readable artifacts are generated from the Rebrush source code during `docs:build` and are also served by the docs dev server, so they stay in sync with the implementation. The npm package also ships `dist/ai.json`, `dist/llms.txt` and `dist/llms-full.txt`.
+所有机器可读产物都会在 `docs:build` 时由 Rebrush 源码自动生成，并由文档开发服务器提供，因此始终与实现保持同步。npm 包内也会包含 `dist/ai.json`、`dist/llms.txt` 和 `dist/llms-full.txt`。
 
-## Using Rebrush with coding agents
+## 在编码智能体中使用 Rebrush
 
-Give your agent the links above in its system prompt or project instructions. A typical workflow is:
+将上面的链接放入智能体的系统提示词或项目说明中，典型工作流程如下：
 
-1. Read `/llms.txt` for an overview and the component index.
-2. Read `/llms-full.txt` or query `/components.json` for the exact component API.
-3. Import only the components you need from `@herouu/rebrush` and import the stylesheet once.
+1. 阅读 `/llms.txt` 获取概览和组件索引。
+2. 阅读 `/llms-full.txt` 或查询 `/components.json` 获取准确的组件 API。
+3. 只从 `@herouu/rebrush` 按需导入需要的组件，并全局引入一次样式表。
 
 ```vue
 <script lang="ts" setup>
@@ -38,7 +38,7 @@ import { RButton, RSpace, RThemeProvider } from '@herouu/rebrush'
 </template>
 ```
 
-A compact prompt that works well with Rebrush:
+一段适用于 Rebrush 的精简提示词：
 
 ```text
 You are building a Vue 3 interface with @herouu/rebrush.
@@ -47,15 +47,15 @@ Always import '@herouu/rebrush/dist/style.css' once, use R-prefixed components a
 sections with RThemeProvider instead of overriding global styles.
 ```
 
-## Stable DOM hooks for browser agents
+## 供浏览器智能体使用的稳定 DOM 钩子
 
-When Rebrush is installed with the default plugin (`app.use(Rebrush)`), every Rebrush component root receives a stable component attribute:
+使用默认插件（`app.use(Rebrush)`）安装 Rebrush 时，每个 Rebrush 组件根元素都会带有稳定的组件属性：
 
 ```html
 <div data-r-component="RButton">Submit</div>
 ```
 
-When importing components on demand, you can enable the same attribute behavior with the exported helper:
+按需导入组件时，可以通过导出的辅助函数启用相同的属性行为：
 
 ```ts
 import { createApp } from 'vue'
@@ -67,13 +67,13 @@ installRebrushMetadata(app)
 app.mount('#app')
 ```
 
-Theme and skin information is exposed with data attributes as well:
+主题和皮肤信息同样通过 data 属性暴露：
 
 - `data-r-component="RButton"` identifies the component type on its root element.
 - `data-r-theme="paper"` is set by `RThemeProvider` with the active theme name.
 - `data-r-skin="token"` is set by themed providers.
 
-In addition to these hooks, components use semantic HTML elements, native form controls and ARIA attributes where applicable. Browser agents can combine them with roles and accessible names, for example:
+除了这些钩子外，组件还使用语义化 HTML 元素、原生表单控件，并在适用场景下使用 ARIA 属性。浏览器智能体可以结合角色和可访问名称进行定位，例如：
 
 ```ts
 await page.getByRole('button', { name: 'Submit' }).click()
@@ -81,7 +81,7 @@ await page.locator('[data-r-component="RInput"] input').fill('hello')
 await page.locator('[data-r-component="RSelect"]').click()
 ```
 
-## Manifest schema
+## 清单结构
 
 `/components.json` contains:
 
@@ -91,11 +91,11 @@ await page.locator('[data-r-component="RSelect"]').click()
 - `composables`: exported composables and utilities.
 - `components`: one entry per exported component with `name`, `source`, `docs`, `category`, `description`, `props`, `events`, `slots`, `cssVars`, `graphicsSelectors` and an `example`.
 
-Each prop records its name, type, required flag, default value and description. Events and slots include their payload or slot props types.
+每个 prop 都会记录名称、类型、是否必填、默认值和说明；事件和插槽则包含参数或插槽 props 类型。
 
-## Themes for AI-generated UIs
+## 为 AI 生成的界面选择主题
 
-Use the built-in themes instead of writing custom palettes:
+优先使用内置主题，而不是手写自定义配色：
 
 - `default`: One Light / One Dark colors.
 - `paper`: warm ruled notebook paper.
@@ -105,4 +105,4 @@ Use the built-in themes instead of writing custom palettes:
 - `cel`: cel-shaded anime outlines and flat colors.
 - `admin`: crisp enterprise admin interface.
 
-Apply a theme globally with `useTheme().setTheme(name)` or scope it with `<RThemeProvider theme="...">`.
+可以通过 `useTheme().setTheme(name)` 全局应用主题，或使用 `<RThemeProvider theme="...">` 限定作用范围。

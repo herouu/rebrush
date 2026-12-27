@@ -5,13 +5,13 @@ import { ref } from 'vue'
 const name = ref('Cameron')
 </script>
 
-# Avatar
+# 头像
 
-I C U.
+用于展示用户头像。
 
-## Example
+## 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -38,7 +38,7 @@ const name = ref('Cameron')
   <RAvatar :name="[...name].reverse().join('')" round />
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/avatar/index.vue">
 
@@ -52,7 +52,7 @@ const name = ref('Cameron')
 
   <RProp name="...">
 
-  See [Box Props](/components/box#props).
+  参见 [Box Props](/components/box#props)。
 
   </RProp>
 
@@ -62,7 +62,7 @@ const name = ref('Cameron')
 
   <RStyle name="...">
 
-  See [Box Styles](/components/box#styles).
+  参见 [Box Styles](/components/box#styles)。
 
   </RStyle>
 

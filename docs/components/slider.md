@@ -5,13 +5,13 @@ import { ref, watchEffect } from 'vue'
 const value = ref(62)
 </script>
 
-# Slider
+# 滑块
 
-Caution: Slippery
+滑块组件。
 
-## Example
+## 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -30,7 +30,7 @@ let value = ref(62)
 
 <RSlider v-model="value" />
 
-## Usage
+## 用法
 
 <RUsage file="src/slider/index.vue">
 

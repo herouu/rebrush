@@ -2,13 +2,13 @@
 import { RGraphicsConfig, RPicture } from '@herouu/rebrush'
 </script>
 
-# Picture
+# 图片绘制
 
-A smoke hangs straight on the desert vast, a sun sits round on the endless stream.
+手绘风格的图片/图形组件。
 
-## Example
+## 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -38,7 +38,7 @@ import { RGraphicsConfig, RPicture } from '@herouu/rebrush'
   </RPicture>
 </RGraphicsConfig>
 
-## Usage
+## 用法
 
 <RUsage file="src/picture/index.vue">
 

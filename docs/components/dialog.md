@@ -9,13 +9,13 @@ function show() {
 }
 </script>
 
-# Dialog
+# 对话框
 
-Uno stile tutto cose e tutto pensiero, scevro di ogni pretensione e di ogni maniera, in quella forma diretta e propria in che è l'ultima perfezione della prosa.
+对话框组件。
 
-## Example
+## 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -54,7 +54,7 @@ function show() {
   </template>
 </RDialog>
 
-## Usage
+## 用法
 
 <RUsage file="src/dialog/index.vue" styles>
 
@@ -68,7 +68,7 @@ function show() {
 
   <RProp name="...">
 
-  See [Card Props](/components/card#props).
+  参见 [Card Props](/components/card#props)。
 
   Unlike Card, the default value of Dialog's `footer` is `true`.
 
@@ -80,7 +80,7 @@ function show() {
 
   <RSlot name="...">
 
-  See [Card Slots](/components/card#slots).
+  参见 [Card Slots](/components/card#slots)。
 
   </RSlot>
 
@@ -90,7 +90,7 @@ function show() {
 
   <RStyle name="...">
 
-  See [Card Styles](/components/card#styles).
+  参见 [Card Styles](/components/card#styles)。
 
   </RStyle>
 

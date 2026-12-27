@@ -12,19 +12,19 @@ const data = computed(() => {
 })
 </script>
 
-# QR Code
+# 二维码
 
-The fundamental theorem must certainly be regarded as one of the most elegant of its type.
+二维码组件。
 
-## Example
+## 示例
 
 ::: info
 
-You need to install [`qrcode`](https://www.npmjs.com/package/qrcode) yourself.
+你需要自行安装 [`qrcode`](https://www.npmjs.com/package/qrcode)。
 
 :::
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -55,7 +55,7 @@ const data = computed(() => {
   <RInput v-model="text" />
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/qr-code/index.vue">
 

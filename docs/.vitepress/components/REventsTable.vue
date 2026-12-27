@@ -2,6 +2,7 @@
 import { RListRenderer, RTable, RTableColumn, useList } from '../../../src'
 import type { EventData } from './context'
 import { eventsInjection } from './context'
+import { useDocsI18n } from './i18n'
 
 defineOptions({
   name: 'REventsTable',
@@ -15,31 +16,42 @@ defineSlots<{
 }>()
 
 const events = useList(eventsInjection)
+
+const { t } = useDocsI18n()
 </script>
 
 <template>
   <div class="r-events-table">
     <RTable :rows="events">
-      <RTableColumn v-slot="{ row }" name="name">
-        <component
-          :is="(row as EventData).slots.name"
-          v-if="(row as EventData).slots.name"
-        ></component>
-        <slot v-else name="name" :value="(row as EventData).name">{{ (row as EventData).name }}</slot>
+      <RTableColumn name="name">
+        <template #header>{{ t('事件', 'Event') }}</template>
+        <template #default="{ row }">
+          <component
+            :is="(row as EventData).slots.name"
+            v-if="(row as EventData).slots.name"
+          ></component>
+          <slot v-else name="name" :value="(row as EventData).name">{{ (row as EventData).name }}</slot>
+        </template>
       </RTableColumn>
-      <RTableColumn v-slot="{ row }" name="type">
-        <component
-          :is="(row as EventData).slots.type"
-          v-if="(row as EventData).slots.type"
-        ></component>
-        <slot v-else name="type"></slot>
+      <RTableColumn name="type">
+        <template #header>{{ t('参数', 'Payload') }}</template>
+        <template #default="{ row }">
+          <component
+            :is="(row as EventData).slots.type"
+            v-if="(row as EventData).slots.type"
+          ></component>
+          <slot v-else name="type"></slot>
+        </template>
       </RTableColumn>
-      <RTableColumn v-slot="{ row }" name="description">
-        <component
-          :is="(row as EventData).slots.default"
-          v-if="(row as EventData).slots.default"
-        ></component>
-        <slot v-else name="description"></slot>
+      <RTableColumn name="description">
+        <template #header>{{ t('说明', 'Description') }}</template>
+        <template #default="{ row }">
+          <component
+            :is="(row as EventData).slots.default"
+            v-if="(row as EventData).slots.default"
+          ></component>
+          <slot v-else name="description"></slot>
+        </template>
       </RTableColumn>
       <RListRenderer include="REvent">
         <slot></slot>

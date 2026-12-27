@@ -15,15 +15,15 @@ function showBottom() {
 }
 </script>
 
-# Drawer
+# 抽屉
 
-There is a time machine hidden in the drawer.
+从屏幕边缘滑出的抽屉面板。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -78,9 +78,9 @@ function show() {
   </template>
 </RDrawer>
 
-### Side
+### 侧边
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -117,7 +117,7 @@ function showBottom() {
   </template>
 </RDrawer>
 
-## Usage
+## 用法
 
 <RUsage file="src/drawer/index.vue" styles>
 
@@ -131,7 +131,7 @@ function showBottom() {
 
   <RProp name="...">
 
-  See [Dialog Props](/components/dialog#props).
+  参见 [Dialog Props](/components/dialog#props)。
 
   </RProp>
 
@@ -141,7 +141,7 @@ function showBottom() {
 
   <RSlot name="...">
 
-  See [Dialog Slots](/components/dialog#slots).
+  参见 [Dialog Slots](/components/dialog#slots)。
 
   </RSlot>
 
@@ -151,7 +151,7 @@ function showBottom() {
 
   <RStyle name="...">
 
-  See [Dialog Slots](/components/dialog#styles).
+  参见 [Dialog Slots](/components/dialog#styles)。
 
   </RStyle>
 

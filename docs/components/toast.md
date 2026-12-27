@@ -17,15 +17,15 @@ function add() {
 }
 </script>
 
-# Toast
+# 消息提示
 
-It is not bread. It is toast.
+显示全局消息提示。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -50,9 +50,9 @@ function toggle() {
 <RButton @click="toggle">Toggle</RButton>
 <RToast v-model:open="open">Clunk!</RToast>
 
-### Composition
+### 组合
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -88,7 +88,7 @@ function add() {
 
 <RButton @click="add">Add</RButton>
 
-## Usage
+## 用法
 
 <RUsage file="src/toast/index.vue">
 
@@ -102,7 +102,7 @@ function add() {
 
   <RProp name="...">
 
-  See [Box Props](/components/box#props).
+  参见 [Box Props](/components/box#props)。
 
   </RProp>
 

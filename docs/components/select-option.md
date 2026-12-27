@@ -1,11 +1,11 @@
-# Select Option
+# 选择选项
 
-Option item for Select.
+选择器的选项项。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -21,7 +21,7 @@ import { RSelect, RSelectOption } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/select/option.vue">
 

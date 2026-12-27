@@ -6,13 +6,13 @@ function performTimeConsumingOperation() {
 }
 </script>
 
-# Scope
+# 作用域
 
-"-scope" is used to make terms denoting an instrument used for viewing or examination.
+用于限定作用域的工具组件。
 
-## Example
+## 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -37,7 +37,7 @@ function performTimeConsumingOperation() {
   Result is: <RLink :href="`#result-${result}`">{{ result }}</RLink>
 </RScope>
 
-## Usage
+## 用法
 
 <RUsage file="src/scope/index.ts" slots>
 

@@ -9,14 +9,14 @@ function load() {
 }
 </script>
 
-# Infinite Scroll
+# 无限滚动
 
-Load more data when scrolling to the bottom of a scrollable container.
+滚动到底部时加载更多数据。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -59,7 +59,7 @@ function load() {
   </div>
 </div>
 
-## Directive
+## 指令
 
 | Attribute | Description | Type | Default |
 | --- | --- | --- | --- |

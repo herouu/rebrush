@@ -8,15 +8,15 @@ const data = [
 ]
 </script>
 
-# Table
+# 表格
 
-Tic, tac, toe.
+表格组件。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -50,9 +50,9 @@ import { RTable, RTableColumn, RText } from '@herouu/rebrush'
   </RTableColumn>
 </RTable>
 
-### Header and Footer
+### 表头与表尾
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -106,13 +106,13 @@ import { RTable, RTableColumn } from '@herouu/rebrush'
   </RTableColumn>
 </RTable>
 
-### Filled
+### 填充
 
-See [Responsive Graphics](/components/graphics#responsive).
+参见 [Responsive Graphics](/components/graphics#responsive)。
 
-### Data Driven
+### 数据驱动
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -150,9 +150,9 @@ const data = [
   </RTableColumn>
 </RTable>
 
-### HTML Content
+### HTML 内容
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -202,7 +202,7 @@ import { RBox, RTable } from '@herouu/rebrush'
   </template>
 </RTable>
 
-## Usage
+## 用法
 
 <RUsage file="src/table/index.vue">
 

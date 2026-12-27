@@ -7,15 +7,15 @@ let poem = ref('Because I could not stop for Death,\nHe kindly stopped for me;\n
 let email = ref('java.lang.NullPointerException')
 </script>
 
-# Input
+# 输入框
 
-It was never the leader of Russia.
+输入框组件。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -31,9 +31,9 @@ import { RInput } from '@herouu/rebrush'
 
 <RInput placeholder="Where is the quick fox?" />
 
-### Multiline
+### 多行
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -52,9 +52,9 @@ let poem = ref('Because I could not stop for Death,\nHe kindly stopped for me;\n
 
 <RInput v-model="poem" :lines="5" />
 
-### Number
+### 数字
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -77,9 +77,9 @@ let number = ref(5)
   <RInput v-model.number="number" :style="{ 'margin-inline-start': `${number}em` }" />
 </RSpace>
 
-### Disabled
+### 禁用
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -102,9 +102,9 @@ import { RInput, RSpace } from '@herouu/rebrush'
   <RInput model-value="You may not remove or alter the substance of any license notices contained within the Source Code Form of the Covered Software" disabled />
 </RSpace>
 
-### Types
+### 类型
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -129,7 +129,7 @@ let email = ref('java.lang.NullPointerException')
   <RInput v-model="email" type="email" />
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/input/index.vue">
 

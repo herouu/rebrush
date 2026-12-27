@@ -9,14 +9,14 @@ const options = Array.from({ length: 1000 }, (_, index) => ({
 }))
 </script>
 
-# Virtualized Select
+# 虚拟化选择器
 
-A select component that virtualizes long option lists.
+支持虚拟滚动的选择器，适合大量选项。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -53,7 +53,7 @@ const options = Array.from({ length: 1000 }, (_, index) => ({
 
 <p>Selected value: {{ value }}</p>
 
-## Usage
+## 用法
 
 <RUsage file="src/select-v2/index.vue">
 

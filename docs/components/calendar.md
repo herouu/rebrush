@@ -1,11 +1,11 @@
-# Calendar
+# 日历
 
-Display dates in a calendar grid.
+以日历网格展示日期。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -19,7 +19,7 @@ import { RCalendar } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/calendar/index.vue">
 

@@ -1,11 +1,11 @@
-# Cascader
+# 级联选择器
 
-Cascader selection for hierarchical data.
+用于层级数据的级联选择。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -19,7 +19,7 @@ import { RCascader } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/cascader/index.vue">
 

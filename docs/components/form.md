@@ -7,13 +7,13 @@ let labelInline = ref(false)
 let required = ref(true)
 </script>
 
-# Form
+# 表单
 
-Power takes many forms.
+表单组件，支持校验与布局。
 
-## Example
+## 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -77,7 +77,7 @@ let labelInline = ref(false)
   </RFormItem>
 </RForm>
 
-## Usage
+## 用法
 
 <RUsage file="src/form/index.vue">
 
@@ -101,7 +101,7 @@ let labelInline = ref(false)
 
   <RStyle name="...">
 
-  See [Space Styles](/components/space#styles).
+  参见 [Space Styles](/components/space#styles)。
 
   </RStyle>
 

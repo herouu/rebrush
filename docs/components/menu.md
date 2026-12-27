@@ -1,11 +1,11 @@
-# Menu
+# 菜单
 
-Navigation menu for pages.
+页面导航菜单。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -26,7 +26,7 @@ import { RMenu, RMenuItem, RMenuItemGroup, RSubMenu } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/menu/index.vue">
 

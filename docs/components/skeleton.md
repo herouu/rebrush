@@ -1,11 +1,11 @@
-# Skeleton
+# 骨架屏
 
-Placeholder for loading content.
+加载内容的占位骨架屏。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -23,7 +23,7 @@ import { RSkeleton, RSkeletonItem } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/skeleton/index.vue">
 

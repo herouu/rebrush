@@ -6,15 +6,15 @@ import { ref } from 'vue'
 let rate = ref(3)
 </script>
 
-# Rate
+# 评分
 
-Only God can judge me.
+评分组件。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -33,9 +33,9 @@ let rate = ref(3)
 
 <RRate v-model="rate" />
 
-### Shape
+### 形状
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -52,7 +52,7 @@ import { Heart } from 'lucide'
 
 <RRate :shape="Heart" />
 
-## Usage
+## 用法
 
 <RUsage file="src/rate/index.vue">
 

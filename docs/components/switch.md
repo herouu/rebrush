@@ -2,13 +2,13 @@
 import { RSwitch } from '@herouu/rebrush'
 </script>
 
-# Switch
+# 开关
 
-Everybody 1-2-Switch!
+开关组件。
 
-## Example
+## 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -24,7 +24,7 @@ import { RSwitch } from '@herouu/rebrush'
 
 <RSwitch>Airplane Mode</RSwitch>
 
-## Usage
+## 用法
 
 <RUsage file="src/switch/index.vue">
 
@@ -38,7 +38,7 @@ import { RSwitch } from '@herouu/rebrush'
 
   <RProp name="...">
 
-  See [Space Props](/components/space#props).
+  参见 [Space Props](/components/space#props)。
 
   Unlike Space, the default value of Switch's `tag` is `label`.
 
@@ -50,7 +50,7 @@ import { RSwitch } from '@herouu/rebrush'
 
   <RStyle name="...">
 
-  See [Space Styles](/components/space#styles).
+  参见 [Space Styles](/components/space#styles)。
 
   </RStyle>
 

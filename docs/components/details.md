@@ -9,13 +9,13 @@ function toggle() {
 }
 </script>
 
-# Details
+# 详情折叠
 
-The devil is in the details.
+可展开或收起查看详细内容。
 
-## Example
+## 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -52,7 +52,7 @@ function toggle() {
   <RText>Look! The door is {{ open ? 'open' : 'closed' }}.</RText>
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/details/index.vue">
 

@@ -13,14 +13,14 @@ const data = Array.from({ length: 1000 }, (_, index) => ({
 }))
 </script>
 
-# Virtualized Table
+# 虚拟化表格
 
-A table component that virtualizes rows for large datasets.
+支持虚拟滚动的表格，适合大数据集。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -61,7 +61,7 @@ const data = Array.from({ length: 1000 }, (_, index) => ({
   :header-height="36"
 />
 
-## Usage
+## 用法
 
 <RUsage file="src/table-v2/index.vue">
 

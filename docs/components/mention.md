@@ -1,11 +1,11 @@
-# Mention
+# 提及
 
-Mention input for selecting from suggestions.
+提及输入框，用于从建议中选择。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -22,7 +22,7 @@ const content = ref('')
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/mention/index.vue">
 

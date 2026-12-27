@@ -7,9 +7,9 @@ import { ref } from 'vue'
 let name = ref('Pencil')
 </script>
 
-# Icon
+# 图标
 
-No Picture, No Truth.
+图标组件，推荐使用 Lucide Icons。
 
 ::: tip
 
@@ -17,11 +17,11 @@ Rebrush recommends using (and redraws) [Lucide Icons](https://lucide.dev/).
 
 :::
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -56,11 +56,11 @@ import { CaseSensitive, Regex, WholeWord } from 'lucide'
   </RSpace>
 </RSpace>
 
-### Color and Size
+### 颜色与尺寸
 
-See [Text](/components/text).
+参见 [Text](/components/text)。
 
-## Usage
+## 用法
 
 <RSpace align="center">
   <RInput v-model="name" />
@@ -81,7 +81,7 @@ View all available icons [here](https://lucide.dev/icons/).
 
   <RProp name="...">
 
-  See [Text Props](/components/text#props).
+  参见 [Text Props](/components/text#props)。
 
   </RProp>
 
@@ -91,7 +91,7 @@ View all available icons [here](https://lucide.dev/icons/).
 
   <RStyle name="...">
 
-  See [Text Styles](/components/text#styles).
+  参见 [Text Styles](/components/text#styles)。
 
   </RStyle>
 

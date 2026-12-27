@@ -1,11 +1,11 @@
-# Input Tag
+# 标签输入框
 
-Input tags for adding multiple values.
+用于输入多个值的标签输入框。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -22,7 +22,7 @@ const tags = ref<string[]>([])
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/input-tag/index.vue">
 

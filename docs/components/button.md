@@ -2,15 +2,15 @@
 import { RButton, RSpace } from '@herouu/rebrush'
 </script>
 
-# Button
+# 按钮
 
-My first name is Belly.
+按钮组件，用于触发操作。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -34,11 +34,11 @@ import { RButton, RSpace } from '@herouu/rebrush'
   <RButton color="error" filled>Eat the Mushroom</RButton>
 </RSpace>
 
-See also [Box](/components/box#example).
+?? [Box](/components/box#example).
 
-### State
+### 状态
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -62,9 +62,9 @@ import { RButton, RSpace } from '@herouu/rebrush'
   <RButton color="warning" loading>Give up domination</RButton>
 </RSpace>
 
-### Block
+### 块级
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -86,9 +86,9 @@ import { RButton, RSpace } from '@herouu/rebrush'
   <RButton color="error" block>Log out of Chaos</RButton>
 </RSpace>
 
-### Tag
+### 标签
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -112,9 +112,9 @@ import { RButton, RSpace } from '@herouu/rebrush'
 
 ### 3D
 
-See [Keyboard Tag](/components/keyboard#tag).
+参见 [Keyboard Tag](/components/keyboard#tag)。
 
-## Usage
+## 用法
 
 <RUsage file="src/button/index.vue">
 
@@ -128,7 +128,7 @@ See [Keyboard Tag](/components/keyboard#tag).
 
   <RProp name="...">
 
-  See [Box Props](/components/box#props).
+  参见 [Box Props](/components/box#props)。
 
   </RProp>
 

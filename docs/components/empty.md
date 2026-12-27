@@ -1,11 +1,11 @@
-# Empty
+# 空状态
 
-Placeholder for empty states.
+空状态占位展示。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -23,7 +23,7 @@ import { RButton, REmpty } from '@herouu/rebrush'
 
 <REmpty description="Nothing here yet" />
 
-## Usage
+## 用法
 
 <RUsage file="src/empty/index.vue">
 

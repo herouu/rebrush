@@ -2,15 +2,15 @@
 import { RCheckbox, RSelect, RSpace } from '@herouu/rebrush'
 </script>
 
-# Select
+# 选择器
 
-We never choose anything at all. Things happen. Or not.
+选择器组件。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -36,9 +36,9 @@ import { RCheckbox, RSelect } from '@herouu/rebrush'
   <RCheckbox value="canary" />
 </RSelect>
 
-### Multiple
+### 多选
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -64,9 +64,9 @@ import { RCheckbox, RSelect } from '@herouu/rebrush'
   <RCheckbox value="Left Leg" />
 </RSelect>
 
-### State
+### 状态
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -92,9 +92,9 @@ import { RCheckbox, RSelect, RSpace } from '@herouu/rebrush'
   <RSelect loading placeholder="Arsenal" />
 </RSpace>
 
-### Clearable
+### 可清除
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -120,11 +120,11 @@ import { RCheckbox, RSelect } from '@herouu/rebrush'
   <RCheckbox value="Winter" />
 </RSelect>
 
-### Tree
+### 树形
 
-See [Checkbox Tree](/components/checkbox#tree).
+参见 [Checkbox Tree](/components/checkbox#tree)。
 
-## Usage
+## 用法
 
 <RUsage file="src/select/index.vue">
 

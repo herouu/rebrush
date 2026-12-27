@@ -1,11 +1,11 @@
-# Tag
+# 标签
 
-Small label for marking and categorization.
+用于标记和分类的小标签。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -33,7 +33,7 @@ import { RSpace, RTag } from '@herouu/rebrush'
   <RTag color="error">Error</RTag>
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/tag/index.vue">
 

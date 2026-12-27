@@ -2,13 +2,13 @@
 import { RLoading, RText } from '@herouu/rebrush'
 </script>
 
-# Loading
+# 加载
 
-Just a moment...
+加载状态提示。
 
-## Example
+## 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -30,7 +30,7 @@ import { RLoading, RText } from '@herouu/rebrush'
   Don't turn off your computer
 </RText>
 
-## Usage
+## 用法
 
 <RUsage file="src/loading/index.vue" props>
 
@@ -44,7 +44,7 @@ import { RLoading, RText } from '@herouu/rebrush'
 
   <RProp name="...">
 
-  See [Space Props](/components/space#props).
+  参见 [Space Props](/components/space#props)。
 
   </RProp>
 

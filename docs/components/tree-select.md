@@ -1,11 +1,11 @@
-# Tree Select
+# 树形选择器
 
-Select a value from tree data.
+从树形数据中选择值。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -19,7 +19,7 @@ import { RTreeSelect } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/tree-select/index.vue">
 

@@ -1,11 +1,11 @@
-# Breadcrumb
+# 面包屑
 
-Displays the current page location within a hierarchy.
+显示当前页面在层级结构中的位置。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -29,7 +29,7 @@ import { RBreadcrumb, RBreadcrumbItem } from '@herouu/rebrush'
   <RBreadcrumbItem>Breadcrumb</RBreadcrumbItem>
 </RBreadcrumb>
 
-## Usage
+## 用法
 
 <RUsage file="src/breadcrumb/index.vue">
 

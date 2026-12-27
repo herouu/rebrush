@@ -7,15 +7,15 @@ const startTime = ref('')
 const endTime = ref('')
 </script>
 
-# Time Select
+# 时间选择
 
-Use Time Select for fixed time options.
+用于固定时间选项的选择。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -46,9 +46,9 @@ const value = ref('')
   placeholder="Select time"
 />
 
-### Time Range
+### 时间范围
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -102,7 +102,7 @@ const endTime = ref('')
   />
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/time-select/index.vue">
 

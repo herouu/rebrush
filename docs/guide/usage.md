@@ -1,16 +1,16 @@
-# Usage
+# 使用
 
-Rebrush supports Vue 3.
+Rebrush 支持 Vue 3。
 
 ::: tip
 
-The examples here assume you are using a bundler such as [Vite](https://vitejs.dev/) or [Rspack](https://www.rspack.dev/), etc.
+以下示例假设你正在使用 [Vite](https://vitejs.dev/) 或 [Rspack](https://www.rspack.dev/) 等打包工具。
 
 :::
 
-## Import On Demand
+## 按需导入
 
-Rebrush supports tree-shaking. Components that are never imported will be ignored by the bundler.
+Rebrush 支持 tree-shaking，未被导入的组件会被打包工具忽略。
 
 ```vue
 <script lang="ts" setup>
@@ -22,15 +22,15 @@ import { RButton } from '@herouu/rebrush'
 </template>
 ```
 
-Stylesheets do not currently support importing on demand. You may need to import it where appropriate.
+样式表目前暂不支持按需导入，请在合适的位置统一引入。
 
 ```js
 import '@herouu/rebrush/dist/style.css'
 ```
 
-## Install Globally
+## 全局安装
 
-You can also install all components in the app, but doing so may result in unwanted components in the build.
+你也可以在应用中全局安装所有组件，但这可能会把不需要的组件也打包进构建产物。
 
 ```js
 import '@herouu/rebrush/dist/style.css'

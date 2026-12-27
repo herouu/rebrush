@@ -1,11 +1,11 @@
-# Radio Button
+# 单选按钮
 
-Radio styled as a button.
+按钮样式的单选框。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -19,7 +19,7 @@ import { RRadioButton } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/radio/radio-button.vue">
 

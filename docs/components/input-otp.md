@@ -6,15 +6,15 @@ const otp = ref('')
 const masked = ref('123')
 </script>
 
-# Input OTP
+# 一次性密码输入框
 
-Used to enter a one-time password (OTP).
+用于输入一次性密码（OTP）。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -35,9 +35,9 @@ const otp = ref('')
 
 <p>Value: {{ otp }}</p>
 
-### Separator, Mask and Size
+### 分隔符、掩码与尺寸
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -64,7 +64,7 @@ const masked = ref('123')
   <RInputOtp :length="8" size="large" type="underlined" readonly />
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/input-otp/index.vue">
 

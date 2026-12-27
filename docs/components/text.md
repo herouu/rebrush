@@ -2,15 +2,15 @@
 import { RSpace, RText } from '@herouu/rebrush'
 </script>
 
-# Text
+# 文本
 
-The secret of being boring is to say everything.
+文本组件。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -42,9 +42,9 @@ import { RSpace, RText } from '@herouu/rebrush'
   <RText color="comment">Comment</RText>
 </RSpace>
 
-### Size
+### 尺寸
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -68,9 +68,9 @@ import { RSpace, RText } from '@herouu/rebrush'
   <RText size="large">Large</RText>
 </RSpace>
 
-### Tag
+### 标签
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -92,7 +92,7 @@ import { RSpace, RText } from '@herouu/rebrush'
   <RText tag="del">Who really cares?</RText>
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/text/index.vue">
 

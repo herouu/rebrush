@@ -2,15 +2,15 @@
 import { RLink, RSpace } from '@herouu/rebrush'
 </script>
 
-# Link
+# 链接
 
-The blood moon rises once again. Please be careful, Link...
+链接组件。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -30,13 +30,13 @@ import { RLink, RSpace } from '@herouu/rebrush'
   <RLink>This way, sir.</RLink>
 </RSpace>
 
-### Color and Size
+### 颜色与尺寸
 
-See [Text](/components/text).
+参见 [Text](/components/text)。
 
-### With `href` attribute
+### 带 `href` 属性
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -58,9 +58,9 @@ import { RLink, RSpace } from '@herouu/rebrush'
   <RLink color="error" href="https://en.wikipedia.org/wiki/Nuclear_weapon">End</RLink>
 </RSpace>
 
-### As Button
+### 按钮样式
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -82,9 +82,9 @@ import { RLink, RSpace } from '@herouu/rebrush'
   <RLink tag="button" color="error">Cancel confirming</RLink>
 </RSpace>
 
-See also [Button](/components/button#tag).
+?? [Button](/components/button#tag).
 
-## Usage
+## 用法
 
 <RUsage file="src/link/index.vue">
 
@@ -98,7 +98,7 @@ See also [Button](/components/button#tag).
 
   <RProp name="...">
 
-  See [Text Props](/components/text#props).
+  参见 [Text Props](/components/text#props)。
 
   </RProp>
 
@@ -108,7 +108,7 @@ See also [Button](/components/button#tag).
 
   <RStyle name="...">
 
-  See [Text Styles](/components/text#styles).
+  参见 [Text Styles](/components/text#styles)。
 
   </RStyle>
 

@@ -2,15 +2,15 @@
 import { RButton, RSpace, RText } from '@herouu/rebrush'
 </script>
 
-# Space
+# 间距
 
-We need to keep our distance.
+设置子元素之间的间距。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -34,9 +34,9 @@ import { RButton, RSpace } from '@herouu/rebrush'
   <RButton color="warning">Single loop of Never Gonna Give You Up</RButton>
 </RSpace>
 
-### Direction
+### 方向
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -68,9 +68,9 @@ import { RButton, RSpace } from '@herouu/rebrush'
   <RButton>Saturn</RButton>
 </RSpace>
 
-### From Center
+### 从中心
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -94,9 +94,9 @@ import { RButton, RSpace } from '@herouu/rebrush'
   <RButton>Patrick</RButton>
 </RSpace>
 
-### Size
+### 尺寸
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -138,7 +138,7 @@ import { RSpace, RText } from '@herouu/rebrush'
   </RSpace>
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/space/index.vue">
 

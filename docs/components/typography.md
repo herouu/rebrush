@@ -2,15 +2,15 @@
 import { RSpace, RText } from '@herouu/rebrush'
 </script>
 
-# Typography
+# 排版
 
-Typography presets for titles, paragraphs and inline text. `RText` covers the `el-text` API and can render any HTML tag through the `tag` prop.
+标题、段落和行内文本的排版预设。RText 覆盖 el-text API，并可通过 tag 属性渲染任意 HTML 标签。
 
-## Example
+## 示例
 
-### Titles and Paragraphs
+### 标题与段落
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -38,9 +38,9 @@ import { RSpace, RText } from '@herouu/rebrush'
   <RText tag="p" block size="small" color="comment">Supplementary text</RText>
 </RSpace>
 
-### Truncation
+### 截断
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -68,7 +68,7 @@ import { RText } from '@herouu/rebrush'
   </RText>
 </div>
 
-## Usage
+## 用法
 
 <RUsage file="src/text/index.vue">
 

@@ -2,15 +2,15 @@
 import { RTabItem, RTabs } from '@herouu/rebrush'
 </script>
 
-# Tabs
+# 标签页
 
-My brain has too many tabs open.
+标签页组件。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -34,9 +34,9 @@ import { RTabItem, RTabs } from '@herouu/rebrush'
   <RTabItem value="meta">Meta is a prefix meaning "more comprehensive" or "transcending".</RTabItem>
 </RTabs>
 
-### Anchor Side
+### 锚点侧边
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -64,7 +64,7 @@ import { RTabItem, RTabs } from '@herouu/rebrush'
   <RTabItem value="diagram" />
 </RTabs>
 
-## Usage
+## 用法
 
 <RUsage file="src/tabs/index.vue">
 
@@ -78,7 +78,7 @@ import { RTabItem, RTabs } from '@herouu/rebrush'
 
   <RProp name="...">
 
-  See [Space Props](/components/space#props).
+  参见 [Space Props](/components/space#props)。
 
   </RProp>
 

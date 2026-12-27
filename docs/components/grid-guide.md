@@ -2,13 +2,13 @@
 import { RGridGuide } from '@herouu/rebrush'
 </script>
 
-# Grid Guide
+# 辅助线
 
-Guide lines are always straight.
+展示辅助网格线。
 
-## Example
+## 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -28,7 +28,7 @@ import { RGridGuide } from '@herouu/rebrush'
   <RGridGuide />
 </section>
 
-## Usage
+## 用法
 
 <RUsage file="src/grid-guide/index.vue">
 

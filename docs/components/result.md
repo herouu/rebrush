@@ -1,11 +1,11 @@
-# Result
+# 结果
 
-Used to give feedback on the result of an operation.
+用于反馈操作结果。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -25,7 +25,7 @@ import { RButton, RResult } from '@herouu/rebrush'
 
 <RResult icon="success" title="Success" sub-title="Your request has been processed." />
 
-## Usage
+## 用法
 
 <RUsage file="src/result/index.vue">
 

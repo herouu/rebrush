@@ -14,13 +14,13 @@ function select(value: File) {
 }
 </script>
 
-# Upload
+# 上传
 
-Upload your days, download your life.
+上传文件组件。
 
-## Example
+## 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -54,7 +54,7 @@ function select(value: File) {
   <RText>It's {{ file ? file.name : 'nothing' }}.</RText>
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/upload/index.vue">
 

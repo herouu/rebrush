@@ -1,11 +1,11 @@
-# Timeline
+# 时间线
 
-Display a series of events.
+展示一系列事件。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -22,7 +22,7 @@ import { RTimeline, RTimelineItem } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/timeline/index.vue">
 

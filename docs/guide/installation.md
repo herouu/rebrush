@@ -1,4 +1,4 @@
-# Installation
+# 安装
 
 ## NPM
 
@@ -6,9 +6,9 @@
 npm i @herouu/rebrush
 ```
 
-## Using from CDN
+## 通过 CDN 使用
 
-You can use Rebrush directly from a CDN via HTML tags:
+你可以通过 HTML 标签直接从 CDN 使用 Rebrush：
 
 ```html
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@herouu/rebrush/dist/style.css">

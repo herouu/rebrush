@@ -2,15 +2,15 @@
 import { RCard, RSpace } from '@herouu/rebrush'
 </script>
 
-# Card
+# 卡片
 
-Sawatdee Card!
+卡片容器，用于分组展示内容。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -38,9 +38,9 @@ import { RCard } from '@herouu/rebrush'
   Bowing, in homesickness I’m drowned.
 </RCard>
 
-### Alert
+### 警告提示
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -66,7 +66,7 @@ import { RCard, RSpace } from '@herouu/rebrush'
   <RCard color="error" size="large">You threw tantrums on me!</RCard>
 </RSpace>
 
-## Usage
+## 用法
 
 <RUsage file="src/card/index.vue">
 
@@ -80,7 +80,7 @@ import { RCard, RSpace } from '@herouu/rebrush'
 
   <RProp name="...">
 
-  See [Space Props](/components/space#props).
+  参见 [Space Props](/components/space#props)。
 
   Unlike Space, the default value of Card's `tag` is `article`.
 
@@ -92,13 +92,13 @@ import { RCard, RSpace } from '@herouu/rebrush'
 
   <RStyle name="...">
 
-  See [Box Styles](/components/box#styles).
+  参见 [Box Styles](/components/box#styles)。
 
   </RStyle>
 
   <RStyle name="...">
 
-  See [Space Styles](/components/space#styles).
+  参见 [Space Styles](/components/space#styles)。
 
   </RStyle>
 

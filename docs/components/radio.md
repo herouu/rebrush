@@ -1,11 +1,11 @@
-# Radio
+# 单选框
 
-Single selection among multiple options.
+在多个选项中进行单选。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -28,7 +28,7 @@ const picked = ref('apple')
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/radio/index.vue">
 

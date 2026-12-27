@@ -1,11 +1,11 @@
-# Col
+# 列
 
-Column component for grid layout.
+栅格布局中的列组件。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -22,7 +22,7 @@ import { RCol, RRow } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/col/index.vue">
 

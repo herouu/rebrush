@@ -1,11 +1,11 @@
-# Config Provider
+# 全局配置
 
-Provide global configuration to components.
+为组件提供全局配置。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -21,7 +21,7 @@ import { RButton, RConfigProvider } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/config-provider/index.vue">
 

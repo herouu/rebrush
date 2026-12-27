@@ -2,15 +2,15 @@
 import { RKeyboard } from '@herouu/rebrush'
 </script>
 
-# Keyboard
+# 键盘按键
 
-Keyboard not found, Press F1 to continue.
+以键盘按键样式展示按键。
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -26,9 +26,9 @@ import { RKeyboard } from '@herouu/rebrush'
 
 <RKeyboard>Context</RKeyboard>, not <RKeyboard>⌃</RKeyboard>.
 
-### Tag
+### 标签
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -44,7 +44,7 @@ import { RKeyboard } from '@herouu/rebrush'
 
 <RKeyboard tag="button" color="error" size="medium">I want a Coke!</RKeyboard>
 
-## Usage
+## 用法
 
 <RUsage file="src/keyboard/index.vue">
 

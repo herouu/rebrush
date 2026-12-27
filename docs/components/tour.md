@@ -1,11 +1,11 @@
-# Tour
+# 漫游式引导
 
-Guide users through a product.
+引导用户逐步了解产品功能。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -21,7 +21,7 @@ import { RTour, RTourStep } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/tour/index.vue">
 

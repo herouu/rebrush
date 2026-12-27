@@ -1,11 +1,11 @@
-# Dropdown
+# 下拉菜单
 
-Display a dropdown menu.
+显示下拉菜单。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -28,7 +28,7 @@ import { RButton, RDropdown, RDropdownItem, RDropdownMenu } from '@herouu/rebrus
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/dropdown/index.vue">
 

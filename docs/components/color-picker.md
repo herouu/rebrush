@@ -5,13 +5,13 @@ import { ref } from 'vue'
 let color = ref('')
 </script>
 
-# Color Picker
+# 颜色选择器
 
-The orange, yellow and green seem one colour, which descends pretty uniformly from an intense to a rare yellow, making what I should call different shades of yellow.
+用于选择颜色值。
 
-## Example
+## 示例
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -30,7 +30,7 @@ let color = ref('')
 
 <RColorPicker v-model="color" />
 
-## Usage
+## 用法
 
 <RUsage file="src/color-picker/index.vue">
 
@@ -44,7 +44,7 @@ let color = ref('')
 
   <RProp name="...">
 
-  See [Box Props](/components/box#props).
+  参见 [Box Props](/components/box#props)。
 
   </RProp>
 

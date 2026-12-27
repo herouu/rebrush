@@ -1,11 +1,11 @@
-# Backtop
+# 回到顶部
 
-A button to quickly return to the top.
+用于快速返回页面顶部的按钮。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -19,9 +19,9 @@ import { RBacktop } from '@herouu/rebrush'
 
 </RDetails>
 
-Scroll down the page to see it (when used in a scrollable context).
+向下滚动页面查看效果 (when used in a scrollable context).
 
-## Usage
+## 用法
 
 <RUsage file="src/backtop/index.vue">
 

@@ -65,9 +65,9 @@ function drawAnimation() {
 }
 </script>
 
-# Graphics
+# 图形
 
-Seeing is believing.
+基于 Rough.js 的图形绘制能力。
 
 ::: warning
 
@@ -75,11 +75,11 @@ In general, `RGraphics` components are only used inside the component library.
 
 :::
 
-## Example
+## 示例
 
-### Basic
+### 基础用法
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -104,15 +104,15 @@ function draw(rc: RoughSVG, svg: SVGSVGElement) {
 
 <RGraphics :responsive="false" width="100" height="100" @draw="drawHeart" />
 
-### Text Glyphs
+### 文本字符
 
 ::: info
 
-You need to install [`opentype.js`](https://www.npmjs.com/package/opentype.js) yourself.
+你需要自行安装 [`opentype.js`](https://www.npmjs.com/package/opentype.js)。
 
 :::
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -157,9 +157,9 @@ function drawGlyphs(rc: RoughSVG, svg: SVGSVGElement) {
   <RGraphics :responsive="false" width="250" height="70" @draw="drawGlyphs" />
 </RSpace>
 
-### Responsive
+### 响应式
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -205,9 +205,9 @@ function draw(rc: RoughSVG, svg: SVGSVGElement) {
   </RTableColumn>
 </RTable>
 
-### Configuration
+### 配置
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -236,11 +236,11 @@ useGraphicsConfig({
 
 <GraphicsConfigExample />
 
-You can find the selector IDs which you can use in the documentation of each component.
+??? find the selector IDs which you can use in the documentation of each component.
 
-### Animation
+### 动画
 
-::: details Show Code
+::: details 查看代码
 
 ```vue
 <script lang="ts" setup>
@@ -262,7 +262,7 @@ function drawAnimation() {
 
 <RButton filled @draw="drawAnimation">2,000 years later</RButton>
 
-## Usage
+## 用法
 
 <RUsage file="src/graphics/index.vue">
 

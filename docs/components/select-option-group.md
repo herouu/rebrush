@@ -1,11 +1,11 @@
-# Select Option Group
+# 选择选项组
 
-Group options inside Select.
+对选择器选项进行分组。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -23,7 +23,7 @@ import { RSelect, RSelectOption, RSelectOptionGroup } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/select/option-group.vue">
 

@@ -5,14 +5,14 @@ import { ref } from 'vue'
 const value = ref<Date>()
 </script>
 
-# Date Picker Panel
+# 日期选择面板
 
-`DatePickerPanel` is the core panel of the date picker. It can be used standalone to build custom date pickers.
+日期选择器的核心面板，可用于构建自定义日期选择器。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -33,7 +33,7 @@ const value = ref()
 
 <p>Current value: {{ value }}</p>
 
-## Usage
+## 用法
 
 <RUsage file="src/date-picker-panel/index.vue">
 

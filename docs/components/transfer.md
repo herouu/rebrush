@@ -1,11 +1,11 @@
-# Transfer
+# 穿梭框
 
-Move items between two panels.
+在两个面板之间移动项目。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -19,7 +19,7 @@ import { RTransfer } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/transfer/index.vue">
 

@@ -1,11 +1,11 @@
-# Pagination
+# 分页
 
-Divide data into pages.
+将数据划分为多页展示。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -19,7 +19,7 @@ import { RPagination } from '@herouu/rebrush'
 
 </RDetails>
 
-## Usage
+## 用法
 
 <RUsage file="src/pagination/index.vue">
 

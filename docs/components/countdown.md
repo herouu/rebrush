@@ -5,14 +5,14 @@ const deadline = Date.now() + 1000 * 60 * 60
 const days = Date.now() + 1000 * 60 * 60 * 24 * 2
 </script>
 
-# Countdown
+# 倒计时
 
-Display a countdown to a target time. The component is documented together with [Statistic](/components/statistic) in Element Plus.
+显示到目标时间的倒计时。
 
-## Example
+## 示例
 
 <RDetails>
-  <template #summary>Show Code</template>
+  <template #summary>查看代码</template>
 
 ```vue
 <script lang="ts" setup>
@@ -33,7 +33,7 @@ const days = Date.now() + 1000 * 60 * 60 * 24 * 2
 <RCountdown title="Start to grab" :value="deadline" />
 <RCountdown title="Remaining time" format="DD [days] HH:mm:ss" :value="days" />
 
-## Usage
+## 用法
 
 <RUsage file="src/countdown/index.vue">
 
