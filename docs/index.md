@@ -29,4 +29,6 @@ features:
     details: Expressive sketch strokes for playful interfaces, with clean themes that swap the drawing layer for crisp modern surfaces.
   - title: TypeScript Ready
     details: Typed props, events and composables with full type declarations out of the box.
+  - title: AI Friendly
+    details: Machine-readable llms.txt, full API reference and component manifest plus stable data-r-* hooks for AI agents.
 ---

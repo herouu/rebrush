@@ -1,6 +1,6 @@
 import DefaultTheme from 'vitepress/theme'
 import { h } from 'vue'
-import { RConfirmProvider, RToastProvider, useTheme } from '../../../src'
+import { installRebrushMetadata, RConfirmProvider, RToastProvider, useTheme } from '../../../src'
 import HomeShowcase from '../components/HomeShowcase.vue'
 import REvent from '../components/REvent.vue'
 import REventsTable from '../components/REventsTable.vue'
@@ -29,6 +29,7 @@ export default {
   },
   enhanceApp({ app }) {
     useTheme()
+    installRebrushMetadata(app)
     app.use(markdownPlugin)
     app.component('RUsage', RUsage)
     app.component('RProp', RProp)

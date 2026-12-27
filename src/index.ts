@@ -1,4 +1,5 @@
 export { default } from './all'
+export { installRebrushMetadata, REBRUSH_COMPONENT_ATTRIBUTE } from './ai'
 export * from './components'
 export * from './composables'
 export * from './directives'

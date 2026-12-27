@@ -36,7 +36,7 @@ const {
   header?: boolean,
   /**
    * Row keys or data.
-   * See [List Rendering]{@link https://rebrush.vercel.app/guide/specs#list-rendering}.
+   * See [List Rendering]{@link https://herouu.dpdns.org/rebrush/guide/specs#list-rendering}.
    */
   rows?: RValueOrKey[],
 }>()

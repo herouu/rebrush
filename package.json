@@ -36,8 +36,20 @@
   "keywords": [
     "component",
     "rough",
-    "vue"
+    "vue",
+    "ai",
+    "llm",
+    "llms-txt"
   ],
+  "ai": {
+    "llms": "https://herouu.dpdns.org/rebrush/llms.txt",
+    "llmsFull": "https://herouu.dpdns.org/rebrush/llms-full.txt",
+    "manifest": "https://herouu.dpdns.org/rebrush/components.json",
+    "localManifest": "dist/ai.json",
+    "localLlms": "dist/llms.txt",
+    "localLlmsFull": "dist/llms-full.txt",
+    "guide": "https://herouu.dpdns.org/rebrush/guide/ai"
+  },
   "author": "Rebrush contributors",
   "license": "MIT",
   "bugs": {

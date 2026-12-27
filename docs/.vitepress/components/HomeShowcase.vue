@@ -1,5 +1,6 @@
 <script lang="ts" setup>
 import { RButton, RInput, RSpace, RTag, RThemeProvider } from '../../../src'
+import { withBase } from 'vitepress'
 
 interface ThemePreview {
   name: string,
@@ -101,10 +102,10 @@ const themes: ThemePreview[] = [
     </div>
 
     <div class="home-showcase__footer">
-      <RButton tag="a" href="/guide/theme" color="primary" filled round>
+      <RButton tag="a" :href="withBase('/guide/theme')" color="primary" filled round>
         Explore themes
       </RButton>
-      <RButton tag="a" href="/components/theme-provider" round>
+      <RButton tag="a" :href="withBase('/components/theme-provider')" round>
         Theme Provider
       </RButton>
     </div>

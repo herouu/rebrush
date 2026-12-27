@@ -3,9 +3,34 @@ import vue from '@vitejs/plugin-vue'
 import fastglob from 'fast-glob'
 import { defineConfig } from 'vite'
 import dts from 'vite-plugin-dts'
+import { generateAiArtifacts } from './docs/.vitepress/ai'
 
 function stripExtension(file: string) {
   return file.slice(0, -path.extname(file).length)
+}
+
+function rebrushAiArtifacts() {
+  return {
+    name: 'rebrush-ai-artifacts',
+    async generateBundle() {
+      const artifacts = await generateAiArtifacts()
+      this.emitFile({
+        type: 'asset',
+        fileName: 'ai.json',
+        source: artifacts.componentsJson,
+      })
+      this.emitFile({
+        type: 'asset',
+        fileName: 'llms.txt',
+        source: artifacts.llms,
+      })
+      this.emitFile({
+        type: 'asset',
+        fileName: 'llms-full.txt',
+        source: artifacts.llmsFull,
+      })
+    },
+  }
 }
 
 export default defineConfig(async () => ({
@@ -39,5 +64,6 @@ export default defineConfig(async () => ({
       cleanVueFileName: true,
       staticImport: true,
     }),
+    rebrushAiArtifacts(),
   ],
 }))

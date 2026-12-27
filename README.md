@@ -28,7 +28,18 @@ Or from a CDN like [jsdelivr](https://www.jsdelivr.com/) via HTML.
 
 ## Documentation
 
-You can find the documentation [on the website](https://rebrush.vercel.app).
+You can find the documentation [on the website](https://herouu.dpdns.org/rebrush).
+
+The docs site is deployed as a sub-path at `/rebrush/` by default. Set `REBRUSH_BASE=/` to build for a root domain.
+
+### AI-friendly resources
+
+- [llms.txt](https://herouu.dpdns.org/rebrush/llms.txt): concise index for LLMs and coding agents
+- [llms-full.txt](https://herouu.dpdns.org/rebrush/llms-full.txt): full component API reference in plain text
+- [components.json](https://herouu.dpdns.org/rebrush/components.json): machine-readable component manifest
+- [AI guide](https://herouu.dpdns.org/rebrush/guide/ai): usage guidance for AI coding and browser agents
+
+Rebrush exposes stable DOM hooks for agents: component roots receive `data-r-component="R..."` when used with the default plugin or `installRebrushMetadata(app)`, and `RThemeProvider` exposes `data-r-theme` and `data-r-skin`.
 
 ## Acknowledgments
 
