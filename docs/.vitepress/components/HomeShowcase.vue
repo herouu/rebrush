@@ -1,11 +1,14 @@
 <script lang="ts" setup>
 import { RButton, RInput, RSpace, RTag, RThemeProvider } from '../../../src'
-import { withBase } from 'vitepress'
+import { computed } from 'vue'
+import { useData, withBase } from 'vitepress'
 
 interface ThemePreview {
   name: string,
   label: string,
+  labelZh: string,
   description: string,
+  descriptionZh: string,
   dark: boolean,
   accent: string,
 }
@@ -14,54 +17,104 @@ const themes: ThemePreview[] = [
   {
     name: 'paper',
     label: 'Paper',
+    labelZh: '纸面',
     description: 'Ruled notebook paper with warm ink and playful handwriting.',
+    descriptionZh: '带横线的笔记本纸张，暖色墨水与俏皮手写字体。',
     dark: false,
     accent: '#3b6ea5',
   },
   {
     name: 'ghibli',
     label: 'Ghibli',
+    labelZh: '吉卜力',
     description: 'Sunlit, soft countryside colors with rounded shapes.',
+    descriptionZh: '阳光感十足的柔和乡野配色，搭配圆润形状。',
     dark: false,
     accent: '#4f8fbf',
   },
   {
     name: 'cel',
     label: 'Cel',
+    labelZh: '赛璐璐',
     description: 'Bold ink outlines, flat vivid colors and hard-edged shadows.',
+    descriptionZh: '粗墨线描边、鲜明平涂色彩与硬边阴影。',
     dark: false,
     accent: '#2f6fed',
   },
   {
     name: 'metal',
     label: 'Metal',
+    labelZh: '金属',
     description: 'Brushed steel surfaces with crisp industrial highlights.',
+    descriptionZh: '拉丝钢表面与利落的工业高光。',
     dark: true,
     accent: '#8fb2d4',
   },
   {
     name: 'pencil',
     label: 'Pencil',
+    labelZh: '铅笔',
     description: 'Graphite sketching on gridded paper.',
+    descriptionZh: '方格纸上的铅笔素描质感。',
     dark: false,
     accent: '#5c6b5c',
   },
   {
     name: 'admin',
     label: 'Admin',
+    labelZh: '后台',
     description: 'Clean enterprise interface inspired by Ant Design.',
+    descriptionZh: '受 Ant Design 启发的简洁企业级界面。',
     dark: false,
     accent: '#1677ff',
   },
 ]
+
+const { lang } = useData()
+const isZh = computed(() => lang.value.toLowerCase().startsWith('zh'))
+const localePrefix = computed(() => (isZh.value ? '' : '/en'))
+
+const ui = computed(() => (isZh.value ? {
+  eyebrow: '内置主题',
+  headingLead: '一套组件库，',
+  headingHighlight: '多种风格',
+  description: '从手绘纸张到企业级后台——只需切换一个主题名，或用设计令牌组合出你自己的主题。',
+  primary: '主按钮',
+  button: '按钮',
+  tag: '标签',
+  input: '输入框',
+  round: '圆角',
+  explore: '探索主题',
+  provider: '主题提供者',
+} : {
+  eyebrow: 'Built-in themes',
+  headingLead: 'One library, ',
+  headingHighlight: 'many styles',
+  description: 'From sketchbook paper to enterprise dashboards — switch a single theme name, or compose your own with design tokens.',
+  primary: 'Primary',
+  button: 'Button',
+  tag: 'Tag',
+  input: 'Input',
+  round: 'Round',
+  explore: 'Explore themes',
+  provider: 'Theme Provider',
+}))
+
+function themeLabel(theme: ThemePreview) {
+  return isZh.value ? theme.labelZh : theme.label
+}
+
+function themeDescription(theme: ThemePreview) {
+  return isZh.value ? theme.descriptionZh : theme.description
+}
 </script>
 
 <template>
   <section class="home-showcase">
     <div class="home-showcase__heading">
-      <span class="home-showcase__eyebrow">Built-in themes</span>
-      <h2>One library, <span>many styles</span></h2>
-      <p>From sketchbook paper to enterprise dashboards — switch a single theme name, or compose your own with design tokens.</p>
+      <span class="home-showcase__eyebrow">{{ ui.eyebrow }}</span>
+      <h2>{{ ui.headingLead }}<span>{{ ui.headingHighlight }}</span></h2>
+      <p>{{ ui.description }}</p>
     </div>
 
     <div class="home-showcase__grid">
@@ -80,33 +133,33 @@ const themes: ThemePreview[] = [
             <span class="home-theme-preview__dot" />
             <span class="home-theme-preview__dot" />
             <span class="home-theme-preview__dot" />
-            <span class="home-theme-preview__name">{{ theme.label }}</span>
+            <span class="home-theme-preview__name">{{ themeLabel(theme) }}</span>
           </div>
           <div class="home-theme-preview__body">
             <RSpace align="center" wrap :gap="8">
-              <RButton filled color="primary" size="small">Primary</RButton>
-              <RButton size="small">Button</RButton>
-              <RTag color="success" size="small">Tag</RTag>
+              <RButton filled color="primary" size="small">{{ ui.primary }}</RButton>
+              <RButton size="small">{{ ui.button }}</RButton>
+              <RTag color="success" size="small">{{ ui.tag }}</RTag>
             </RSpace>
             <RSpace align="center" wrap :gap="8">
-              <RInput placeholder="Input" class="home-theme-preview__input" />
-              <RButton round size="small" color="primary">Round</RButton>
+              <RInput :placeholder="ui.input" class="home-theme-preview__input" />
+              <RButton round size="small" color="primary">{{ ui.round }}</RButton>
             </RSpace>
           </div>
         </RThemeProvider>
         <div class="home-theme-card__meta">
-          <h3>{{ theme.label }}</h3>
-          <p>{{ theme.description }}</p>
+          <h3>{{ themeLabel(theme) }}</h3>
+          <p>{{ themeDescription(theme) }}</p>
         </div>
       </article>
     </div>
 
     <div class="home-showcase__footer">
-      <RButton tag="a" :href="withBase('/guide/theme')" color="primary" filled round>
-        Explore themes
+      <RButton tag="a" :href="withBase(`${localePrefix}/guide/theme`)" color="primary" filled round>
+        {{ ui.explore }}
       </RButton>
-      <RButton tag="a" :href="withBase('/components/theme-provider')" round>
-        Theme Provider
+      <RButton tag="a" :href="withBase(`${localePrefix}/components/theme-provider`)" round>
+        {{ ui.provider }}
       </RButton>
     </div>
   </section>
