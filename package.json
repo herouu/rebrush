@@ -23,6 +23,7 @@
     "release": "release-it",
     "docs:dev": "pnpm -F docs dev",
     "docs:build": "pnpm -F docs build",
+    "docs:deploy": "npx --yes wrangler@4.148.0 deploy",
     "lint:script": "eslint --cache --fix './**/*.{cjs,js,ts,vue}'",
     "lint:style": "stylelint --ignore-path .gitignore --cache --fix ./**/*.{css,vue}",
     "lint": "pnpm run lint:script && pnpm run lint:style",

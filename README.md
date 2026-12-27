@@ -32,6 +32,16 @@ You can find the documentation [on the website](https://herouu.dpdns.org/rebrush
 
 The docs site is deployed as a sub-path at `/rebrush/` by default. Set `REBRUSH_BASE=/` to build for a root domain.
 
+### Deploy docs as an independent Cloudflare Worker
+
+`wrangler.jsonc` configures an assets-only Worker named `rebrush-docs` that serves `docs/.vitepress/dist` at `herouu.dpdns.org/rebrush*` using Workers Static Assets `assets.base_path`. It is routed separately from the main blog Pages project:
+
+```shell
+npx wrangler login
+pnpm docs:build
+pnpm docs:deploy
+```
+
 ### AI-friendly resources
 
 - [llms.txt](https://herouu.dpdns.org/rebrush/llms.txt): concise index for LLMs and coding agents
