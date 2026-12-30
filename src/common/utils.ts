@@ -5,7 +5,7 @@ import { ref, triggerRef, watch, watchEffect } from 'vue'
 export interface ColorProps {
   /**
    * Element style type. It's actually just a class name, so you can also pass in another value and declare custom styles for it.
-   * See also [Color Styles]{@link https://herouu.dpdns.org/rebrush/guide/theme.html#color-styles}.
+   * See also [Color Styles]{@link https://rebrush.herouu.dpdns.org/guide/theme.html#color-styles}.
    */
   color?: 'primary' | 'info' | 'success' | 'warning' | 'error' | 'comment' | 'neutral' | (string & {}),
 }

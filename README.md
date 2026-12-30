@@ -28,15 +28,15 @@ Or from a CDN like [jsdelivr](https://www.jsdelivr.com/) via HTML.
 
 ## Documentation
 
-You can find the documentation [on the website](https://herouu.dpdns.org/rebrush).
+You can find the documentation [on the website](https://rebrush.herouu.dpdns.org).
 
-The docs site is available in Chinese by default at [https://herouu.dpdns.org/rebrush/](https://herouu.dpdns.org/rebrush/) and in English at [https://herouu.dpdns.org/rebrush/en/](https://herouu.dpdns.org/rebrush/en/).
+The docs site is available in Chinese by default at [https://rebrush.herouu.dpdns.org/](https://rebrush.herouu.dpdns.org/) and in English at [https://rebrush.herouu.dpdns.org/en/](https://rebrush.herouu.dpdns.org/en/).
 
-The docs site is deployed as a sub-path at `/rebrush/` by default. Set `REBRUSH_BASE=/` to build for a root domain.
+The docs site is deployed at the root of `rebrush.herouu.dpdns.org` by default. Set `REBRUSH_BASE=/subpath/` to build for a sub-path deployment.
 
 ### Deploy docs as an independent Cloudflare Worker
 
-`wrangler.jsonc` configures an assets-only Worker named `rebrush-docs` that serves `docs/.vitepress/dist` at `herouu.dpdns.org/rebrush*` using Workers Static Assets `assets.base_path`. It is routed separately from the main blog Pages project:
+`wrangler.jsonc` configures an assets-only Worker named `rebrush-docs` that serves `docs/.vitepress/dist` at `rebrush.herouu.dpdns.org` as a Cloudflare Workers Custom Domain. It is routed separately from the main blog Pages project:
 
 ```shell
 npx wrangler login
@@ -46,10 +46,10 @@ pnpm docs:deploy
 
 ### AI-friendly resources
 
-- [llms.txt](https://herouu.dpdns.org/rebrush/llms.txt): concise index for LLMs and coding agents
-- [llms-full.txt](https://herouu.dpdns.org/rebrush/llms-full.txt): full component API reference in plain text
-- [components.json](https://herouu.dpdns.org/rebrush/components.json): machine-readable component manifest
-- [AI guide](https://herouu.dpdns.org/rebrush/guide/ai): usage guidance for AI coding and browser agents
+- [llms.txt](https://rebrush.herouu.dpdns.org/llms.txt): concise index for LLMs and coding agents
+- [llms-full.txt](https://rebrush.herouu.dpdns.org/llms-full.txt): full component API reference in plain text
+- [components.json](https://rebrush.herouu.dpdns.org/components.json): machine-readable component manifest
+- [AI guide](https://rebrush.herouu.dpdns.org/guide/ai): usage guidance for AI coding and browser agents
 
 Rebrush exposes stable DOM hooks for agents: component roots receive `data-r-component="R..."` when used with the default plugin or `installRebrushMetadata(app)`, and `RThemeProvider` exposes `data-r-theme` and `data-r-skin`.
 

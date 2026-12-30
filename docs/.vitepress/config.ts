@@ -9,7 +9,7 @@ import { generateAiArtifacts } from './ai'
 import { createNav, createSidebar } from './catalog'
 import markdownItRebrush from './markdown/rebrush'
 
-const basePath = (process.env.REBRUSH_BASE ?? '/rebrush/').replace(/^\/+|\/+$/g, '')
+const basePath = (process.env.REBRUSH_BASE ?? '/').replace(/^\/+|\/+$/g, '')
 const base = basePath ? `/${basePath}/` : '/'
 
 const aiRoutes = new Map<string, { contentType: string, content: (artifacts: AiArtifacts) => string }>([

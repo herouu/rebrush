@@ -7,7 +7,7 @@ import type { EmitLike, PropLike, Result } from './parsers/vue'
 import { parse } from './parsers/vue'
 
 const ROOT = fileURLToPath(new URL('../../', import.meta.url))
-export const DOCS_BASE = (process.env.REBRUSH_DOCS_URL ?? 'https://herouu.dpdns.org/rebrush').replace(/\/$/, '')
+export const DOCS_BASE = (process.env.REBRUSH_DOCS_URL ?? 'https://rebrush.herouu.dpdns.org').replace(/\/$/, '')
 
 export interface AiProp {
   name: string,
@@ -535,8 +535,8 @@ function renderLlmsFull(manifest: AiManifest) {
     '',
     '## Conventions',
     '',
-    'Chinese documentation (default): https://herouu.dpdns.org/rebrush/',
-    'English documentation: https://herouu.dpdns.org/rebrush/en/',
+    'Chinese documentation (default): https://rebrush.herouu.dpdns.org/',
+    'English documentation: https://rebrush.herouu.dpdns.org/en/',
     '',
     '- Component exports use the `R` prefix.',
     '- `v-model` uses `modelValue` / `update:modelValue`; pass `model-value` in templates or `v-model` in Vue.',

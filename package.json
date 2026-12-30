@@ -43,13 +43,13 @@
     "llms-txt"
   ],
   "ai": {
-    "llms": "https://herouu.dpdns.org/rebrush/llms.txt",
-    "llmsFull": "https://herouu.dpdns.org/rebrush/llms-full.txt",
-    "manifest": "https://herouu.dpdns.org/rebrush/components.json",
+    "llms": "https://rebrush.herouu.dpdns.org/llms.txt",
+    "llmsFull": "https://rebrush.herouu.dpdns.org/llms-full.txt",
+    "manifest": "https://rebrush.herouu.dpdns.org/components.json",
     "localManifest": "dist/ai.json",
     "localLlms": "dist/llms.txt",
     "localLlmsFull": "dist/llms-full.txt",
-    "guide": "https://herouu.dpdns.org/rebrush/guide/ai"
+    "guide": "https://rebrush.herouu.dpdns.org/guide/ai"
   },
   "author": "Rebrush contributors",
   "license": "MIT",

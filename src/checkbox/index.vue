@@ -52,7 +52,7 @@ const {
   label?: string,
   /**
    * Item key or data when checked in the CheckboxGroup.
-   * See [List Rendering]{@link https://herouu.dpdns.org/rebrush/guide/specs#list-rendering}.
+   * See [List Rendering]{@link https://rebrush.herouu.dpdns.org/guide/specs#list-rendering}.
    */
   value?: RValueOrKey,
 } & InputProps>()

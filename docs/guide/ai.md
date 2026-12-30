@@ -42,7 +42,7 @@ import { RButton, RSpace, RThemeProvider } from '@herouu/rebrush'
 
 ```text
 You are building a Vue 3 interface with @herouu/rebrush.
-Read https://herouu.dpdns.org/rebrush/llms.txt and use /components.json for exact props and events.
+Read https://rebrush.herouu.dpdns.org/llms.txt and use /components.json for exact props and events.
 Always import '@herouu/rebrush/dist/style.css' once, use R-prefixed components and wrap themed
 sections with RThemeProvider instead of overriding global styles.
 ```

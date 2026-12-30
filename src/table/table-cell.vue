@@ -14,7 +14,7 @@ const {
 } = defineProps<{
   /**
    * Row key or data.
-   * {@link https://herouu.dpdns.org/rebrush/guide/specs#list-rendering}
+   * {@link https://rebrush.herouu.dpdns.org/guide/specs#list-rendering}
    * @private
    */
   row: RValueOrKey,

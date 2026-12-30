@@ -1,20 +1,18 @@
 {
   // Independent Cloudflare Worker with static assets for the Rebrush docs.
-  // Requests to herouu.dpdns.org/rebrush* are handled by this Worker only;
-  // the main blog continues to be served by its own Pages project.
+  // Served at rebrush.herouu.dpdns.org; the main blog remains on its own Pages project.
   "name": "rebrush-docs",
   "compatibility_date": "2026-12-27",
   "workers_dev": false,
   "assets": {
     "directory": "./docs/.vitepress/dist",
-    "base_path": "/rebrush",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   },
   "routes": [
     {
-      "pattern": "herouu.dpdns.org/rebrush*",
-      "zone_name": "herouu.dpdns.org"
+      "pattern": "rebrush.herouu.dpdns.org",
+      "custom_domain": true
     }
   ]
 }
